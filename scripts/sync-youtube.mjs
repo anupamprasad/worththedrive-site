@@ -79,12 +79,21 @@ async function syncYouTube() {
   } while (pageToken);
 
   const videos = [];
+  const upcoming = [];
   for (let i = 0; i < ids.length; i += 50) {
-    const r = await yt("videos", { part: "snippet,statistics,contentDetails,status", id: ids.slice(i, i + 50).join(",") });
+    const r = await yt("videos", { part: "snippet,statistics,contentDetails,status,liveStreamingDetails", id: ids.slice(i, i + 50).join(",") });
     for (const v of r.items) {
+      // private/unlisted never reach the site; the API key cannot see private or scheduled-private videos anyway
       if (v.status.privacyStatus !== "public") continue;
-      const secs = isoDurationToSeconds(v.contentDetails.duration);
       const t = v.snippet.thumbnails;
+      const thumb = (t.maxres || t.standard || t.high || t.medium || t.default).url;
+      if (v.snippet.liveBroadcastContent === "upcoming") {
+        // a scheduled premiere: public, but not watchable yet -> thumbnail only on the site
+        upcoming.push({ id: v.id, title: v.snippet.title, thumbnail: thumb, scheduledAt: v.liveStreamingDetails?.scheduledStartTime || null });
+        continue;
+      }
+      if (v.snippet.liveBroadcastContent === "live") continue;
+      const secs = isoDurationToSeconds(v.contentDetails.duration);
       videos.push({
         id: v.id,
         title: v.snippet.title,
@@ -98,7 +107,7 @@ async function syncYouTube() {
         views: +v.statistics.viewCount || 0,
         likes: +v.statistics.likeCount || 0,
         comments: +v.statistics.commentCount || 0,
-        thumbnail: (t.maxres || t.standard || t.high || t.medium || t.default).url,
+        thumbnail: thumb,
       });
     }
   }
@@ -119,6 +128,7 @@ async function syncYouTube() {
       comments: totals.comments,
     },
     videos,
+    upcoming: upcoming.sort((a, b) => (a.scheduledAt || "").localeCompare(b.scheduledAt || "")),
   };
   return writeIfChanged("data/videos.json", data, ["updated"]);
 }

@@ -41,7 +41,7 @@
       <li><a href="./#scorecards">Scorecards</a></li>
       <li><a href="./#reels">Reels</a></li>
       <li><a href="about.html" aria-current="page">About Us</a></li>
-      <li><a href="contact.html">Contact Us</a></li>
+      <li><a href="contact.html#contact-form">Contact Us</a></li>
     </ul>
     <a class="btn yt" href="https://www.youtube.com/@WorthTheDriveIN?sub_confirmation=1" target="_blank" rel="noopener"><span data-icon="yt"></span>Subscribe</a>
     <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
@@ -203,7 +203,7 @@
           <h2 id="collab-title">Ride <span class="amber">along</span> with us</h2>
           <p>Tourism boards, stays, EV and auto brands: if you're fine with an honest review, we'd love to talk.</p>
         </div>
-        <a class="btn" href="contact.html">Get in touch <span data-icon="arrow"></span></a>
+        <a class="btn" href="contact.html#contact-form">Get in touch <span data-icon="arrow"></span></a>
       </div>
     </div>
   </section>
@@ -227,7 +227,7 @@
       </div>
       <div>
         <h4>Channel</h4>
-        <ul><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact Us</a></li><li><a href="https://www.youtube.com/@WorthTheDriveIN" target="_blank" rel="noopener">YouTube @WorthTheDriveIN</a></li></ul>
+        <ul><li><a href="about.html">About Us</a></li><li><a href="contact.html#contact-form">Contact Us</a></li><li><a href="https://www.youtube.com/@WorthTheDriveIN" target="_blank" rel="noopener">YouTube @WorthTheDriveIN</a></li></ul>
       </div>
       <div>
         <h4>Collaborate</h4>
@@ -258,7 +258,8 @@ addEventListener("DOMContentLoaded", () => {
   }
   // live numbers + instagram link
   Promise.all([WTD.json("data/videos.json"), WTD.json("data/trips.json"), WTD.json("data/reels.json").catch(() => ({}))]).then(([v, t, r]) => {
-    const vals = { ...v.channel, trips: t.trips.length };
+    const live = new Set(v.videos.map((x) => x.id));
+    const vals = { ...v.channel, trips: t.trips.filter((x) => live.has(x.videoId)).length };
     document.querySelectorAll("#aboutStats [data-k]").forEach((el) => (el.textContent = Number(vals[el.dataset.k] || 0).toLocaleString("en-IN")));
     const ig = r.profile || (window.WTD_CONFIG || {}).instagram;
     document.querySelectorAll("[data-instagram]").forEach((a) => (ig ? (a.href = ig) : a.remove()));

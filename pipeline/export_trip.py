@@ -114,6 +114,7 @@ def main():
     ap.add_argument("--slug", required=True)
     ap.add_argument("--storyboard", default=None)
     ap.add_argument("--video-id", default=None, help="YouTube id of the full vlog")
+    ap.add_argument("--scheduled", default=None, help="ISO date/time the YouTube video is scheduled to go public; the site shows only its thumbnail until then")
     ap.add_argument("--photos", type=int, default=14)
     ap.add_argument("--clips", type=int, default=4)
     ap.add_argument("--skip-media", action="store_true", help="only rewrite data/trips.json")
@@ -218,6 +219,7 @@ def main():
     trip = {
         "slug": a.slug,
         "videoId": a.video_id,
+        **({"scheduled": a.scheduled} if a.scheduled else {}),
         "destination": meta.get("destination"),
         "lat": meta.get("lat"), "lon": meta.get("lon"),
         "recorded": meta.get("recording_date"),
@@ -234,7 +236,7 @@ def main():
     data_file = SITE / "data" / "trips.json"
     data = json.loads(data_file.read_text()) if data_file.exists() else {"trips": []}
     old = next((t for t in data["trips"] if t["slug"] == a.slug), {})
-    for keep in ("instagram", "status", "videoId"):  # fields set by hand or by the YouTube sync win
+    for keep in ("instagram", "status", "videoId", "scheduled", "thumbnail"):  # fields set by hand or by the YouTube sync win
         if old.get(keep) and not trip.get(keep):
             trip[keep] = old[keep]
     if old.get("instagram"):

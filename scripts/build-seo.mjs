@@ -15,8 +15,10 @@ const iso = (secs) => `PT${Math.floor(secs / 3600) ? Math.floor(secs / 3600) + "
 const strip = (html) => html.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
 
 const { channel, videos: allVideos } = await read("data/videos.json");
-const { trips } = await read("data/trips.json");
+const { trips: allTrips } = await read("data/trips.json");
 const videos = allVideos.filter((v) => !v.isShort);
+// only trips whose video is public: private or scheduled ones must not leak into search
+const trips = allTrips.filter((t) => t.videoId && videos.some((v) => v.id === t.videoId));
 const tripByVideo = new Map(trips.filter((t) => t.videoId).map((t) => [t.videoId, t]));
 
 function replaceBetween(html, name, content) {

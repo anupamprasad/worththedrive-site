@@ -41,7 +41,7 @@
       <li><a href="./#scorecards">Scorecards</a></li>
       <li><a href="./#reels">Reels</a></li>
       <li><a href="about.html">About Us</a></li>
-      <li><a href="contact.html" aria-current="page">Contact Us</a></li>
+      <li><a href="contact.html#contact-form" aria-current="page">Contact Us</a></li>
     </ul>
     <a class="btn yt" href="https://www.youtube.com/@WorthTheDriveIN?sub_confirmation=1" target="_blank" rel="noopener"><span data-icon="yt"></span>Subscribe</a>
     <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
@@ -65,9 +65,10 @@
 
   <section style="padding-top:4rem" aria-label="Contact form">
     <div class="wrap contact-grid">
-      <div class="ticket">
+      <div class="ticket" id="contact-form" tabindex="-1">
         <form id="contactForm" novalidate>
           <h2>Send us a note</h2>
+          <p class="form-hint">Every field is optional. Leave your email or mobile if you'd like a reply.</p>
           <fieldset class="topics">
             <legend>What's it about? (optional)</legend>
             <div class="chips">
@@ -79,24 +80,24 @@
           </fieldset>
 
           <div class="field">
-            <label for="name">Name <span class="req">*</span></label>
-            <input id="name" name="name" type="text" autocomplete="name" maxlength="60" required aria-describedby="name-err" placeholder="Your full name">
+            <label for="name">Name <span class="opt">(optional)</span></label>
+            <input id="name" name="name" type="text" autocomplete="name" maxlength="60" aria-describedby="name-err" placeholder="Your full name">
             <span class="err" id="name-err" aria-live="polite"></span>
           </div>
           <div class="field">
-            <label for="mobile">Mobile number <span class="req">*</span></label>
-            <div class="phone-in"><span>+91</span><input id="mobile" name="mobile" type="tel" inputmode="numeric" autocomplete="tel-national" maxlength="14" required aria-describedby="mobile-err" placeholder="98XXXXXXXX"></div>
+            <label for="mobile">Mobile number <span class="opt">(optional)</span></label>
+            <div class="phone-in"><span>+91</span><input id="mobile" name="mobile" type="tel" inputmode="numeric" autocomplete="tel-national" maxlength="14" aria-describedby="mobile-err" placeholder="98XXXXXXXX"></div>
             <span class="err" id="mobile-err" aria-live="polite"></span>
           </div>
           <div class="field">
-            <label for="email">Email <span class="req">*</span></label>
-            <input id="email" name="email" type="email" autocomplete="email" maxlength="254" required aria-describedby="email-err" placeholder="name@example.com">
+            <label for="email">Email <span class="opt">(optional)</span></label>
+            <input id="email" name="email" type="email" autocomplete="email" maxlength="254" aria-describedby="email-err" placeholder="name@example.com">
             <span class="err" id="email-err" aria-live="polite"></span>
           </div>
           <div class="field">
-            <label for="comments">Comments <span class="req">*</span></label>
+            <label for="comments">Comments <span class="opt">(optional)</span></label>
             <span class="counter" id="counter">0 / 1000</span>
-            <textarea id="comments" name="comments" maxlength="1000" required aria-describedby="comments-err" placeholder="Your feedback, a place you'd like us to drive to, or a collaboration idea…"></textarea>
+            <textarea id="comments" name="comments" maxlength="1000" aria-describedby="comments-err" placeholder="Your feedback, a place you'd like us to drive to, or a collaboration idea…"></textarea>
             <span class="err" id="comments-err" aria-live="polite"></span>
           </div>
 
@@ -163,7 +164,7 @@
       </div>
       <div>
         <h4>Channel</h4>
-        <ul><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact Us</a></li><li><a href="https://www.youtube.com/@WorthTheDriveIN" target="_blank" rel="noopener">YouTube @WorthTheDriveIN</a></li></ul>
+        <ul><li><a href="about.html">About Us</a></li><li><a href="contact.html#contact-form">Contact Us</a></li><li><a href="https://www.youtube.com/@WorthTheDriveIN" target="_blank" rel="noopener">YouTube @WorthTheDriveIN</a></li></ul>
       </div>
       <div>
         <h4>Collaborate</h4>

@@ -40,7 +40,7 @@
   const rules = {
     name(v) {
       v = String(v || "").trim().replace(/\s+/g, " ");
-      if (!v) return "Please tell us your name.";
+      if (!v) return ""; // optional: blank is fine, anything typed is checked
       if (v.length < 2 || v.length > 60) return "Name should be 2 to 60 characters.";
       if (!/^[A-Za-zऀ-ॿ][A-Za-zऀ-ॿ .'-]*$/.test(v)) return "Use letters only (spaces, dots, hyphens and apostrophes are fine).";
       if (hasAttack(v) || hasAbuse(v)) return "Please use your real name.";
@@ -48,7 +48,7 @@
     },
     mobile(v) {
       const d = cleanMobile(v);
-      if (!d) return "Please add your mobile number.";
+      if (!d) return ""; // optional: blank is fine, anything typed is checked
       if (!/^\d+$/.test(d)) return "Digits only, please.";
       if (!/^[6-9]\d{9}$/.test(d)) return "Enter a valid 10-digit Indian mobile number.";
       if (/^(\d)\1{9}$/.test(d) || d === "9876543210" || d === "1234567890") return "That doesn't look like a real number.";
@@ -56,14 +56,14 @@
     },
     email(v) {
       v = String(v || "").trim();
-      if (!v) return "Please add your email.";
+      if (!v) return ""; // optional: blank is fine, anything typed is checked
       if (v.length > 254) return "That email is too long.";
       if (!/^[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(\.[A-Za-z0-9-]+)*\.[A-Za-z]{2,}$/.test(v) || /\.\./.test(v)) return "Enter a valid email, like name@example.com.";
       return "";
     },
     comments(v) {
       v = String(v || "").trim();
-      if (!v) return "Tell us a little about your idea or feedback.";
+      if (!v) return ""; // optional: blank is fine, anything typed is checked
       if (v.length < 10) return "A few more words, please (at least 10 characters).";
       if (v.length > 1000) return "Please keep it under 1,000 characters.";
       if (hasAttack(v)) return "Please remove code, HTML or special commands from your message.";
@@ -75,5 +75,11 @@
     },
   };
 
-  root.WTDValidate = { rules, cleanMobile, hasAbuse, hasAttack, LIMITS: { comments: 1000 } };
+  // every field is optional, but an entirely blank form is not a message
+  const EMPTY_FORM = "Please fill in at least one field before sending.";
+  function anyFilled(d) {
+    return ["name", "mobile", "email", "comments"].some((k) => String(d[k] || "").trim() !== "");
+  }
+
+  root.WTDValidate = { rules, cleanMobile, hasAbuse, hasAttack, anyFilled, EMPTY_FORM, LIMITS: { comments: 1000 } };
 })(typeof window !== "undefined" ? window : globalThis);

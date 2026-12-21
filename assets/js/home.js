@@ -11,7 +11,26 @@
     WTD.json("data/reels.json").catch(() => ({ reels: [] })),
   ]);
   const videos = videosData.videos.filter((v) => !v.isShort);
-  const trips = tripsData.trips;
+  // Visibility rule: a trip's content (card, reel, scorecard, gallery, journey stop) shows only once its
+  // YouTube video is public. A video scheduled to go public (a premiere, or a trip with a future
+  // "scheduled" date) shows as a thumbnail only. Anything else (private, unlisted, not uploaded) stays hidden.
+  const publicIds = new Set(videos.map((v) => v.id));
+  const now = Date.now();
+  const trips = tripsData.trips.filter((t) => t.videoId && publicIds.has(t.videoId));
+  const upcoming = [
+    ...(videosData.upcoming || []).map((u) => ({ id: u.id, title: u.title, thumb: u.thumbnail, at: u.scheduledAt })),
+    ...tripsData.trips
+      .filter((t) => t.videoId && !publicIds.has(t.videoId) && t.scheduled && Date.parse(t.scheduled) > now)
+      .filter((t) => !(videosData.upcoming || []).some((u) => u.id === t.videoId))
+      .map((t) => ({ id: t.videoId, title: t.title, thumb: t.thumbnail || t.cover, at: t.scheduled })),
+  ].filter((u) => !u.at || Date.parse(u.at) > now).sort((a, b) => (a.at || "").localeCompare(b.at || ""));
+  // a section with nothing public to show disappears, along with its menu link
+  const hideSection = (el) => {
+    const sec = el.closest("section");
+    if (!sec) return;
+    sec.hidden = true;
+    document.querySelectorAll(`a[href="#${sec.id}"], a[href="index.html#${sec.id}"]`).forEach((a) => (a.closest("li") || a).remove());
+  };
   const tripByVideo = new Map(trips.filter((t) => t.videoId).map((t) => [t.videoId, t]));
   const igProfile = reelsData.profile || cfg.instagram || "";
 
@@ -160,26 +179,13 @@
       ${chapters ? `<details class="drive-chapters"${innerWidth > 700 ? " open" : ""}><summary>Jump to a chapter · ${v.chapters.length}</summary><div class="chapters">${chapters}</div></details>` : ""}
     </article>`;
   });
-  // trips that are filmed but not public yet
-  const publicIds = new Set(videos.map((v) => v.id));
-  trips.filter((t) => !publicIds.has(t.videoId)).forEach((t) => {
-    cards.push(`
-    <article class="drive-card soon reveal">
-      <div class="drive-thumb"><img src="${esc(t.cover.replace(/\.jpg$/, "-800.jpg"))}" srcset="${esc(t.cover.replace(/\.jpg$/, "-800.jpg"))} 800w, ${esc(t.cover)} 1600w" sizes="(max-width: 1024px) 100vw, 45vw" alt="" loading="lazy" decoding="async">
-        <span class="badge" style="background:var(--amber);color:var(--night)">Coming soon</span>
-        <span class="soon-stamp">Next on the channel<small>${esc(t.title)}</small></span></div>
-      <div class="drive-body">
-        <p class="kicker" style="margin:0">Filmed ${esc(monthYear(t.recorded))}</p>
-        <h3>${esc(t.title)}</h3>
-        <p class="summary">${esc(t.subtitle || "")}. ${esc(t.hook || "")}.</p>
-        <div class="trip-stats">${(t.stats || []).map((s) => `<div><b>${esc(s.value)}</b><small>${esc(s.label)}</small></div>`).join("")}</div>
-        <div class="drive-actions">
-          <a class="btn small yt" href="${cfg.youtube}?sub_confirmation=1" target="_blank" rel="noopener">${icon("yt")} Subscribe to get it first</a>
-          ${t.reel ? `<a class="btn small ghost" href="#reels">Watch the reel</a>` : ""}
-        </div>
-      </div>
-    </article>`);
-  });
+  // scheduled to go public: thumbnail only
+  const soon = upcoming.map((u) => `
+    <figure class="soon-thumb reveal">
+      <img src="${esc(u.thumb)}" alt="${esc(u.title)}: coming soon" loading="lazy" decoding="async">
+      <figcaption><span class="badge">${u.at ? `Goes live ${esc(date(u.at))}` : "Coming soon"}</span></figcaption>
+    </figure>`).join("");
+  if (soon) cards.push(`<div class="soon-row"><p class="kicker">Coming up on the channel</p><div class="soon-grid">${soon}</div></div>`);
   driveList.innerHTML = cards.join("") || `<p>New drives are on their way. <a href="${cfg.youtube}">Visit the channel</a>.</p>`;
   driveList.addEventListener("click", (e) => {
     const b = e.target.closest("[data-popout]");
@@ -237,6 +243,7 @@
     n.focus(); renderScore(n.dataset.slug);
   });
   if (scored[0]) renderScore(scored[0].slug);
+  else hideSection(scoreTabs);
   // meters start empty until revealed
   const meterStyle = document.createElement("style");
   meterStyle.textContent = ".score-wrap:not(.in) .meter i::after{width:0!important}";
@@ -245,10 +252,9 @@
   // ---------------------------------------------------------------- journey road with a car that drives on scroll
   const roadWrap = document.getElementById("roadWrap");
   const stops = [...trips].sort((a, b) => (a.recorded || "").localeCompare(b.recorded || "")).map((t) => ({
-    when: monthYear(t.recorded), title: t.title, text: t.subtitle, img: t.cover, link: t.videoId && publicIds.has(t.videoId) ? `#drives` : "#reels",
-    linkText: t.videoId && publicIds.has(t.videoId) ? "Watch the drive →" : "Watch the reel →",
+    when: monthYear(t.recorded), title: t.title, text: t.subtitle, img: t.cover, link: "#drives", linkText: "Watch the drive →",
   }));
-  stops.push({ next: true, when: "Next stop", title: "You decide", text: "Tell us the place you've always wondered about. We'll drive it and score it honestly.", link: "contact.html", linkText: "Suggest a route →" });
+  stops.push({ next: true, when: "Next stop", title: "You decide", text: "Tell us the place you've always wondered about. We'll drive it and score it honestly.", link: "contact.html#contact-form", linkText: "Suggest a route →" });
   const STEP = 420, W = 1000, H = STEP * stops.length + 120;
   const pts = stops.map((_, k) => [k % 2 ? 640 : 360, 180 + k * STEP]);
   let d = `M500,0 C500,90 ${pts[0][0]},90 ${pts[0][0]},${pts[0][1]}`;
@@ -309,6 +315,8 @@
   const bySlug = trips.map((t) => items.filter((x) => x.trip === t.slug));
   const mixed = [];
   for (let k = 0; bySlug.some((l) => l[k]); k++) bySlug.forEach((l) => l[k] && mixed.push(l[k]));
+  if (!mixed.length) hideSection(masonry);
+  filters.hidden = trips.length < 2; // one trip: nothing to filter
   masonry.innerHTML = mixed.map((x, k) => `
     <button class="shot" type="button" data-k="${k}" data-trip="${x.trip}" aria-label="${esc(x.caption || x.name)}">
       ${x.type === "img"
@@ -356,7 +364,7 @@
   // ---------------------------------------------------------------- reels
   const reelGrid = document.getElementById("reelGrid");
   const tripBySlug = Object.fromEntries(trips.map((t) => [t.slug, t]));
-  reelGrid.innerHTML = reelsData.reels.map((r) => {
+  reelGrid.innerHTML = reelsData.reels.filter((r) => r.youtube ? publicIds.has(r.youtube) : tripBySlug[r.trip]).map((r) => {
     const t = tripBySlug[r.trip] || {};
     const ig = r.permalink || igProfile;
     const fullVlog = r.youtube && publicIds.has(r.youtube);
@@ -367,7 +375,7 @@
         ${r.video ? `<button class="sound" type="button" aria-label="Turn sound on">${icon("mute")}</button>` : ""}
       </div>
       <div class="reel-info">
-        <p class="kicker" style="margin-bottom:.6rem">Reel · ${esc(monthYear(t.recorded))}</p>
+        <p class="kicker">Reel${t.recorded ? ` · ${esc(new Date(t.recorded).toLocaleDateString("en-IN", { month: "long" }))}` : ""}</p>
         <h3>${esc(r.hook)}</h3>
         <p>${esc(r.blurb || "")}</p>
         <div class="tags">${(r.tags || []).map((x) => `<span>${esc(x)}</span>`).join("")}</div>
@@ -378,6 +386,7 @@
       </div>
     </article>`;
   }).join("");
+  if (!reelGrid.children.length) hideSection(reelGrid);
   reelGrid.querySelectorAll(".reel").forEach((el) => {
     const v = el.querySelector("video"), snd = el.querySelector(".sound");
     if (!v.src) return;

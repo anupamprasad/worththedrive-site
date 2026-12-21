@@ -2,7 +2,7 @@
 // (which re-validates, rate-limits, stores the message and sends the SMS alert).
 (() => {
   const cfg = window.WTD_CONFIG || {};
-  const { rules, cleanMobile } = window.WTDValidate;
+  const { rules, cleanMobile, anyFilled, EMPTY_FORM } = window.WTDValidate;
   const form = document.getElementById("contactForm");
   const fields = ["name", "mobile", "email", "comments"];
   const status = document.getElementById("formStatus");
@@ -15,6 +15,19 @@
   // Pre-select a topic from ?topic=collab|suggest|feedback
   const qTopic = new URLSearchParams(location.search).get("topic");
   if (qTopic) form.querySelector(`input[name="topic"][value="${CSS.escape(qTopic)}"]`)?.click();
+
+  // Arriving from any "Contact us" link (…/contact.html#contact-form): land on the form itself.
+  // Re-scroll once fonts and images have settled, so late layout shifts don't push the form down.
+  let userMoved = false;
+  ["wheel", "touchmove", "keydown"].forEach((ev) => addEventListener(ev, () => (userMoved = true), { once: true, passive: true }));
+  const toForm = (e) => {
+    if (location.hash !== "#contact-form" || (userMoved && e?.type !== "hashchange")) return;
+    document.getElementById("contact-form").scrollIntoView({ block: "start" });
+  };
+  toForm();
+  document.fonts?.ready.then(toForm);
+  addEventListener("load", toForm, { once: true });
+  addEventListener("hashchange", toForm);
 
   const check = (name, show = true) => {
     const el = form.elements[name];
@@ -69,6 +82,11 @@
     fields.forEach((n) => touched.add(n));
     const bad = fields.filter((n) => check(n));
     if (bad.length) { form.elements[bad[0]].focus(); return; }
+    if (!anyFilled(Object.fromEntries(fields.map((n) => [n, form.elements[n].value])))) {
+      showError(EMPTY_FORM);
+      form.elements.name.focus();
+      return;
+    }
 
     const payload = {
       name: form.elements.name.value.trim().replace(/\s+/g, " "),
@@ -110,7 +128,7 @@
       }
       const first = payload.name.split(" ")[0];
       document.getElementById("successText").textContent =
-        `Thanks, ${first}! ${payload.topic === "suggest" ? "Your route is on our list." : payload.topic === "collab" ? "We'll look at your idea and reply by email." : "We've got your note."} We'll get back to you at the next pit stop.`;
+        `Thanks${first ? `, ${first}` : ""}! ${payload.topic === "suggest" ? "Your route is on our list." : payload.topic === "collab" ? (payload.email || payload.mobile ? "We'll look at your idea and get back to you." : "We'll look at your idea.") : "We've got your note."}${payload.email || payload.mobile ? " We'll get back to you at the next pit stop." : ""}`;
       form.reset();
       form.hidden = true;
       success.classList.add("show");

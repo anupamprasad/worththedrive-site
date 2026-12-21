@@ -1,6 +1,9 @@
 #!/usr/bin/env bash
 # After a new vlog is rendered and uploaded with the travel-vlog skill, run:
 #   bash pipeline/publish_trip.sh <trip-folder-name> <youtube-video-id> [storyboard.json]
+# If the video is scheduled to go public later, pass the time so the site shows only its thumbnail until then:
+#   WTD_SCHEDULED=2027-01-05T18:30:00+05:30 bash pipeline/publish_trip.sh spiti AbCdEfGhIjk
+# A private video with no schedule stays hidden (with its reel, photos and scorecard) until it is public.
 # e.g. bash pipeline/publish_trip.sh spiti AbCdEfGhIjk storyboard_v2.json
 # It exports photos, clips, the reel and the scorecard into the site, then pushes to GitHub,
 # which redeploys www.worththedrive.in. Views/likes/comments are refreshed by the scheduled sync.
@@ -11,7 +14,7 @@ VID=${2:?YouTube video id}
 SB=${3:-}
 YT=${WTD_YOUTUBE_PROJECT:-$HOME/Documents/Projects/Youtube}
 PY="$YT/.claude/skills/travel-vlog/.venv/bin/python"
-"$PY" -I pipeline/export_trip.py --work "$YT/vlog_work/$TRIP" --slug "$TRIP" --video-id "$VID" ${SB:+--storyboard "$SB"}
+"$PY" -I pipeline/export_trip.py --work "$YT/vlog_work/$TRIP" --slug "$TRIP" --video-id "$VID" ${SB:+--storyboard "$SB"} ${WTD_SCHEDULED:+--scheduled "$WTD_SCHEDULED"}
 python3 - "$TRIP" <<'PY'
 import json, sys
 slug = sys.argv[1]

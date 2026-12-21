@@ -17,7 +17,7 @@
 //   FAST2SMS_API_KEY  (for fast2sms; route "q" = quick SMS)
 // SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY are provided by Supabase automatically.
 import { createClient } from "npm:@supabase/supabase-js@2";
-import { rules, cleanMobile } from "./validate.ts";
+import { rules, cleanMobile, anyFilled, EMPTY_FORM } from "./validate.ts";
 
 const env = (k: string, d = "") => Deno.env.get(k) ?? d;
 const ORIGINS = env("ALLOWED_ORIGINS", "https://www.worththedrive.in,https://worththedrive.in").split(",").map((s) => s.trim());
@@ -100,21 +100,29 @@ Deno.serve(async (req) => {
     const msg = rules[f](data[f]);
     if (msg) return reply(422, { ok: false, field: f, error: msg });
   }
+  // every field is optional, but a blank form is not a message
+  if (!anyFilled(data)) return reply(422, { ok: false, error: EMPTY_FORM });
+  const orNull = (v: string) => (v === "" ? null : v);
 
   const ip = (req.headers.get("x-forwarded-for") ?? "").split(",")[0].trim() || req.headers.get("cf-connecting-ip") || "unknown";
   const ip_hash = await sha256(`${env("IP_HASH_SALT", "wtd")}:${ip}`);
   const since = (min: number) => new Date(Date.now() - min * 60_000).toISOString();
 
+  const none = Promise.resolve({ count: 0 });
   const [{ count: perIp }, { count: perEmail }, { count: dup }] = await Promise.all([
     db.from("contact_messages").select("id", { count: "exact", head: true }).eq("ip_hash", ip_hash).gte("created_at", since(10)),
-    db.from("contact_messages").select("id", { count: "exact", head: true }).eq("email", data.email).gte("created_at", since(60)),
-    db.from("contact_messages").select("id", { count: "exact", head: true }).eq("email", data.email).eq("comments", data.comments),
+    data.email ? db.from("contact_messages").select("id", { count: "exact", head: true }).eq("email", data.email).gte("created_at", since(60)) : none,
+    // same message again from the same person (by email, else by network) counts as a duplicate
+    data.comments
+      ? db.from("contact_messages").select("id", { count: "exact", head: true }).eq(data.email ? "email" : "ip_hash", data.email || ip_hash).eq("comments", data.comments)
+      : none,
   ]);
   if ((perIp ?? 0) >= 3 || (perEmail ?? 0) >= 5) return reply(429, { ok: false, error: "Too many messages in a short time. Please try again later." });
   if ((dup ?? 0) > 0) return reply(200, { ok: true, duplicate: true });
 
   const { data: row, error } = await db.from("contact_messages").insert({
-    ...data,
+    name: orNull(data.name), mobile: orNull(data.mobile), email: orNull(data.email), comments: orNull(data.comments),
+    topic: data.topic,
     page: String(b.page ?? "").slice(0, 100),
     ip_hash,
     user_agent: (req.headers.get("user-agent") ?? "").slice(0, 400),
@@ -125,7 +133,9 @@ Deno.serve(async (req) => {
   }
 
   const sms = await sendSms(
-    `WTD ${TOPIC_LABEL[data.topic]} from ${data.name} (+91 ${data.mobile}, ${data.email}): ${data.comments.slice(0, 90)}${data.comments.length > 90 ? "…" : ""}`,
+    `WTD ${TOPIC_LABEL[data.topic]} from ${data.name || "someone"}` +
+      (data.mobile || data.email ? ` (${[data.mobile && `+91 ${data.mobile}`, data.email].filter(Boolean).join(", ")})` : " (no contact left)") +
+      (data.comments ? `: ${data.comments.slice(0, 90)}${data.comments.length > 90 ? "…" : ""}` : ""),
   );
   await db.from("contact_messages").update({ sms_status: sms.ok ? "sent" : "failed", sms_error: sms.ok ? null : sms.info }).eq("id", row.id);
   if (!sms.ok) console.warn("sms failed", sms.info);
