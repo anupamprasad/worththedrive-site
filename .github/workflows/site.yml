@@ -91,13 +91,18 @@ jobs:
         env:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
         run: node scripts/instagram-autopost.mjs
+      - name: Publish planned Instagram posts
+        if: ${{ always() }}
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: node scripts/instagram-posts.mjs
       - name: Save Instagram links
         if: ${{ always() }}
         run: |
-          if [[ -n "$(git status --porcelain data/reels.json)" ]]; then
+          if [[ -n "$(git status --porcelain data/reels.json data/social)" ]]; then
             git config user.name "wtd-sync-bot"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add data/reels.json
+            git add data/reels.json data/social
             git commit -m "chore(instagram): record posted reels"
             git pull --rebase && git push
           fi
