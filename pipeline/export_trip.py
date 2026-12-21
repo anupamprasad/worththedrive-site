@@ -74,6 +74,9 @@ def export_image(src: Path, dst: Path, long_side=1600):
     im.thumbnail((long_side, long_side), Image.LANCZOS)
     dst.parent.mkdir(parents=True, exist_ok=True)
     im.save(dst, "JPEG", quality=78, optimize=True, progressive=True)
+    small = im.copy()
+    small.thumbnail((800, 800), Image.LANCZOS)  # phone-sized copy used via srcset
+    small.save(dst.with_name(dst.stem + "-800.jpg"), "JPEG", quality=74, optimize=True, progressive=True)
     return im.size
 
 

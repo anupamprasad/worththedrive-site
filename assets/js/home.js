@@ -140,7 +140,7 @@
         <span class="dur">${v.duration}</span>
       </button>
       <div class="drive-body">
-        <p class="kicker" style="margin:0">${t?.kicker ? esc(t.kicker) + " · " : ""}Published ${date(v.publishedAt)}</p>
+        <p class="kicker" style="margin:0">Published ${date(v.publishedAt)}</p>
         <h3>${esc(v.title)}</h3>
         <p class="summary">${esc(t?.subtitle ? `${t.subtitle}. ${t.hook ? t.hook + "." : ""}` : v.summary)}</p>
         <div class="stat-row">
@@ -151,13 +151,13 @@
         </div>
         <div class="engage">Like rate ${rate.toFixed(1)}% of viewers${t?.scorecard?.verdict ? ` · Verdict: <b style="color:var(--good)">${verdictLabel[t.scorecard.verdict]}</b>` : ""}
           <div class="bar"><i data-w="${Math.min(100, rate * 4)}"></i></div></div>
-        ${chapters ? `<div><p class="engage" style="margin-bottom:.4rem">Jump to a chapter</p><div class="chapters">${chapters}</div></div>` : ""}
         <div class="drive-actions">
           <button class="btn small" type="button" data-play="${v.id}" data-title="${esc(v.title)}">${icon("play")} Play here</button>
           <a class="btn small ghost" href="https://www.youtube.com/watch?v=${v.id}" target="_blank" rel="noopener">${icon("ext")} Open in new tab</a>
           <button class="btn small ghost" type="button" data-popout="${v.id}">${icon("popout")} New window</button>
         </div>
       </div>
+      ${chapters ? `<details class="drive-chapters"${innerWidth > 700 ? " open" : ""}><summary>Jump to a chapter · ${v.chapters.length}</summary><div class="chapters">${chapters}</div></details>` : ""}
     </article>`;
   });
   // trips that are filmed but not public yet
@@ -165,11 +165,11 @@
   trips.filter((t) => !publicIds.has(t.videoId)).forEach((t) => {
     cards.push(`
     <article class="drive-card soon reveal">
-      <div class="drive-thumb"><img src="${esc(t.cover)}" alt="" loading="lazy">
+      <div class="drive-thumb"><img src="${esc(t.cover.replace(/\.jpg$/, "-800.jpg"))}" srcset="${esc(t.cover.replace(/\.jpg$/, "-800.jpg"))} 800w, ${esc(t.cover)} 1600w" sizes="(max-width: 1024px) 100vw, 45vw" alt="" loading="lazy" decoding="async">
         <span class="badge" style="background:var(--amber);color:var(--night)">Coming soon</span>
         <span class="soon-stamp">Next on the channel<small>${esc(t.title)}</small></span></div>
       <div class="drive-body">
-        <p class="kicker" style="margin:0">${esc(t.kicker || "")}</p>
+        <p class="kicker" style="margin:0">Filmed ${esc(monthYear(t.recorded))}</p>
         <h3>${esc(t.title)}</h3>
         <p class="summary">${esc(t.subtitle || "")}. ${esc(t.hook || "")}.</p>
         <div class="trip-stats">${(t.stats || []).map((s) => `<div><b>${esc(s.value)}</b><small>${esc(s.label)}</small></div>`).join("")}</div>
@@ -256,7 +256,7 @@
     const [x0, y0] = pts[k - 1], [x1, y1] = pts[k], m = (y1 - y0) / 2;
     d += ` C${x0},${y0 + m} ${x1},${y1 - m} ${x1},${y1}`;
   }
-  d += ` C${pts.at(-1)[0]},${pts.at(-1)[1] + 80} 500,${H - 60} 500,${H}`;
+  d += ` C${pts.at(-1)[0]},${pts.at(-1)[1] + 120} ${pts.at(-1)[0]},${H - 80} ${pts.at(-1)[0]},${H - 20}`;
   roadWrap.innerHTML = `
     <svg class="road-svg" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true" style="height:${H * 0.62}px">
       <path class="edge" d="${d}"/><path class="asphalt" d="${d}"/><path class="paint" d="${d}"/><path class="done" d="${d}"/>
@@ -265,7 +265,7 @@
     ${stops.map((s, k) => `
       <div class="stop${s.next ? " next" : ""}" style="left:${pts[k][0] > 500 ? 17 : 83}%;top:${(pts[k][1] / H) * 100}%">
         <div class="stop-card">
-          ${s.img ? `<img src="${esc(s.img)}" alt="" loading="lazy">` : ""}
+          ${s.img ? `<img src="${esc(s.img.replace(/\.jpg$/, "-800.jpg"))}" alt="" loading="lazy" decoding="async">` : ""}
           <div><small>${esc(s.when)}</small><h4>${esc(s.title)}</h4><p>${esc(s.text || "")}</p><p style="margin-top:.5rem"><a href="${s.link}">${s.linkText}</a></p></div>
         </div>
       </div>`).join("")}`;
@@ -312,7 +312,7 @@
   masonry.innerHTML = mixed.map((x, k) => `
     <button class="shot" type="button" data-k="${k}" data-trip="${x.trip}" aria-label="${esc(x.caption || x.name)}">
       ${x.type === "img"
-        ? `<img src="${esc(x.src)}" width="${x.w}" height="${x.h}" alt="${esc(x.caption || x.name)}" loading="lazy" decoding="async">`
+        ? `<img src="${esc(x.src.replace(/\.jpg$/, "-800.jpg"))}" srcset="${esc(x.src.replace(/\.jpg$/, "-800.jpg"))} 800w, ${esc(x.src)} 1600w" sizes="(max-width: 700px) 50vw, 25vw" width="${x.w}" height="${x.h}" alt="${esc(x.caption || x.name)}" loading="lazy" decoding="async">`
         : `<video muted loop playsinline preload="none" poster="${esc(x.poster)}" src="${esc(x.src)}"></video><span class="clip-badge">CLIP</span>`}
       <figcaption>${esc(x.caption || "")}<br><small style="color:var(--amber)">${esc(x.name)}</small></figcaption>
     </button>`).join("");
@@ -367,7 +367,7 @@
         ${r.video ? `<button class="sound" type="button" aria-label="Turn sound on">${icon("mute")}</button>` : ""}
       </div>
       <div class="reel-info">
-        <p class="kicker" style="margin-bottom:.6rem">${esc(t.kicker || "Reel")}</p>
+        <p class="kicker" style="margin-bottom:.6rem">Reel · ${esc(monthYear(t.recorded))}</p>
         <h3>${esc(r.hook)}</h3>
         <p>${esc(r.blurb || "")}</p>
         <div class="tags">${(r.tags || []).map((x) => `<span>${esc(x)}</span>`).join("")}</div>

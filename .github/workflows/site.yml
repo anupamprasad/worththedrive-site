@@ -35,12 +35,14 @@ jobs:
         run: |
           if [[ -z "$YT_API_KEY" ]]; then echo "::warning::YT_API_KEY secret not set; skipping YouTube sync"; exit 0; fi
           node scripts/sync-youtube.mjs
+      - name: Refresh structured data and sitemap
+        run: node scripts/build-seo.mjs
       - name: Commit changes
         run: |
-          if [[ -n "$(git status --porcelain data)" ]]; then
+          if [[ -n "$(git status --porcelain data index.html sitemap.xml)" ]]; then
             git config user.name "wtd-sync-bot"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-            git add data
+            git add data index.html sitemap.xml
             git commit -m "chore(data): sync YouTube stats $(date -u +'%Y-%m-%d %H:%M')"
             git push
           fi

@@ -1,6 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.worththedrive.in/</loc><changefreq>daily</changefreq><priority>1.0</priority></url>
-  <url><loc>https://www.worththedrive.in/about.html</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://www.worththedrive.in/contact.html</loc><changefreq>yearly</changefreq><priority>0.6</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://www.worththedrive.in/</loc>
+    <lastmod>2026-12-18</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/gK-XB2vwiBE/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Chitkul Road Trip in Snow: Worth The Drive? | India&apos;s Last Village</video:title>
+      <video:description>Greater Noida West to India&apos;s last village in an MG Hector. Chitkul road trip in December snow: we drove from Greater Noida West to India&apos;s last village in an MG Hector, with a night in Kufri. You&apos;ll ride along on the snow-covered Sangla–Chitkul road, hear the</video:description>
+      <video:player_loc>https://www.youtube.com/embed/gK-XB2vwiBE</video:player_loc>
+      <video:duration>658</video:duration>
+      <video:view_count>668</video:view_count>
+      <video:publication_date>2026-12-18T12:21:43Z</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://www.worththedrive.in/about.html">Worth The Drive?</video:uploader>
+    </video:video>
+    <image:image><image:loc>https://www.worththedrive.in/assets/trips/chitkul/img/chitkul-01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.worththedrive.in/assets/trips/chitkul/img/chitkul-02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.worththedrive.in/assets/trips/chitkul/img/chitkul-03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.worththedrive.in/assets/trips/chitkul/img/chitkul-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.worththedrive.in/assets/trips/chitkul/img/chitkul-05.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.worththedrive.in/assets/trips/chitkul/img/chitkul-06.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.worththedrive.in/assets/trips/chitkul/img/chitkul-07.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.worththedrive.in/assets/trips/chitkul/img/chitkul-08.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.worththedrive.in/assets/trips/chitkul/img/chitkul-09.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.worththedrive.in/assets/trips/chitkul/img/chitkul-10.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.worththedrive.in/assets/trips/chopta/img/chopta-01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.worththedrive.in/assets/trips/chopta/img/chopta-02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.worththedrive.in/assets/trips/chopta/img/chopta-03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.worththedrive.in/assets/trips/chopta/img/chopta-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.worththedrive.in/assets/trips/chopta/img/chopta-05.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.worththedrive.in/assets/trips/chopta/img/chopta-06.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.worththedrive.in/assets/trips/chopta/img/chopta-07.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.worththedrive.in/assets/trips/chopta/img/chopta-08.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.worththedrive.in/assets/trips/chopta/img/chopta-09.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.worththedrive.in/assets/trips/chopta/img/chopta-10.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.worththedrive.in/about.html</loc>
+    <image:image><image:loc>https://www.worththedrive.in/assets/brand/logo-512.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://www.worththedrive.in/contact.html</loc>
+  </url>
 </urlset>

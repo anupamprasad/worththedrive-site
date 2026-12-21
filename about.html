@@ -3,10 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>About Us | Worth The Drive?</title>
+  <title>About Us: Anupam Prasad &amp; Dr. Neha Shrivastava | Worth The Drive?</title>
   <meta name="description" content="Meet the founders of Worth The Drive?: Anupam Prasad, a project manager who plans road trips like projects, and Dr. Neha Shrivastava, a dentist who inspects highway washrooms like a molar.">
   <link rel="canonical" href="https://www.worththedrive.in/about.html">
   <meta name="theme-color" content="#071a21">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Worth The Drive?">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:url" content="https://www.worththedrive.in/about.html">
+  <meta name="twitter:card" content="summary_large_image">
   <meta property="og:title" content="About Worth The Drive?">
   <meta property="og:description" content="Two day jobs, one question: is it really worth the drive?">
   <meta property="og:image" content="https://www.worththedrive.in/assets/brand/og-image.jpg">
@@ -16,6 +22,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..900&family=Manrope:wght@400..800&family=JetBrains+Mono:wght@500;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/site.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"AboutPage","url":"https://www.worththedrive.in/about.html","name":"About Worth The Drive?","mainEntity":{"@type":"Organization","@id":"https://www.worththedrive.in/#org","name":"Worth The Drive?","url":"https://www.worththedrive.in/","sameAs":["https://www.youtube.com/@WorthTheDriveIN"],"founder":[{"@type":"Person","name":"Anupam Prasad","jobTitle":"Project Manager","description":"Co-founder of Worth The Drive?, travel enthusiast who plans road trips like projects."},{"@type":"Person","name":"Dr. Neha Shrivastava","honorificPrefix":"Dr.","jobTitle":"Dentist","description":"Co-founder of Worth The Drive?, travel enthusiast and the channel's washroom and comfort critic."}]}}
+  </script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -233,9 +242,10 @@
   </div>
 </footer>
 
-<script src="assets/js/config.js"></script>
-<script src="assets/js/site.js"></script>
+<script src="assets/js/config.js" defer></script>
+<script src="assets/js/site.js" defer></script>
 <script>
+addEventListener("DOMContentLoaded", () => {
   // licence cards tilt toward the pointer
   if (matchMedia("(hover: hover) and (prefers-reduced-motion: no-preference)").matches) {
     document.querySelectorAll("[data-tilt]").forEach((c) => {
@@ -253,6 +263,7 @@
     const ig = r.profile || (window.WTD_CONFIG || {}).instagram;
     document.querySelectorAll("[data-instagram]").forEach((a) => (ig ? (a.href = ig) : a.remove()));
   }).catch(() => {});
+});
 </script>
 </body>
 </html>

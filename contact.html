@@ -3,10 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <title>Contact Us | Worth The Drive?</title>
+  <title>Contact Us: Suggest a Road Trip or Collaborate | Worth The Drive?</title>
   <meta name="description" content="Share feedback, suggest a place you'd like us to drive to, or collaborate with Worth The Drive?. We're listening while driving.">
   <link rel="canonical" href="https://www.worththedrive.in/contact.html">
   <meta name="theme-color" content="#071a21">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Worth The Drive?">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:url" content="https://www.worththedrive.in/contact.html">
+  <meta name="twitter:card" content="summary_large_image">
   <meta property="og:title" content="Contact Worth The Drive?">
   <meta property="og:description" content="Feedback, a place you want us to drive to, or a collaboration: we're listening while driving.">
   <meta property="og:image" content="https://www.worththedrive.in/assets/brand/og-image.jpg">
@@ -16,6 +22,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,500..900&family=Manrope:wght@400..800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/site.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"ContactPage","url":"https://www.worththedrive.in/contact.html","name":"Contact Worth The Drive?","mainEntity":{"@type":"Organization","@id":"https://www.worththedrive.in/#org","name":"Worth The Drive?","email":"worththedrivein@gmail.com","contactPoint":{"@type":"ContactPoint","contactType":"collaborations and feedback","email":"worththedrivein@gmail.com","availableLanguage":["English","Hindi"]}}}
+  </script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -61,10 +70,12 @@
           <h2>Send us a note</h2>
           <fieldset class="topics">
             <legend>What's it about? (optional)</legend>
+            <div class="chips">
             <label><input type="radio" name="topic" value="feedback"><span>💬 Feedback</span></label>
             <label><input type="radio" name="topic" value="suggest"><span>📍 Suggest a place</span></label>
             <label><input type="radio" name="topic" value="collab"><span>🤝 Collaborate</span></label>
             <label><input type="radio" name="topic" value="other"><span>✨ Something else</span></label>
+            </div>
           </fieldset>
 
           <div class="field">
@@ -167,9 +178,9 @@
   </div>
 </footer>
 
-<script src="assets/js/config.js"></script>
-<script src="assets/js/site.js"></script>
-<script src="assets/js/validate.js"></script>
-<script src="assets/js/contact.js"></script>
+<script src="assets/js/config.js" defer></script>
+<script src="assets/js/site.js" defer></script>
+<script src="assets/js/validate.js" defer></script>
+<script src="assets/js/contact.js" defer></script>
 </body>
 </html>
