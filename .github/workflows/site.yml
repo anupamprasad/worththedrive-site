@@ -63,6 +63,10 @@ jobs:
           mkdir -p _site
           cp -R index.html about.html contact.html 404.html robots.txt sitemap.xml CNAME assets data _site/
           touch _site/.nojekyll
+          # version-stamp scripts and styles so browsers never pair a new page with a cached old script
+          V="${GITHUB_SHA::8}"
+          sed -i -E "s#(src|href)=\"(/?assets/(js|css)/[a-z-]+\.(js|css))\"#\1=\"\2?v=$V\"#g" _site/*.html
+          grep -c "?v=$V" _site/index.html
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:

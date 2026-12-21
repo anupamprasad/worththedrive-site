@@ -112,7 +112,7 @@ async function syncYouTube() {
     }
   }
   videos.sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
-  const totals = videos.reduce((a, v) => ({ likes: a.likes + v.likes, comments: a.comments + v.comments }), { likes: 0, comments: 0 });
+  const totals = videos.reduce((a, v) => ({ views: a.views + v.views, likes: a.likes + v.likes, comments: a.comments + v.comments }), { views: 0, likes: 0, comments: 0 });
 
   const data = {
     updated: new Date().toISOString(),
@@ -122,7 +122,10 @@ async function syncYouTube() {
       handle: ch.snippet.customUrl || HANDLE,
       url: `https://www.youtube.com/${HANDLE}`,
       subscribers: +ch.statistics.subscriberCount || 0,
-      views: +ch.statistics.viewCount || 0,
+      // YouTube refreshes the channel's total views only every day or two, so it can trail the live
+      // per-video counts (e.g. channel 662 vs video 679). Show whichever is higher so the numbers agree.
+      views: Math.max(+ch.statistics.viewCount || 0, totals.views),
+      channelReportedViews: +ch.statistics.viewCount || 0,
       videos: videos.filter((v) => !v.isShort).length,
       likes: totals.likes,
       comments: totals.comments,
