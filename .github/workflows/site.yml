@@ -73,3 +73,31 @@ jobs:
           path: _site
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  # When a trip's YouTube video has just gone Public, post its reel to Instagram (@worththedrivein).
+  # Runs after the deploy so the reel file is already live on the website for Instagram to fetch.
+  promote:
+    needs: deploy
+    if: ${{ !cancelled() && needs.deploy.result == 'success' }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Post new reels to Instagram
+        env:
+          IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
+        run: node scripts/instagram-autopost.mjs
+      - name: Save Instagram links
+        if: ${{ always() }}
+        run: |
+          if [[ -n "$(git status --porcelain data/reels.json)" ]]; then
+            git config user.name "wtd-sync-bot"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data/reels.json
+            git commit -m "chore(instagram): record posted reels"
+            git pull --rebase && git push
+          fi

@@ -1,6 +1,7 @@
 {
   "profile": "https://www.instagram.com/worththedrivein/",
-  "note": "Set 'profile' to your Instagram profile URL and each reel's 'permalink' to its instagram.com/reel/... link. With IG_ACCESS_TOKEN set, the sync job fills these automatically.",
+  "autopostSince": "2026-12-21T12:00:00Z",
+  "note": "Reels post to Instagram automatically once their YouTube video is Public and published on/after autopostSince (scripts/instagram-autopost.mjs). Set \"autopost\": false on a reel to skip it.",
   "reels": [
     {
       "trip": "chitkul",
