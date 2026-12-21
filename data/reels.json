@@ -1,0 +1,40 @@
+{
+  "profile": null,
+  "note": "Set 'profile' to your Instagram profile URL and each reel's 'permalink' to its instagram.com/reel/... link. With IG_ACCESS_TOKEN set, the sync job fills these automatically.",
+  "reels": [
+    {
+      "trip": "chitkul",
+      "permalink": null,
+      "video": "assets/trips/chitkul/reel.mp4",
+      "poster": "assets/trips/chitkul/reel.jpg",
+      "hook": "Would you drive to India's last village in December snow? ❄️🚙",
+      "tags": [
+        "#chitkul",
+        "#kinnaur",
+        "#himachalpradesh",
+        "#roadtripindia",
+        "#indiaslastvillage",
+        "#sangla"
+      ],
+      "blurb": "Snow on the Sangla–Chitkul road, India's last village and the stay that had hot water in December.",
+      "youtube": "gK-XB2vwiBE"
+    },
+    {
+      "trip": "chopta",
+      "permalink": null,
+      "video": "assets/trips/chopta/reel.mp4",
+      "poster": "assets/trips/chopta/reel.jpg",
+      "hook": "Would you trek to the world's highest Shiva temple? 🏔️🙏",
+      "tags": [
+        "#chopta",
+        "#tungnath",
+        "#chandrashila",
+        "#uttarakhand",
+        "#uttarakhandtourism",
+        "#panchkedar"
+      ],
+      "blurb": "Rhododendron forests, the climb to Tungnath at ~3,680 m and snow at Chandrashila: the whole trek, fast-forwarded.",
+      "youtube": "iLk-HZS6I6c"
+    }
+  ]
+}

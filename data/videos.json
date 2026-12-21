@@ -1,0 +1,93 @@
+{
+  "updated": "2026-12-21T05:37:25+00:00",
+  "channel": {
+    "id": "UCiQWq1pO8wXEqw2kUC6kCiw",
+    "title": "Worth The Drive",
+    "handle": "@worththedrivein",
+    "url": "https://www.youtube.com/@WorthTheDriveIN",
+    "subscribers": 118,
+    "views": 662,
+    "videos": 1,
+    "likes": 116,
+    "comments": 16
+  },
+  "videos": [
+    {
+      "id": "gK-XB2vwiBE",
+      "title": "Chitkul Road Trip in Snow: Worth The Drive? | India's Last Village",
+      "summary": "Chitkul road trip in December snow: we drove from Greater Noida West to India's last village in an MG Hector, with a night in Kufri. You'll ride along on the snow-covered Sangla–Chitkul road, hear the…",
+      "chapters": [
+        {
+          "t": 0,
+          "label": "Intro"
+        },
+        {
+          "t": 25,
+          "label": "Day 1: Shimla"
+        },
+        {
+          "t": 66,
+          "label": "The Drive"
+        },
+        {
+          "t": 131,
+          "label": "Snowfall at Batseri"
+        },
+        {
+          "t": 197,
+          "label": "The Road to Chitkul"
+        },
+        {
+          "t": 255,
+          "label": "Arriving in Chitkul"
+        },
+        {
+          "t": 318,
+          "label": "Playing in the Snow"
+        },
+        {
+          "t": 410,
+          "label": "Life in India's Last Village"
+        },
+        {
+          "t": 487,
+          "label": "The Last Village Signs"
+        },
+        {
+          "t": 535,
+          "label": "Local Voices"
+        },
+        {
+          "t": 549,
+          "label": "The Drive Back"
+        },
+        {
+          "t": 582,
+          "label": "Day 3 & the Drive Home"
+        },
+        {
+          "t": 620,
+          "label": "The Verdict"
+        }
+      ],
+      "tags": [
+        "batseri",
+        "chitkul",
+        "chitkul in december",
+        "chitkul road trip",
+        "chitkul snowfall",
+        "delhi to chitkul",
+        "delhi to chitkul by road",
+        "himachal road trip"
+      ],
+      "publishedAt": "2026-12-18T12:21:43Z",
+      "seconds": 658,
+      "duration": "10:58",
+      "isShort": false,
+      "views": 668,
+      "likes": 116,
+      "comments": 16,
+      "thumbnail": "https://i.ytimg.com/vi/gK-XB2vwiBE/maxresdefault.jpg"
+    }
+  ]
+}

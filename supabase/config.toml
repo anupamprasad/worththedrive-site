@@ -1,0 +1,7 @@
+# Minimal Supabase CLI config for this site. `supabase link --project-ref <ref>` fills in the rest.
+project_id = "worththedrive"
+
+[functions.contact]
+# The site calls the function with the public anon/publishable key; the function does its own
+# validation, honeypot, timing and rate-limit checks, so gateway JWT verification is not needed.
+verify_jwt = false

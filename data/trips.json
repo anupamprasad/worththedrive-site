@@ -1,0 +1,434 @@
+{
+  "trips": [
+    {
+      "slug": "chitkul",
+      "videoId": "gK-XB2vwiBE",
+      "destination": "Chitkul, Kinnaur, Himachal Pradesh, India",
+      "lat": 31.3531,
+      "lon": 78.4355,
+      "recorded": "2026-12-12",
+      "accent": "#F2B544",
+      "kicker": "HONEST ROAD TRIP · DECEMBER",
+      "title": "Chitkul by Road",
+      "subtitle": "Greater Noida West to India's last village in an MG Hector",
+      "hook": "India's last village, buried in fresh snow",
+      "stats": [
+        {
+          "value": "11,320 ft",
+          "label": "altitude (village sign)"
+        },
+        {
+          "value": "~2 / −10 °C",
+          "label": "Dec day / night average"
+        },
+        {
+          "value": "2 days",
+          "label": "drive from Delhi NCR"
+        },
+        {
+          "value": "4x4",
+          "label": "recommended in winter"
+        }
+      ],
+      "scorecard": {
+        "subtitle": "Greater Noida West → Chitkul (Dec)",
+        "items": [
+          {
+            "icon": "washroom",
+            "label": "Clean washrooms",
+            "value": 3,
+            "note": "Clean till Ambala; average in the hills"
+          },
+          {
+            "icon": "ev",
+            "label": "EV charging",
+            "value": 1,
+            "note": "Only Shimla and a few pumps till Kufri"
+          },
+          {
+            "icon": "fuel",
+            "label": "Fuel stops",
+            "value": 4.5,
+            "note": "Pumps all along; top up by Nathpa"
+          },
+          {
+            "icon": "road",
+            "label": "Road condition",
+            "value": 3,
+            "note": "Mostly good; stones and snow in Kinnaur"
+          },
+          {
+            "icon": "locals",
+            "label": "Locals say",
+            "value": 4,
+            "note": "Clear asks: clean roads, fewer crowds"
+          }
+        ],
+        "verdict": "worth_it",
+        "verdict_note": "Yes, with a 4x4 and a careful daytime drive through Kinnaur"
+      },
+      "goodbad": {
+        "title": "Chitkul in December: the honest take",
+        "good": [
+          "Fairy-tale fresh snow and quiet lanes",
+          "Living culture: sheep, water mill, wooden temple",
+          "Sangla–Chitkul road is well built",
+          "Fuel is never a worry",
+          "Warm stay with hot running water"
+        ],
+        "bad": [
+          "Falling stones on the Kinnaur stretch",
+          "Snow-covered road: a 4x4 is needed",
+          "Almost no EV charging past Kufri",
+          "Average washrooms once in the hills",
+          "Bitter cold: around −10 °C at night"
+        ]
+      },
+      "cover": "assets/trips/chitkul/img/chitkul-01.jpg",
+      "gallery": [
+        {
+          "src": "assets/trips/chitkul/img/chitkul-01.jpg",
+          "w": 1600,
+          "h": 1067,
+          "caption": "Chitkul by Road",
+          "chapter": "Intro"
+        },
+        {
+          "src": "assets/trips/chitkul/img/chitkul-02.jpg",
+          "w": 1600,
+          "h": 1067,
+          "caption": "The Baspa river winds past riverside camps",
+          "chapter": "Intro"
+        },
+        {
+          "src": "assets/trips/chitkul/img/chitkul-03.jpg",
+          "w": 1600,
+          "h": 1067,
+          "caption": "Rush hour in Chitkul: a sheep flock and its guard dog",
+          "chapter": "Intro"
+        },
+        {
+          "src": "assets/trips/chitkul/img/chitkul-04.jpg",
+          "w": 1600,
+          "h": 1067,
+          "caption": "Kath-kuni: layers of stone and timber built to last",
+          "chapter": "Intro"
+        },
+        {
+          "src": "assets/trips/chitkul/img/chitkul-05.jpg",
+          "w": 1600,
+          "h": 1067,
+          "caption": "The sign says it all: India's last village, 11,320 ft",
+          "chapter": "Intro"
+        },
+        {
+          "src": "assets/trips/chitkul/img/chitkul-06.jpg",
+          "w": 1600,
+          "h": 1067,
+          "caption": "The green bridge over the Baspa",
+          "chapter": "Intro"
+        },
+        {
+          "src": "assets/trips/chitkul/img/chitkul-07.jpg",
+          "w": 902,
+          "h": 1600,
+          "caption": "Christ Church, Shimla's best-known landmark",
+          "chapter": "Day 1: Shimla"
+        },
+        {
+          "src": "assets/trips/chitkul/img/chitkul-08.jpg",
+          "w": 1600,
+          "h": 902,
+          "caption": "One of those 'stop the car' moments",
+          "chapter": "The Drive"
+        },
+        {
+          "src": "assets/trips/chitkul/img/chitkul-09.jpg",
+          "w": 1600,
+          "h": 902,
+          "caption": "Orchards resting under the snow",
+          "chapter": "Snowfall at Batseri"
+        },
+        {
+          "src": "assets/trips/chitkul/img/chitkul-10.jpg",
+          "w": 1600,
+          "h": 1067,
+          "caption": "Guesthouses line the snowy main road",
+          "chapter": "Arriving in Chitkul"
+        },
+        {
+          "src": "assets/trips/chitkul/img/chitkul-11.jpg",
+          "w": 1600,
+          "h": 1067,
+          "caption": "Snow still falling as we play",
+          "chapter": "Playing in the Snow"
+        },
+        {
+          "src": "assets/trips/chitkul/img/chitkul-12.jpg",
+          "w": 1600,
+          "h": 1067,
+          "caption": "Mountain dogs: gentle and everywhere",
+          "chapter": "Life in India's Last Village"
+        },
+        {
+          "src": "assets/trips/chitkul/img/chitkul-13.jpg",
+          "w": 1600,
+          "h": 1067,
+          "caption": "Remove shoes at temples: carry thick socks",
+          "chapter": "Life in India's Last Village"
+        },
+        {
+          "src": "assets/trips/chitkul/img/chitkul-14.jpg",
+          "w": 1600,
+          "h": 902,
+          "caption": "A roadside stop to stretch our legs",
+          "chapter": "The Drive Back"
+        }
+      ],
+      "clips": [
+        {
+          "src": "assets/trips/chitkul/clips/chitkul-clip-01.mp4",
+          "poster": "assets/trips/chitkul/clips/chitkul-clip-01.jpg",
+          "caption": "Day 1: a wet, misty afternoon on Shimla's Ridge"
+        },
+        {
+          "src": "assets/trips/chitkul/clips/chitkul-clip-02.mp4",
+          "poster": "assets/trips/chitkul/clips/chitkul-clip-02.jpg",
+          "caption": "Original sound: warm inside, white outside"
+        },
+        {
+          "src": "assets/trips/chitkul/clips/chitkul-clip-03.mp4",
+          "poster": "assets/trips/chitkul/clips/chitkul-clip-03.jpg",
+          "caption": "Snow-dusted peaks above the valley"
+        },
+        {
+          "src": "assets/trips/chitkul/clips/chitkul-clip-04.mp4",
+          "poster": "assets/trips/chitkul/clips/chitkul-clip-04.jpg",
+          "caption": "Original sound: crunching across the bridge"
+        }
+      ],
+      "reel": {
+        "src": "assets/trips/chitkul/reel.mp4",
+        "poster": "assets/trips/chitkul/reel.jpg",
+        "hook": "Would you drive to India's last village in December snow? ❄️🚙",
+        "tags": [
+          "#chitkul",
+          "#kinnaur",
+          "#himachalpradesh",
+          "#roadtripindia",
+          "#indiaslastvillage",
+          "#sangla"
+        ]
+      },
+      "exported": "2026-12-21"
+    },
+    {
+      "slug": "chopta",
+      "videoId": "iLk-HZS6I6c",
+      "destination": "Chopta, Tungnath & Chandrashila, Rudraprayag, Uttarakhand, India",
+      "lat": 30.4894,
+      "lon": 79.2153,
+      "recorded": "2023-04-15",
+      "accent": "#E4567A",
+      "kicker": "HONEST ROAD TRIP · APRIL",
+      "title": "Chopta, Tungnath & Chandrashila",
+      "subtitle": "Greater Noida West to 4,000 m in an MG Hector, via Rishikesh & Dhari Devi",
+      "hook": "The highest Shiva temple on Earth, by road",
+      "stats": [
+        {
+          "value": "~2,680 m",
+          "label": "Chopta"
+        },
+        {
+          "value": "~3,680 m",
+          "label": "Tungnath temple"
+        },
+        {
+          "value": "~4,000 m",
+          "label": "Chandrashila (sources vary)"
+        },
+        {
+          "value": "2 days",
+          "label": "drive from Delhi NCR"
+        }
+      ],
+      "scorecard": {
+        "subtitle": "Greater Noida West → Chopta (April)",
+        "items": [
+          {
+            "icon": "washroom",
+            "label": "Clean washrooms",
+            "value": 2.5,
+            "note": "Good on the plains; none clean on the trek"
+          },
+          {
+            "icon": "ev",
+            "label": "EV charging",
+            "value": 3,
+            "note": "Fast till Rishikesh; only slow backup beyond"
+          },
+          {
+            "icon": "fuel",
+            "label": "Fuel stops",
+            "value": 4,
+            "note": "Plenty till Rudraprayag; fill up there"
+          },
+          {
+            "icon": "road",
+            "label": "Road condition",
+            "value": 3.5,
+            "note": "Great highway; last 45 km narrow"
+          },
+          {
+            "icon": "locals",
+            "label": "Locals say",
+            "value": 0,
+            "note": "Not captured this trip"
+          }
+        ],
+        "verdict": "worth_it",
+        "verdict_note": "Darshan: May–Jun or Sep–Oct · Snow: Jan–Feb"
+      },
+      "goodbad": {
+        "title": "Chopta & Tungnath: the honest take",
+        "good": [
+          "Smooth highways up to Rudraprayag",
+          "Dhari Devi: a temple in the river",
+          "Rhododendrons in full bloom (April)",
+          "Highest Shiva temple + snow at the top",
+          "Good food at both stays"
+        ],
+        "bad": [
+          "Last 45 km to Chopta: narrow, tiring",
+          "Chandrashila is steep: hard on knees",
+          "Clouds roll in by early afternoon",
+          "Patchy network, no ATMs past Ukhimath",
+          "No clean washrooms on the trek trail"
+        ]
+      },
+      "cover": "assets/trips/chopta/img/chopta-01.jpg",
+      "gallery": [
+        {
+          "src": "assets/trips/chopta/img/chopta-01.jpg",
+          "w": 1600,
+          "h": 1200,
+          "caption": "Chopta, Tungnath & Chandrashila",
+          "chapter": "Intro"
+        },
+        {
+          "src": "assets/trips/chopta/img/chopta-02.jpg",
+          "w": 1600,
+          "h": 902,
+          "caption": "Chopta forest",
+          "chapter": "Intro"
+        },
+        {
+          "src": "assets/trips/chopta/img/chopta-03.jpg",
+          "w": 1600,
+          "h": 1200,
+          "caption": "Chopta sunset point",
+          "chapter": "Intro"
+        },
+        {
+          "src": "assets/trips/chopta/img/chopta-04.jpg",
+          "w": 1600,
+          "h": 902,
+          "caption": "Dhari Devi, near Srinagar (Garhwal)",
+          "chapter": "Intro"
+        },
+        {
+          "src": "assets/trips/chopta/img/chopta-05.jpg",
+          "w": 1600,
+          "h": 1200,
+          "caption": "Chandrashila, ~4,000 m",
+          "chapter": "Intro"
+        },
+        {
+          "src": "assets/trips/chopta/img/chopta-06.jpg",
+          "w": 1600,
+          "h": 902,
+          "caption": "Tungnath, ~3,680 m",
+          "chapter": "Intro"
+        },
+        {
+          "src": "assets/trips/chopta/img/chopta-07.jpg",
+          "w": 1600,
+          "h": 902,
+          "caption": "Moustache Riverside, Rishikesh",
+          "chapter": "Night 1: Rishikesh"
+        },
+        {
+          "src": "assets/trips/chopta/img/chopta-08.jpg",
+          "w": 1200,
+          "h": 1600,
+          "caption": "Dhari Devi, near Srinagar (Garhwal)",
+          "chapter": "Day 2: Dhari Devi"
+        },
+        {
+          "src": "assets/trips/chopta/img/chopta-09.jpg",
+          "w": 1200,
+          "h": 1600,
+          "caption": "Chopta Resort",
+          "chapter": "Chopta: Mini Switzerland"
+        },
+        {
+          "src": "assets/trips/chopta/img/chopta-10.jpg",
+          "w": 1600,
+          "h": 902,
+          "caption": "Chopta",
+          "chapter": "Day 3: Trek to Tungnath"
+        },
+        {
+          "src": "assets/trips/chopta/img/chopta-11.jpg",
+          "w": 1600,
+          "h": 902,
+          "caption": "Tungnath trek gate",
+          "chapter": "Day 3: Trek to Tungnath"
+        },
+        {
+          "src": "assets/trips/chopta/img/chopta-12.jpg",
+          "w": 1600,
+          "h": 1200,
+          "caption": "Tungnath, ~3,680 m",
+          "chapter": "Tungnath: Highest Shiva Temple"
+        }
+      ],
+      "clips": [
+        {
+          "src": "assets/trips/chopta/clips/chopta-clip-01.mp4",
+          "poster": "assets/trips/chopta/clips/chopta-clip-01.jpg",
+          "caption": "Near Rishikesh"
+        },
+        {
+          "src": "assets/trips/chopta/clips/chopta-clip-02.mp4",
+          "poster": "assets/trips/chopta/clips/chopta-clip-02.jpg",
+          "caption": "Moustache Riverside, Rishikesh"
+        },
+        {
+          "src": "assets/trips/chopta/clips/chopta-clip-03.mp4",
+          "poster": "assets/trips/chopta/clips/chopta-clip-03.jpg",
+          "caption": "Ukhimath – Chopta road"
+        },
+        {
+          "src": "assets/trips/chopta/clips/chopta-clip-04.mp4",
+          "poster": "assets/trips/chopta/clips/chopta-clip-04.jpg",
+          "caption": "Chopta"
+        }
+      ],
+      "reel": {
+        "src": "assets/trips/chopta/reel.mp4",
+        "poster": "assets/trips/chopta/reel.jpg",
+        "hook": "Would you trek to the world's highest Shiva temple? 🏔️🙏",
+        "tags": [
+          "#chopta",
+          "#tungnath",
+          "#chandrashila",
+          "#uttarakhand",
+          "#uttarakhandtourism",
+          "#panchkedar"
+        ]
+      },
+      "exported": "2026-12-21"
+    }
+  ]
+}
