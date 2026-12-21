@@ -4,7 +4,7 @@
     {
       "id": "chitkul-photos",
       "type": "carousel",
-      "approved": false,
+      "approved": true,
       "notBefore": null,
       "items": [
         "assets/social/chitkul/photo-01.jpg",
@@ -18,25 +18,28 @@
         "assets/social/chitkul/photo-09.jpg",
         "assets/social/chitkul/photo-10.jpg"
       ],
-      "caption": "India's last village, buried in fresh snow ❄️\n📍 Chitkul, Kinnaur, Himachal Pradesh · 11,320 ft · December\n\n10 frames from our drive up from Greater Noida West in an MG Hector:\n1️⃣ The sign that says it all\n2️⃣ The Baspa valley under snow\n3️⃣ The green bridge over the Baspa\n4️⃣ Rush hour: a sheep flock and its guard dog\n5️⃣ Kath-kuni temple: stone and timber built to last\n6️⃣ Snow still falling as we play\n7️⃣ Mountain dogs: gentle and everywhere\n8️⃣ Guesthouses along the snowy main road\n9️⃣ Orchards resting under the snow\n🔟 A 'stop the car' moment above the clouds\n\nOur honest verdict: worth the drive ✅ (in December, a 4x4 is strongly recommended)\n\n🎬 Full vlog on YouTube: link in bio\n🗺️ Scorecard, photos & tips: worththedrive.in\n\nWhich frame is your favourite? Tell us 👇\n\n#chitkul #kinnaur #himachalpradesh #indiaslastvillage #sangla #baspa #snowfall #himachaltourism #roadtripindia #indiaroadtrip #travelindia #wintertravel #worththedrive"
+      "caption": "India's last village, buried in fresh snow ❄️\n📍 Chitkul, Kinnaur, Himachal Pradesh · 11,320 ft · December\n\n10 frames from our drive up from Greater Noida West in an MG Hector:\n1️⃣ The sign that says it all\n2️⃣ The Baspa valley under snow\n3️⃣ The green bridge over the Baspa\n4️⃣ Rush hour: a sheep flock and its guard dog\n5️⃣ Kath-kuni temple: stone and timber built to last\n6️⃣ Snow still falling as we play\n7️⃣ Mountain dogs: gentle and everywhere\n8️⃣ Guesthouses along the snowy main road\n9️⃣ Orchards resting under the snow\n🔟 A 'stop the car' moment above the clouds\n\nOur honest verdict: worth the drive ✅ (in December, a 4x4 is strongly recommended)\n\n🎬 Full vlog on YouTube: link in bio\n🗺️ Scorecard, photos & tips: worththedrive.in\n\nWhich frame is your favourite? Tell us 👇\n\n#chitkul #kinnaur #himachalpradesh #indiaslastvillage #sangla #baspa #snowfall #himachaltourism #roadtripindia #indiaroadtrip #travelindia #wintertravel #worththedrive",
+      "approvedAt": "2026-12-21"
     },
     {
       "id": "chitkul-reel-bridge",
       "type": "reel",
-      "approved": false,
+      "approved": true,
       "notBefore": "2026-12-22T12:00:00Z",
       "video": "assets/social/chitkul/reel-bridge.mp4",
       "cover": "assets/social/chitkul/reel-bridge.jpg",
-      "caption": "Crossing the green bridge over the Baspa in fresh snow 🌉❄️\n🔊 Sound on: that crunch is fresh snow under our tyres. No music, just the road.\n\n📍 Chitkul, Kinnaur, Himachal Pradesh · December\nThe Sangla–Chitkul road was fully snow-covered: drive slow, and take a 4x4 if you can.\n\n🎬 Full vlog: link in bio · 🗺️ worththedrive.in\n\nWould you drive this? 👇\n\n#chitkul #kinnaur #baspa #snowdrive #himachalpradesh #roadtripindia #indiaroadtrip #snowfall #worththedrive"
+      "caption": "Crossing the green bridge over the Baspa in fresh snow 🌉❄️\n🔊 Sound on: that crunch is fresh snow under our tyres. No music, just the road.\n\n📍 Chitkul, Kinnaur, Himachal Pradesh · December\nThe Sangla–Chitkul road was fully snow-covered: drive slow, and take a 4x4 if you can.\n\n🎬 Full vlog: link in bio · 🗺️ worththedrive.in\n\nWould you drive this? 👇\n\n#chitkul #kinnaur #baspa #snowdrive #himachalpradesh #roadtripindia #indiaroadtrip #snowfall #worththedrive",
+      "approvedAt": "2026-12-21"
     },
     {
       "id": "chitkul-reel-stay",
       "type": "reel",
-      "approved": false,
+      "approved": true,
       "notBefore": "2026-12-23T12:00:00Z",
       "video": "assets/social/chitkul/reel-stay.mp4",
       "cover": "assets/social/chitkul/reel-stay.jpg",
-      "caption": "Warm inside, white outside 🚙❄️\nSnowy forests all the way in to India's last village.\n\n📍 Chitkul, Kinnaur, Himachal Pradesh · December\nTip: carry gloves, a warm cap and thick socks: nights here drop to about −10 °C.\n\n🎬 Full vlog: link in bio · 🗺️ worththedrive.in\n\nSave this for your winter trip 🔖\n\n#chitkul #kinnaur #himachalpradesh #snowfall #wintertravel #roadtripindia #indiaroadtrip #himachaltourism #worththedrive"
+      "caption": "Warm inside, white outside 🚙❄️\nSnowy forests all the way in to India's last village.\n\n📍 Chitkul, Kinnaur, Himachal Pradesh · December\nTip: carry gloves, a warm cap and thick socks: nights here drop to about −10 °C.\n\n🎬 Full vlog: link in bio · 🗺️ worththedrive.in\n\nSave this for your winter trip 🔖\n\n#chitkul #kinnaur #himachalpradesh #snowfall #wintertravel #roadtripindia #indiaroadtrip #himachaltourism #worththedrive",
+      "approvedAt": "2026-12-21"
     }
   ]
 }
