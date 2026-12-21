@@ -1,4 +1,7 @@
 // Shared behaviour for every page: header, mobile menu, reveal-on-scroll, icon sprite, YouTube dialog.
+// Always serve the live site over HTTPS (the contact form only accepts https origins).
+if (location.protocol === "http:" && /(^|\.)worththedrive\.in$/.test(location.hostname)) location.replace("https://www.worththedrive.in" + location.pathname + location.search + location.hash);
+
 const WTD = (window.WTD = window.WTD || {});
 
 WTD.icons = {
