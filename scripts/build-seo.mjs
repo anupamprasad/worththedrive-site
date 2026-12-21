@@ -36,7 +36,7 @@ const faq = [...index.matchAll(/<details[^>]*><summary>(?:<span[^>]*>[^<]*<\/spa
 const org = {
   "@type": "Organization", "@id": `${SITE}/#org`, name: "Worth The Drive?", alternateName: "WorthTheDriveIN", url: `${SITE}/`,
   logo: { "@type": "ImageObject", url: `${SITE}/assets/brand/logo-512.png`, width: 512, height: 512 },
-  email: "worththedrivein@gmail.com", sameAs: [channel?.url || "https://www.youtube.com/@WorthTheDriveIN"],
+  email: "worththedrivein@gmail.com", sameAs: [channel?.url || "https://www.youtube.com/@WorthTheDriveIN", "https://www.instagram.com/worththedrivein/"],
   founder: [{ "@type": "Person", name: "Anupam Prasad", jobTitle: "Project Manager" }, { "@type": "Person", name: "Dr. Neha Shrivastava", jobTitle: "Dentist" }],
 };
 const graph = [

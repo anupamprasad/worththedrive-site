@@ -617,3 +617,8 @@ dialog::backdrop { background: rgba(3, 12, 16, .88); backdrop-filter: blur(6px);
   .drive-chapters summary, .drive-chapters .chapters { padding-inline: 1.25rem; }
 }
 #drivesUpdated { margin-top: 1.2rem; }
+/* Instagram */
+.nav-ig { width: 42px; height: 42px; padding: 0; justify-content: center; flex: none; }
+.nav-ig svg { width: 20px; height: 20px; }
+.head-aside { display: grid; gap: 1rem; justify-items: start; }
+.cta-actions { display: flex; flex-wrap: wrap; gap: .8rem; }

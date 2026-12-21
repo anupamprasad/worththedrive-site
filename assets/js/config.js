@@ -5,6 +5,6 @@ window.WTD_CONFIG = {
   supabaseAnonKey: "sb_publishable_cNiYs3XHkCE08NzE2jqjeg_v2Jc5tNJ",
   contactFunction: "contact",
   youtube: "https://www.youtube.com/@WorthTheDriveIN",
-  instagram: "", // e.g. "https://www.instagram.com/worththedrivein/"; data/reels.json "profile" also sets it
+  instagram: "https://www.instagram.com/worththedrivein/",
   email: "worththedrivein@gmail.com",
 };
