@@ -12,6 +12,7 @@
 import { readFile, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
+import { pickReviews } from "./lib/reviews.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const KEY = process.env.YT_API_KEY;
@@ -136,6 +137,40 @@ async function syncYouTube() {
   return writeIfChanged("data/videos.json", data, ["updated"]);
 }
 
+// Top viewer comments across every public video -> data/reviews.json ("Words from Our Subscribers").
+// Rebuilt from YouTube on every run, so an edited or deleted comment follows on the site. To keep one
+// off the site, add its id to "hidden" in that file.
+async function syncReviews() {
+  const { channel, videos } = JSON.parse(await readFile(path.join(ROOT, "data/videos.json"), "utf8"));
+  const old = JSON.parse(await readFile(path.join(ROOT, "data/reviews.json"), "utf8").catch(() => "{}"));
+  const comments = [];
+  for (const v of videos.filter((x) => x.comments > 0)) {
+    let pageToken = "";
+    for (let page = 0; page < 5; page++) { // up to 500 threads a video
+      let r;
+      try {
+        r = await yt("commentThreads", { part: "snippet", videoId: v.id, order: "relevance", textFormat: "plainText", maxResults: 100, ...(pageToken && { pageToken }) });
+      } catch (e) {
+        if (/commentsDisabled/.test(String(e))) break;
+        throw e; // keep the previous file rather than publish a partial list
+      }
+      for (const t of r.items) {
+        const c = t.snippet.topLevelComment;
+        comments.push({
+          id: c.id, videoId: v.id, author: c.snippet.authorDisplayName, authorId: c.snippet.authorChannelId?.value || c.snippet.authorDisplayName,
+          text: c.snippet.textDisplay.trim(), likes: +c.snippet.likeCount || 0, publishedAt: c.snippet.publishedAt,
+        });
+      }
+      pageToken = r.nextPageToken || "";
+      if (!pageToken) break;
+    }
+  }
+  const hidden = old.hidden || [];
+  const reviews = pickReviews(comments, { ownerId: channel.id, hidden });
+  console.log(`reviews: ${reviews.length} picked from ${comments.length} comments`);
+  return writeIfChanged("data/reviews.json", { updated: new Date().toISOString(), hidden, reviews }, ["updated"]);
+}
+
 async function syncInstagram() {
   const token = process.env.IG_ACCESS_TOKEN;
   if (!token) { console.log("IG_ACCESS_TOKEN not set: keeping data/reels.json as edited by hand"); return false; }
@@ -167,5 +202,5 @@ async function syncInstagram() {
 }
 
 if (!KEY) { console.error("YT_API_KEY is not set"); process.exit(1); }
-const changed = (await syncYouTube()) | (await syncInstagram().catch((e) => { console.warn(String(e)); return false; }));
+const changed = (await syncYouTube()) | (await syncReviews().catch((e) => { console.warn(`::warning::reviews not refreshed: ${e.message}`); return false; })) | (await syncInstagram().catch((e) => { console.warn(String(e)); return false; }));
 console.log(changed ? "CHANGED" : "UNCHANGED");

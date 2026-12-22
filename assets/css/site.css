@@ -618,7 +618,57 @@ dialog::backdrop { background: rgba(3, 12, 16, .88); backdrop-filter: blur(6px);
 }
 #drivesUpdated { margin-top: 1.2rem; }
 /* Instagram */
-.nav-ig { width: 42px; height: 42px; padding: 0; justify-content: center; flex: none; }
+.nav .nav-ig { width: 44px; height: 44px; padding: 0; justify-content: center; flex: none; }
+.brand > span { white-space: nowrap; }
+@media (max-width: 1080px) { .nav { gap: .6rem; } .nav-ig { margin-left: auto; } .menu-toggle { margin-left: 0; } }
+@media (max-width: 420px) { .nav .brand { gap: .5rem; font-size: 3.8vw; } .nav .brand img { width: 40px; height: 40px; } }
+@media (max-width: 339px) { .nav .nav-ig { display: none; } }
+/* menu links land with the section label clear of the 76px fixed header */
+main > section[id] { scroll-margin-top: max(0px, calc(96px - clamp(3.5rem, 7vw, 6rem))); }
 .nav-ig svg { width: 20px; height: 20px; }
 .head-aside { display: grid; gap: 1rem; justify-items: start; }
 .cta-actions { display: flex; flex-wrap: wrap; gap: .8rem; }
+/* ---------- subscriber reviews: one large comment, with the other viewers to pick from ---------- */
+.reviews { background: linear-gradient(var(--night), var(--teal-900)); }
+.review-board { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 1.5rem; align-items: stretch; }
+.review-board.single { grid-template-columns: minmax(0, 1fr); }
+/* every card shares one grid cell, so the board is as tall as the longest review and never jumps */
+.review-stage { display: grid; border-radius: var(--radius); background: var(--cream); color: var(--night); overflow: hidden; box-shadow: var(--shadow); touch-action: pan-y; }
+.review-card { grid-area: 1 / 1; min-width: 0; display: flex; flex-direction: column; justify-content: center; padding: clamp(1.25rem, 4vw, 3rem); opacity: 0; visibility: hidden; transform: translateY(14px); transition: opacity .35s, transform .35s, visibility 0s .35s; }
+.review-card.on, .single .review-card { opacity: 1; visibility: visible; transform: none; transition: opacity .45s .1s, transform .45s .1s, visibility 0s; }
+.review-card blockquote { margin: 0 0 1.4rem; font: 800 clamp(1.4rem, 3vw, 2.3rem)/1.25 var(--display); letter-spacing: -.01em; overflow-wrap: anywhere; white-space: pre-line; }
+.review-card blockquote.long { font-size: clamp(1.05rem, 1.8vw, 1.35rem); font-weight: 600; line-height: 1.5; }
+.review-card blockquote[lang="hi"] { font-family: "Kohinoor Devanagari", "Noto Sans Devanagari", "Nirmala UI", var(--body); line-height: 1.45; letter-spacing: 0; }
+.review-by { margin: 0; display: flex; flex-wrap: wrap; gap: .1rem .7rem; overflow-wrap: anywhere; }
+.review-by span, .review-on { color: #4a6068; font-size: .92rem; }
+.review-on { margin: .1rem 0 1.4rem; }
+.review-card .btn.ghost { color: var(--night); box-shadow: inset 0 0 0 2px rgba(7, 26, 33, .3); }
+.review-card .btn.ghost:hover { background: rgba(7, 26, 33, .08); }
+.review-side { display: flex; flex-direction: column; gap: .8rem; min-width: 0; }
+.review-tabs { display: grid; gap: .8rem; flex: 1; }
+.review-tabs button { position: relative; overflow: hidden; display: flex; align-items: center; gap: .9rem; min-width: 0; padding: .9rem 1rem; border: 1px solid rgba(255, 255, 255, .1); border-radius: 14px; background: var(--teal-900); text-align: left; cursor: pointer; transition: background .25s, border-color .25s; }
+.review-tabs button:hover { background: var(--teal-800); }
+.review-tabs [aria-selected="true"] { background: var(--teal-800); border-color: var(--amber); }
+.review-avatar { flex: none; width: 44px; height: 44px; display: grid; place-items: center; border-radius: 50%; background: var(--teal-700); font: 800 1.1rem/1 var(--display); }
+.review-tabs [aria-selected="true"] .review-avatar { background: var(--amber); color: var(--night); }
+.review-peek { min-width: 0; display: grid; }
+.review-peek b, .review-peek small { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.review-peek b { font-size: .95rem; }
+.review-peek small { color: var(--mist); font-size: .88rem; }
+.review-tabs button::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: var(--amber); transform: scaleX(0); transform-origin: left; }
+.review-tabs [aria-selected="true"]::after { animation: review-timer 7s linear paused; }
+.running .review-tabs [aria-selected="true"]::after { animation-play-state: running; }
+@keyframes review-timer { to { transform: scaleX(1); } }
+.review-pause { align-self: flex-start; min-height: 40px; padding: .4rem .9rem; border: 0; border-radius: 999px; background: none; color: var(--mist); font: 700 .82rem/1 var(--mono); cursor: pointer; }
+.review-pause:hover { background: rgba(255, 255, 255, .08); color: var(--cream); }
+@media (max-width: 860px) {
+  .review-board { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
+  /* phones and small tablets: the picker becomes a row of initials under the card */
+  .review-side { flex-direction: row; align-items: center; justify-content: space-between; }
+  .review-tabs { display: flex; gap: .5rem; flex: none; }
+  .review-tabs button { padding: .3rem; border-radius: 14px; }
+  .review-peek { display: none; }
+}
+.review-card .drive-actions { margin-top: 0; }
+@media (max-width: 860px) { .review-side { flex-wrap: wrap; } }
+@media (max-width: 339px) { .page-hero h1 { font-size: 2rem; } }

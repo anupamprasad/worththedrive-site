@@ -5,10 +5,11 @@
   const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const saveData = navigator.connection?.saveData;
 
-  const [videosData, tripsData, reelsData] = await Promise.all([
+  const [videosData, tripsData, reelsData, reviewsData] = await Promise.all([
     WTD.json("data/videos.json").catch(() => ({ channel: {}, videos: [] })),
     WTD.json("data/trips.json").catch(() => ({ trips: [] })),
     WTD.json("data/reels.json").catch(() => ({ reels: [] })),
+    WTD.json("data/reviews.json").catch(() => ({ reviews: [] })),
   ]);
   const videos = videosData.videos.filter((v) => !v.isShort);
   // Visibility rule: a trip's content (card, reel, scorecard, gallery, journey stop) shows only once its
@@ -360,6 +361,99 @@
   let tx = 0;
   lb.addEventListener("touchstart", (e) => (tx = e.touches[0].clientX), { passive: true });
   lb.addEventListener("touchend", (e) => { const dx = e.changedTouches[0].clientX - tx; if (Math.abs(dx) > 50) step(dx < 0 ? 1 : -1); });
+
+  // ---------------------------------------------------------------- subscriber reviews (real YouTube comments)
+  const board = document.getElementById("reviewBoard");
+  const videoById = new Map(videosData.videos.map((v) => [v.id, v])); // public videos only
+  const reviews = (reviewsData.reviews || []).filter((r) => videoById.has(r.videoId)).slice(0, 4);
+  if (!reviews.length) hideSection(board);
+  else {
+    const ago = (iso) => {
+      const days = Math.max(0, Math.floor((now - Date.parse(iso)) / 864e5));
+      const [n, unit] = days < 7 ? [days, "day"] : days < 30 ? [Math.floor(days / 7), "week"] : days < 365 ? [Math.floor(days / 30), "month"] : [Math.floor(days / 365), "year"];
+      return new Intl.RelativeTimeFormat("en", { numeric: "auto" }).format(-n, unit);
+    };
+    const lang = (t) => (/[\u0900-\u097F]/.test(t) ? ' lang="hi"' : "");
+    const initial = (r) => esc([...r.author.replace(/^@/, "")][0]?.toUpperCase() || "?");
+    const many = reviews.length > 1;
+    board.classList.toggle("single", !many);
+    board.innerHTML = `
+      <div class="review-stage">
+        ${reviews.map((r, i) => {
+          const v = videoById.get(r.videoId);
+          return `
+        <article class="review-card" id="review-${i}" ${many ? `role="tabpanel" aria-labelledby="review-tab-${i}"` : ""}>
+          <blockquote${lang(r.text)} class="${r.text.length > 160 ? "long" : ""}">${esc(r.text)}</blockquote>
+          <p class="review-by"><b>${esc(r.author)}</b><span>${ago(r.publishedAt)}${r.likes ? ` · ${compact(r.likes)} ${r.likes === 1 ? "like" : "likes"}` : ""}</span></p>
+          <p class="review-on">On: ${esc(tripByVideo.get(r.videoId)?.title || v.title)}</p>
+          <div class="drive-actions">
+            <button class="btn small" type="button" data-play="${esc(v.id)}" data-title="${esc(v.title)}">${icon("play")} Watch the video</button>
+            <a class="btn small ghost" href="https://www.youtube.com/watch?v=${esc(v.id)}&lc=${encodeURIComponent(r.id)}" target="_blank" rel="noopener">${icon("comment")} Reply on YouTube</a>
+          </div>
+        </article>`;
+        }).join("")}
+      </div>
+      ${many ? `<div class="review-side">
+        <div class="review-tabs" role="tablist" aria-label="Choose a review">
+          ${reviews.map((r, i) => `<button type="button" role="tab" id="review-tab-${i}" aria-controls="review-${i}" aria-label="Review by ${esc(r.author)}">
+            <span class="review-avatar" aria-hidden="true">${initial(r)}</span>
+            <span class="review-peek" aria-hidden="true"><b>${esc(r.author)}</b><small${lang(r.text)}>${esc(r.text)}</small></span></button>`).join("")}
+        </div>
+        ${reduceMotion ? "" : `<button class="review-pause" type="button"></button>`}
+      </div>` : ""}`;
+
+    if (many) {
+      const cards = [...board.querySelectorAll(".review-card")], tabs = [...board.querySelectorAll("[role=tab]")];
+      const pauseBtn = board.querySelector(".review-pause");
+      let at = 0, playing = !reduceMotion, visible = false, held = false;
+      const show = (n, focus) => {
+        at = (n + cards.length) % cards.length;
+        cards.forEach((c, k) => { c.classList.toggle("on", k === at); c.inert = k !== at; });
+        tabs.forEach((t, k) => { t.setAttribute("aria-selected", String(k === at)); t.tabIndex = k === at ? 0 : -1; });
+        if (focus) tabs[at].focus({ preventScroll: true });
+      };
+      // the selected tab's progress bar is the timer: when it fills, the next review comes up
+      const sync = () => board.classList.toggle("running", playing && visible && !held);
+      const setPlaying = (p) => {
+        playing = p;
+        if (pauseBtn) pauseBtn.textContent = p ? "Pause" : "Play all";
+        sync();
+      };
+      const pick = (n, focus) => { setPlaying(false); show(n, focus); }; // choosing one stops the rotation
+      tabs.forEach((t, k) => {
+        t.addEventListener("click", () => pick(k));
+        t.addEventListener("animationend", (e) => {
+          if (e.animationName === "review-timer" && k === at && board.classList.contains("running")) show(at + 1);
+        });
+      });
+      board.querySelector("[role=tablist]").addEventListener("keydown", (e) => {
+        const to = { ArrowRight: at + 1, ArrowDown: at + 1, ArrowLeft: at - 1, ArrowUp: at - 1, Home: 0, End: cards.length - 1 }[e.key];
+        if (to === undefined) return;
+        e.preventDefault();
+        pick(to, true);
+      });
+      pauseBtn?.addEventListener("click", () => setPlaying(!playing));
+      // hold while someone is reading: pointer over the board, or keyboard focus inside it
+      const stage = board.querySelector(".review-stage");
+      const hold = (h) => { held = h; sync(); };
+      stage.addEventListener("pointerenter", (e) => e.pointerType === "mouse" && hold(true));
+      stage.addEventListener("pointerleave", () => hold(false));
+      stage.addEventListener("focusin", () => hold(true));
+      stage.addEventListener("focusout", () => hold(false));
+      // swipe on phones
+      let x0 = null, y0 = 0;
+      stage.addEventListener("touchstart", (e) => { x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; }, { passive: true });
+      stage.addEventListener("touchend", (e) => {
+        if (x0 === null) return;
+        const dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0;
+        x0 = null;
+        if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.5) pick(at + (dx < 0 ? 1 : -1));
+      }, { passive: true });
+      new IntersectionObserver(([e]) => { visible = e.isIntersecting; sync(); }, { threshold: 0.4 }).observe(board);
+      show(0);
+      setPlaying(playing);
+    }
+  }
 
   // ---------------------------------------------------------------- reels
   const reelGrid = document.getElementById("reelGrid");
