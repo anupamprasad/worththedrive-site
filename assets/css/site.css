@@ -672,3 +672,7 @@ main > section[id] { scroll-margin-top: max(0px, calc(96px - clamp(3.5rem, 7vw, 
 .review-card .drive-actions { margin-top: 0; }
 @media (max-width: 860px) { .review-side { flex-wrap: wrap; } }
 @media (max-width: 339px) { .page-hero h1 { font-size: 2rem; } }
+/* founder photos: keep the portrait shape on phones so the crop never cuts a face */
+.licence .avatar { width: 120px; aspect-ratio: 3 / 4; }
+.avatar:has(img)::after { height: 10%; }
+@media (max-width: 700px) { .licence .avatar { width: 150px; } }
