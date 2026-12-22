@@ -61,7 +61,7 @@ jobs:
       - name: Build site folder
         run: |
           mkdir -p _site
-          cp -R index.html about.html contact.html 404.html robots.txt sitemap.xml CNAME assets data _site/
+          cp -R index.html about.html contact.html privacy.html 404.html robots.txt sitemap.xml CNAME assets data _site/
           touch _site/.nojekyll
           # version-stamp scripts and styles so browsers never pair a new page with a cached old script
           V="${GITHUB_SHA::8}"

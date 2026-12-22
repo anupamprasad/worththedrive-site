@@ -126,6 +126,7 @@
           throw new Error(out.error || (res.status === 429 ? "Too many messages in a short time. Please try again in a few minutes." : "Something went wrong. Please try again."));
         }
       }
+      window.WTD?.track?.("generate_lead", { topic: payload.topic || "other" }); // only the topic, never the details
       const first = payload.name.split(" ")[0];
       document.getElementById("successText").textContent =
         `Thanks${first ? `, ${first}` : ""}! ${payload.topic === "suggest" ? "Your route is on our list." : payload.topic === "collab" ? (payload.email || payload.mobile ? "We'll look at your idea and get back to you." : "We'll look at your idea.") : "We've got your note."}${payload.email || payload.mobile ? " We'll get back to you at the next pit stop." : ""}`;

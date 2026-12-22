@@ -120,6 +120,9 @@ ${imageXml}
   <url>
     <loc>${SITE}/contact.html</loc>
   </url>
+  <url>
+    <loc>${SITE}/privacy.html</loc>
+  </url>
 </urlset>
 `;
 await writeFile(path.join(ROOT, "sitemap.xml"), sitemap);

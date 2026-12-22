@@ -101,6 +101,7 @@ WTD.player = (() => {
   return {
     open(id, title = "", start = 0) {
       if (!dlg) build();
+      WTD.track?.("video_play", { video_id: id, video_title: title.slice(0, 100) });
       dlg.dataset.id = id;
       dlg.dataset.start = start;
       dlg.querySelector("h3").textContent = title;
