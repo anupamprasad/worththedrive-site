@@ -368,11 +368,6 @@
   const reviews = (reviewsData.reviews || []).filter((r) => videoById.has(r.videoId)).slice(0, 4);
   if (!reviews.length) hideSection(board);
   else {
-    const ago = (iso) => {
-      const days = Math.max(0, Math.floor((now - Date.parse(iso)) / 864e5));
-      const [n, unit] = days < 7 ? [days, "day"] : days < 30 ? [Math.floor(days / 7), "week"] : days < 365 ? [Math.floor(days / 30), "month"] : [Math.floor(days / 365), "year"];
-      return new Intl.RelativeTimeFormat("en", { numeric: "auto" }).format(-n, unit);
-    };
     const lang = (t) => (/[\u0900-\u097F]/.test(t) ? ' lang="hi"' : "");
     const initial = (r) => esc([...r.author.replace(/^@/, "")][0]?.toUpperCase() || "?");
     const many = reviews.length > 1;
@@ -384,7 +379,7 @@
           return `
         <article class="review-card" id="review-${i}" ${many ? `role="tabpanel" aria-labelledby="review-tab-${i}"` : ""}>
           <blockquote${lang(r.text)} class="${r.text.length > 160 ? "long" : ""}">${esc(r.text)}</blockquote>
-          <p class="review-by"><b>${esc(r.author)}</b><span>${ago(r.publishedAt)}${r.likes ? ` · ${compact(r.likes)} ${r.likes === 1 ? "like" : "likes"}` : ""}</span></p>
+          <p class="review-by"><b>${esc(r.author)}</b>${r.likes ? `<span>${compact(r.likes)} ${r.likes === 1 ? "like" : "likes"}</span>` : ""}</p>
           <p class="review-on">On: ${esc(tripByVideo.get(r.videoId)?.title || v.title)}</p>
           <div class="drive-actions">
             <button class="btn small" type="button" data-play="${esc(v.id)}" data-title="${esc(v.title)}">${icon("play")} Watch the video</button>
