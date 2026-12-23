@@ -431,6 +431,230 @@
         ]
       },
       "exported": "2026-12-21"
+    },
+    {
+      "slug": "harshil",
+      "videoId": "0nQXXnyaKzE",
+      "scheduled": "2026-12-26T09:00:00+05:30",
+      "destination": "Harshil Valley & Gangotri, Uttarkashi, Uttarakhand, India",
+      "lat": 31.037,
+      "lon": 78.751,
+      "recorded": "2024-02-09",
+      "accent": "#5AC8FA",
+      "kicker": "HONEST ROAD TRIP · FEBRUARY",
+      "title": "Harshil Valley & Gangotri",
+      "subtitle": "From Greater Noida West, via Kashi Vishwanath in Uttarkashi and a cottage at Sukki Top",
+      "hook": "Harshil & Gangotri, buried in snow",
+      "stats": [
+        {
+          "value": "3 days",
+          "label": "9–11 February 2024"
+        },
+        {
+          "value": "~2,700 m",
+          "label": "our stay at Sukki Top"
+        },
+        {
+          "value": "~2,620 m",
+          "label": "Harshil Valley"
+        },
+        {
+          "value": "~3,100 m",
+          "label": "Gangotri"
+        }
+      ],
+      "scorecard": {
+        "subtitle": "Delhi NCR → Gangotri (February)",
+        "items": [
+          {
+            "icon": "washroom",
+            "label": "Clean washrooms",
+            "value": 2,
+            "note": "Average till Uttarkashi; none Harshil–Gangotri"
+          },
+          {
+            "icon": "ev",
+            "label": "EV charging",
+            "value": 2.5,
+            "note": "60 kW at Uttarkashi (online check); none beyond"
+          },
+          {
+            "icon": "fuel",
+            "label": "Fuel stops",
+            "value": 3,
+            "note": "Fine till Uttarkashi; none after"
+          },
+          {
+            "icon": "road",
+            "label": "Road condition",
+            "value": 4,
+            "note": "Good throughout; snow and ice after Sukki Top"
+          },
+          {
+            "icon": "locals",
+            "label": "Locals",
+            "value": 4.5,
+            "note": "Few in winter, but polite and helpful"
+          }
+        ],
+        "verdict": "worth_it",
+        "verdict_note": "With care: check the road first, carry snow gear"
+      },
+      "goodbad": {
+        "title": "Harshil & Gangotri in February: the honest take",
+        "good": [
+          "Good roads throughout our journey",
+          "Snow, turquoise river, almost no crowd",
+          "Kashi Vishwanath darshan on the way",
+          "Peaceful stay, good food, polite staff",
+          "Few locals, but kind and helpful"
+        ],
+        "bad": [
+          "Gangotri temple is closed in winter",
+          "Most Harshil stays are shut",
+          "No washrooms from Harshil to Gangotri",
+          "No fuel after Uttarkashi",
+          "Heavy snow can close the road"
+        ]
+      },
+      "cover": "assets/trips/harshil/img/harshil-01.jpg",
+      "gallery": [
+        {
+          "src": "assets/trips/harshil/img/harshil-01.jpg",
+          "w": 1600,
+          "h": 1067,
+          "caption": "The Bhagirathi below snowy peaks",
+          "chapter": "Intro"
+        },
+        {
+          "src": "assets/trips/harshil/img/harshil-02.jpg",
+          "w": 1600,
+          "h": 1067,
+          "caption": "The turquoise Bhagirathi",
+          "chapter": "Intro"
+        },
+        {
+          "src": "assets/trips/harshil/img/harshil-03.jpg",
+          "w": 1600,
+          "h": 1067,
+          "caption": "Gangotri temple in winter: closed, and almost no crowd",
+          "chapter": "Intro"
+        },
+        {
+          "src": "assets/trips/harshil/img/harshil-04.jpg",
+          "w": 902,
+          "h": 1600,
+          "caption": "A stop on the temple steps",
+          "chapter": "Intro"
+        },
+        {
+          "src": "assets/trips/harshil/img/harshil-05.jpg",
+          "w": 1600,
+          "h": 902,
+          "caption": "The peaks turn gold",
+          "chapter": "Intro"
+        },
+        {
+          "src": "assets/trips/harshil/img/harshil-06.jpg",
+          "w": 1600,
+          "h": 902,
+          "caption": "Snow piled high at the cottage door",
+          "chapter": "Intro"
+        },
+        {
+          "src": "assets/trips/harshil/img/harshil-07.jpg",
+          "w": 1600,
+          "h": 1067,
+          "caption": "One last look at Maa Ganga",
+          "chapter": "Intro"
+        },
+        {
+          "src": "assets/trips/harshil/img/harshil-08.jpg",
+          "w": 1600,
+          "h": 902,
+          "caption": "Sunrise near Roorkee: we left home in the dark",
+          "chapter": "Day 1: The Long Drive"
+        },
+        {
+          "src": "assets/trips/harshil/img/harshil-09.jpg",
+          "w": 1600,
+          "h": 1067,
+          "caption": "Two hours later, the mountains turn white",
+          "chapter": "Climb to Sukki Top"
+        },
+        {
+          "src": "assets/trips/harshil/img/harshil-10.jpg",
+          "w": 1600,
+          "h": 1067,
+          "caption": "Day 2: the sun climbs over the ridge",
+          "chapter": "Day 2: Snow Morning"
+        },
+        {
+          "src": "assets/trips/harshil/img/harshil-11.jpg",
+          "w": 1600,
+          "h": 902,
+          "caption": "Awana Cottage in the morning sun",
+          "chapter": "Day 2: Snow Morning"
+        },
+        {
+          "src": "assets/trips/harshil/img/harshil-12.jpg",
+          "w": 1600,
+          "h": 1067,
+          "caption": "Few people in winter, but the warmest ones",
+          "chapter": "Harshil Valley"
+        },
+        {
+          "src": "assets/trips/harshil/img/harshil-13.jpg",
+          "w": 1600,
+          "h": 1067,
+          "caption": "The orange gate to the temple",
+          "chapter": "Gangotri in Winter"
+        },
+        {
+          "src": "assets/trips/harshil/img/harshil-14.jpg",
+          "w": 1600,
+          "h": 1067,
+          "caption": "Late light on the valley road",
+          "chapter": "Golden Evening at Sukki Top"
+        }
+      ],
+      "clips": [
+        {
+          "src": "assets/trips/harshil/clips/harshil-clip-01.mp4",
+          "poster": "assets/trips/harshil/clips/harshil-clip-01.jpg",
+          "caption": "The path to our cottage, buried in snow"
+        },
+        {
+          "src": "assets/trips/harshil/clips/harshil-clip-02.mp4",
+          "poster": "assets/trips/harshil/clips/harshil-clip-02.jpg",
+          "caption": "First village roofs under snow"
+        },
+        {
+          "src": "assets/trips/harshil/clips/harshil-clip-03.mp4",
+          "poster": "assets/trips/harshil/clips/harshil-clip-03.jpg",
+          "caption": "Walking the icy village road"
+        },
+        {
+          "src": "assets/trips/harshil/clips/harshil-clip-04.mp4",
+          "poster": "assets/trips/harshil/clips/harshil-clip-04.jpg",
+          "caption": "Back over the Bhaironghati bridge"
+        }
+      ],
+      "reel": {
+        "src": "assets/trips/harshil/reel.mp4",
+        "poster": "assets/trips/harshil/reel.jpg",
+        "hook": "Would you drive to Gangotri in February? ❄️🙏",
+        "tags": [
+          "#harshil",
+          "#harshilvalley",
+          "#gangotri",
+          "#uttarkashi",
+          "#sukkitop",
+          "#uttarakhand"
+        ]
+      },
+      "exported": "2026-12-23",
+      "thumbnail": "assets/trips/harshil/thumbnail.jpg"
     }
   ]
 }
