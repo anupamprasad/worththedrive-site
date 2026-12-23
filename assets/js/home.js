@@ -17,14 +17,17 @@
   // "scheduled" date, or "soon" while the date is unknown) shows as a thumbnail only. Anything else (private, unlisted, not uploaded) stays hidden.
   const publicIds = new Set(videos.map((v) => v.id));
   const now = Date.now();
+  // the 3-hourly sync notices a new public video a little late: keep its thumbnail up until then
+  const notStale = (at) => Date.parse(at) > now - 4 * 36e5;
+  const goesLive = (at) => new Date(at).toLocaleString("en-IN", { day: "numeric", month: "short", hour: "numeric", minute: "2-digit", hour12: true, timeZone: "Asia/Kolkata" }) + " IST";
   const trips = tripsData.trips.filter((t) => t.videoId && publicIds.has(t.videoId));
   const upcoming = [
     ...(videosData.upcoming || []).map((u) => ({ id: u.id, title: u.title, thumb: u.thumbnail, at: u.scheduledAt })),
     ...tripsData.trips
-      .filter((t) => t.videoId && !publicIds.has(t.videoId) && (t.scheduled === "soon" || Date.parse(t.scheduled) > now))
+      .filter((t) => t.videoId && !publicIds.has(t.videoId) && (t.scheduled === "soon" || notStale(t.scheduled)))
       .filter((t) => !(videosData.upcoming || []).some((u) => u.id === t.videoId))
       .map((t) => ({ id: t.videoId, title: t.title, thumb: t.thumbnail || t.cover, at: t.scheduled === "soon" ? null : t.scheduled })),
-  ].filter((u) => !u.at || Date.parse(u.at) > now).sort((a, b) => (a.at || "").localeCompare(b.at || ""));
+  ].filter((u) => !u.at || notStale(u.at)).sort((a, b) => (a.at || "").localeCompare(b.at || ""));
   // a section with nothing public to show disappears, along with its menu link
   const hideSection = (el) => {
     const sec = el.closest("section");
@@ -184,7 +187,7 @@
   const soon = upcoming.map((u) => `
     <figure class="soon-thumb reveal">
       <img src="${esc(u.thumb)}" alt="${esc(u.title)}: coming soon" loading="lazy" decoding="async">
-      <figcaption><span class="badge">${u.at ? `Goes live ${esc(date(u.at))}` : "Coming soon"}</span></figcaption>
+      <figcaption><span class="badge">${u.at ? `Goes live ${esc(goesLive(u.at))}` : "Coming soon"}</span></figcaption>
     </figure>`).join("");
   if (soon) cards.push(`<div class="soon-row"><p class="kicker">Coming up on the channel</p><div class="soon-grid">${soon}</div></div>`);
   driveList.innerHTML = cards.join("") || `<p>New drives are on their way. <a href="${cfg.youtube}">Visit the channel</a>.</p>`;
