@@ -4,14 +4,25 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.worththedrive.in/</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-23</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/ApH90GlZQ7Y/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Chopta Tungnath Chandrashila by Road: Worth The Drive?</video:title>
+      <video:description>Greater Noida West to 4,000 m in an MG Hector, via Rishikesh &amp; Dhari Devi. Chopta Tungnath Chandrashila road trip: we drove from Greater Noida West in an MG Hector, stopped a night in Rishikesh, visited Dhari Devi temple in the Alaknanda, and trekked to the highest Shiva temple in the world and on to the snowy top of Chandrashila.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/ApH90GlZQ7Y</video:player_loc>
+      <video:duration>1139</video:duration>
+      <video:view_count>0</video:view_count>
+      <video:publication_date>2026-12-23T12:15:36Z</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://www.worththedrive.in/about.html">Worth The Drive?</video:uploader>
+    </video:video>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/gK-XB2vwiBE/maxresdefault.jpg</video:thumbnail_loc>
       <video:title>Chitkul Road Trip in Snow: Worth The Drive? | India&apos;s Last Village</video:title>
       <video:description>Greater Noida West to India&apos;s last village in an MG Hector. Chitkul road trip in December snow: we drove from Greater Noida West to India&apos;s last village in an MG Hector, with a night in Kufri. You&apos;ll ride along on the snow-covered Sangla–Chitkul road, hear the</video:description>
       <video:player_loc>https://www.youtube.com/embed/gK-XB2vwiBE</video:player_loc>
       <video:duration>658</video:duration>
-      <video:view_count>816</video:view_count>
+      <video:view_count>823</video:view_count>
       <video:publication_date>2026-12-18T12:21:43Z</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
       <video:uploader info="https://www.worththedrive.in/about.html">Worth The Drive?</video:uploader>
@@ -26,6 +37,16 @@
     <image:image><image:loc>https://www.worththedrive.in/assets/trips/chitkul/img/chitkul-08.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.worththedrive.in/assets/trips/chitkul/img/chitkul-09.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.worththedrive.in/assets/trips/chitkul/img/chitkul-10.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.worththedrive.in/assets/trips/chopta/img/chopta-01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.worththedrive.in/assets/trips/chopta/img/chopta-02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.worththedrive.in/assets/trips/chopta/img/chopta-03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.worththedrive.in/assets/trips/chopta/img/chopta-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.worththedrive.in/assets/trips/chopta/img/chopta-05.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.worththedrive.in/assets/trips/chopta/img/chopta-06.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.worththedrive.in/assets/trips/chopta/img/chopta-07.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.worththedrive.in/assets/trips/chopta/img/chopta-08.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.worththedrive.in/assets/trips/chopta/img/chopta-09.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.worththedrive.in/assets/trips/chopta/img/chopta-10.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.worththedrive.in/about.html</loc>

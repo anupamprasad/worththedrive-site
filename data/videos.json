@@ -1,18 +1,99 @@
 {
-  "updated": "2026-12-23T12:05:17.357Z",
+  "updated": "2026-12-23T12:17:33.455Z",
   "channel": {
     "id": "UCiQWq1pO8wXEqw2kUC6kCiw",
     "title": "Worth The Drive",
     "handle": "@worththedrivein",
     "url": "https://www.youtube.com/@WorthTheDriveIN",
     "subscribers": 120,
-    "views": 816,
+    "views": 823,
     "channelReportedViews": 787,
-    "videos": 1,
-    "likes": 122,
-    "comments": 18
+    "videos": 2,
+    "likes": 123,
+    "comments": 20
   },
   "videos": [
+    {
+      "id": "ApH90GlZQ7Y",
+      "title": "Chopta Tungnath Chandrashila by Road: Worth The Drive?",
+      "summary": "Chopta Tungnath Chandrashila road trip: we drove from Greater Noida West in an MG Hector, stopped a night in Rishikesh, visited Dhari Devi temple in the Alaknanda, and trekked to the highest Shiva temple in the world and on to the snowy top of Chandrashila.",
+      "chapters": [
+        {
+          "t": 0,
+          "label": "A Hello from Us"
+        },
+        {
+          "t": 138,
+          "label": "Trip Preview"
+        },
+        {
+          "t": 165,
+          "label": "Day 1: Drive to Rishikesh"
+        },
+        {
+          "t": 229,
+          "label": "Night 1: Rishikesh"
+        },
+        {
+          "t": 299,
+          "label": "Day 2: Dhari Devi"
+        },
+        {
+          "t": 366,
+          "label": "The Climb to Chopta"
+        },
+        {
+          "t": 417,
+          "label": "Chopta: Mini Switzerland"
+        },
+        {
+          "t": 511,
+          "label": "Sunset at Chopta"
+        },
+        {
+          "t": 543,
+          "label": "Day 3: Trek to Tungnath"
+        },
+        {
+          "t": 782,
+          "label": "Tungnath: Highest Shiva Temple"
+        },
+        {
+          "t": 865,
+          "label": "Chandrashila: The Summit Push"
+        },
+        {
+          "t": 1000,
+          "label": "Coming Down"
+        },
+        {
+          "t": 1058,
+          "label": "If You Go Now (December)"
+        },
+        {
+          "t": 1101,
+          "label": "The Verdict"
+        }
+      ],
+      "tags": [
+        "chandrashila",
+        "chandrashila trek",
+        "chopta",
+        "chopta in april",
+        "chopta road trip",
+        "chopta travel guide",
+        "chopta tungnath",
+        "chopta tungnath chandrashila"
+      ],
+      "publishedAt": "2026-12-23T12:15:36Z",
+      "seconds": 1139,
+      "duration": "18:59",
+      "isShort": false,
+      "views": 0,
+      "likes": 0,
+      "comments": 0,
+      "thumbnail": "https://i.ytimg.com/vi/ApH90GlZQ7Y/maxresdefault.jpg"
+    },
     {
       "id": "gK-XB2vwiBE",
       "title": "Chitkul Road Trip in Snow: Worth The Drive? | India's Last Village",
@@ -85,9 +166,9 @@
       "seconds": 658,
       "duration": "10:58",
       "isShort": false,
-      "views": 816,
-      "likes": 122,
-      "comments": 18,
+      "views": 823,
+      "likes": 123,
+      "comments": 20,
       "thumbnail": "https://i.ytimg.com/vi/gK-XB2vwiBE/maxresdefault.jpg"
     }
   ],
