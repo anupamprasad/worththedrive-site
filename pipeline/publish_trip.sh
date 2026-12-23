@@ -3,6 +3,7 @@
 #   bash pipeline/publish_trip.sh <trip-folder-name> <youtube-video-id> [storyboard.json]
 # If the video is scheduled to go public later, pass the time so the site shows only its thumbnail until then:
 #   WTD_SCHEDULED=2027-01-05T18:30:00+05:30 bash pipeline/publish_trip.sh spiti AbCdEfGhIjk
+# (WTD_SCHEDULED=soon shows "Coming soon" when the time is not known yet.)
 # A private video with no schedule stays hidden (with its reel, photos and scorecard) until it is public.
 # e.g. bash pipeline/publish_trip.sh spiti AbCdEfGhIjk storyboard_v2.json
 # It exports photos, clips, the reel and the scorecard into the site, then pushes to GitHub,

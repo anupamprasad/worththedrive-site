@@ -224,7 +224,9 @@
     },
     {
       "slug": "chopta",
-      "videoId": "iLk-HZS6I6c",
+      "videoId": "ApH90GlZQ7Y",
+      "scheduled": "soon",
+      "thumbnail": "assets/trips/chopta/thumbnail.jpg",
       "destination": "Chopta, Tungnath & Chandrashila, Rudraprayag, Uttarakhand, India",
       "lat": 30.4894,
       "lon": 79.2153,

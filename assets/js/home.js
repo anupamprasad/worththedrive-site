@@ -14,16 +14,16 @@
   const videos = videosData.videos.filter((v) => !v.isShort);
   // Visibility rule: a trip's content (card, reel, scorecard, gallery, journey stop) shows only once its
   // YouTube video is public. A video scheduled to go public (a premiere, or a trip with a future
-  // "scheduled" date) shows as a thumbnail only. Anything else (private, unlisted, not uploaded) stays hidden.
+  // "scheduled" date, or "soon" while the date is unknown) shows as a thumbnail only. Anything else (private, unlisted, not uploaded) stays hidden.
   const publicIds = new Set(videos.map((v) => v.id));
   const now = Date.now();
   const trips = tripsData.trips.filter((t) => t.videoId && publicIds.has(t.videoId));
   const upcoming = [
     ...(videosData.upcoming || []).map((u) => ({ id: u.id, title: u.title, thumb: u.thumbnail, at: u.scheduledAt })),
     ...tripsData.trips
-      .filter((t) => t.videoId && !publicIds.has(t.videoId) && t.scheduled && Date.parse(t.scheduled) > now)
+      .filter((t) => t.videoId && !publicIds.has(t.videoId) && (t.scheduled === "soon" || Date.parse(t.scheduled) > now))
       .filter((t) => !(videosData.upcoming || []).some((u) => u.id === t.videoId))
-      .map((t) => ({ id: t.videoId, title: t.title, thumb: t.thumbnail || t.cover, at: t.scheduled })),
+      .map((t) => ({ id: t.videoId, title: t.title, thumb: t.thumbnail || t.cover, at: t.scheduled === "soon" ? null : t.scheduled })),
   ].filter((u) => !u.at || Date.parse(u.at) > now).sort((a, b) => (a.at || "").localeCompare(b.at || ""));
   // a section with nothing public to show disappears, along with its menu link
   const hideSection = (el) => {
