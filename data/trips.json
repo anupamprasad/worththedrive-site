@@ -223,219 +223,9 @@
       "exported": "2026-12-21"
     },
     {
-      "slug": "chopta",
-      "videoId": "ApH90GlZQ7Y",
-      "scheduled": "2026-12-23T18:00:00+05:30",
-      "thumbnail": "assets/trips/chopta/thumbnail.jpg",
-      "destination": "Chopta, Tungnath & Chandrashila, Rudraprayag, Uttarakhand, India",
-      "lat": 30.4894,
-      "lon": 79.2153,
-      "recorded": "2023-04-15",
-      "accent": "#E4567A",
-      "kicker": "HONEST ROAD TRIP · APRIL",
-      "title": "Chopta, Tungnath & Chandrashila",
-      "subtitle": "Greater Noida West to 4,000 m in an MG Hector, via Rishikesh & Dhari Devi",
-      "hook": "The highest Shiva temple on Earth, by road",
-      "stats": [
-        {
-          "value": "~2,680 m",
-          "label": "Chopta"
-        },
-        {
-          "value": "~3,680 m",
-          "label": "Tungnath temple"
-        },
-        {
-          "value": "~4,000 m",
-          "label": "Chandrashila (sources vary)"
-        },
-        {
-          "value": "2 days",
-          "label": "drive from Delhi NCR"
-        }
-      ],
-      "scorecard": {
-        "subtitle": "Greater Noida West → Chopta (April)",
-        "items": [
-          {
-            "icon": "washroom",
-            "label": "Clean washrooms",
-            "value": 2.5,
-            "note": "Good on the plains; none clean on the trek"
-          },
-          {
-            "icon": "ev",
-            "label": "EV charging",
-            "value": 3,
-            "note": "Fast till Rishikesh; only slow backup beyond"
-          },
-          {
-            "icon": "fuel",
-            "label": "Fuel stops",
-            "value": 4,
-            "note": "Plenty till Rudraprayag; fill up there"
-          },
-          {
-            "icon": "road",
-            "label": "Road condition",
-            "value": 3.5,
-            "note": "Great highway; last 45 km narrow"
-          },
-          {
-            "icon": "locals",
-            "label": "Locals say",
-            "value": 0,
-            "note": "Not captured this trip"
-          }
-        ],
-        "verdict": "worth_it",
-        "verdict_note": "Darshan: May–Jun or Sep–Oct · Snow: Jan–Feb"
-      },
-      "goodbad": {
-        "title": "Chopta & Tungnath: the honest take",
-        "good": [
-          "Smooth highways up to Rudraprayag",
-          "Dhari Devi: a temple in the river",
-          "Rhododendrons in full bloom (April)",
-          "Highest Shiva temple + snow at the top",
-          "Good food at both stays"
-        ],
-        "bad": [
-          "Last 45 km to Chopta: narrow, tiring",
-          "Chandrashila is steep: hard on knees",
-          "Clouds roll in by early afternoon",
-          "Patchy network, no ATMs past Ukhimath",
-          "No clean washrooms on the trek trail"
-        ]
-      },
-      "cover": "assets/trips/chopta/img/chopta-01.jpg",
-      "gallery": [
-        {
-          "src": "assets/trips/chopta/img/chopta-01.jpg",
-          "w": 1600,
-          "h": 1200,
-          "caption": "Chopta, Tungnath & Chandrashila",
-          "chapter": "Intro"
-        },
-        {
-          "src": "assets/trips/chopta/img/chopta-02.jpg",
-          "w": 1600,
-          "h": 902,
-          "caption": "Chopta forest",
-          "chapter": "Intro"
-        },
-        {
-          "src": "assets/trips/chopta/img/chopta-03.jpg",
-          "w": 1600,
-          "h": 1200,
-          "caption": "Chopta sunset point",
-          "chapter": "Intro"
-        },
-        {
-          "src": "assets/trips/chopta/img/chopta-04.jpg",
-          "w": 1600,
-          "h": 902,
-          "caption": "Dhari Devi, near Srinagar (Garhwal)",
-          "chapter": "Intro"
-        },
-        {
-          "src": "assets/trips/chopta/img/chopta-05.jpg",
-          "w": 1600,
-          "h": 1200,
-          "caption": "Chandrashila, ~4,000 m",
-          "chapter": "Intro"
-        },
-        {
-          "src": "assets/trips/chopta/img/chopta-06.jpg",
-          "w": 1600,
-          "h": 902,
-          "caption": "Tungnath, ~3,680 m",
-          "chapter": "Intro"
-        },
-        {
-          "src": "assets/trips/chopta/img/chopta-07.jpg",
-          "w": 1600,
-          "h": 902,
-          "caption": "Moustache Riverside, Rishikesh",
-          "chapter": "Night 1: Rishikesh"
-        },
-        {
-          "src": "assets/trips/chopta/img/chopta-08.jpg",
-          "w": 1200,
-          "h": 1600,
-          "caption": "Dhari Devi, near Srinagar (Garhwal)",
-          "chapter": "Day 2: Dhari Devi"
-        },
-        {
-          "src": "assets/trips/chopta/img/chopta-09.jpg",
-          "w": 1200,
-          "h": 1600,
-          "caption": "Chopta Resort",
-          "chapter": "Chopta: Mini Switzerland"
-        },
-        {
-          "src": "assets/trips/chopta/img/chopta-10.jpg",
-          "w": 1600,
-          "h": 902,
-          "caption": "Chopta",
-          "chapter": "Day 3: Trek to Tungnath"
-        },
-        {
-          "src": "assets/trips/chopta/img/chopta-11.jpg",
-          "w": 1600,
-          "h": 902,
-          "caption": "Tungnath trek gate",
-          "chapter": "Day 3: Trek to Tungnath"
-        },
-        {
-          "src": "assets/trips/chopta/img/chopta-12.jpg",
-          "w": 1600,
-          "h": 1200,
-          "caption": "Tungnath, ~3,680 m",
-          "chapter": "Tungnath: Highest Shiva Temple"
-        }
-      ],
-      "clips": [
-        {
-          "src": "assets/trips/chopta/clips/chopta-clip-01.mp4",
-          "poster": "assets/trips/chopta/clips/chopta-clip-01.jpg",
-          "caption": "Near Rishikesh"
-        },
-        {
-          "src": "assets/trips/chopta/clips/chopta-clip-02.mp4",
-          "poster": "assets/trips/chopta/clips/chopta-clip-02.jpg",
-          "caption": "Moustache Riverside, Rishikesh"
-        },
-        {
-          "src": "assets/trips/chopta/clips/chopta-clip-03.mp4",
-          "poster": "assets/trips/chopta/clips/chopta-clip-03.jpg",
-          "caption": "Ukhimath – Chopta road"
-        },
-        {
-          "src": "assets/trips/chopta/clips/chopta-clip-04.mp4",
-          "poster": "assets/trips/chopta/clips/chopta-clip-04.jpg",
-          "caption": "Chopta"
-        }
-      ],
-      "reel": {
-        "src": "assets/trips/chopta/reel.mp4",
-        "poster": "assets/trips/chopta/reel.jpg",
-        "hook": "Would you trek to the world's highest Shiva temple? 🏔️🙏",
-        "tags": [
-          "#chopta",
-          "#tungnath",
-          "#chandrashila",
-          "#uttarakhand",
-          "#uttarakhandtourism",
-          "#panchkedar"
-        ]
-      },
-      "exported": "2026-12-21"
-    },
-    {
       "slug": "harshil",
       "videoId": "0nQXXnyaKzE",
-      "scheduled": "2026-12-26T09:00:00+05:30",
+      "scheduled": "2026-12-27T09:00:00+05:30",
       "destination": "Harshil Valley & Gangotri, Uttarkashi, Uttarakhand, India",
       "lat": 31.037,
       "lon": 78.751,
@@ -655,6 +445,409 @@
       },
       "exported": "2026-12-23",
       "thumbnail": "assets/trips/harshil/thumbnail.jpg"
+    },
+    {
+      "slug": "kashmir",
+      "videoId": "Q6i_uWEn2uo",
+      "scheduled": "2027-01-01T09:00:00+05:30",
+      "destination": "Kashmir Valley, Jammu & Kashmir, India",
+      "lat": 34.084,
+      "lon": 74.797,
+      "recorded": "2023-06-10",
+      "accent": "#FFB02E",
+      "kicker": "HONEST ROAD TRIP · JUNE",
+      "title": "Kashmir Valley by Car",
+      "subtitle": "Srinagar, Gulmarg, Sonmarg, Zojila, Drass and Pahalgam, from Greater Noida West",
+      "hook": "Kashmir by car, honestly",
+      "stats": [
+        {
+          "value": "7 days",
+          "label": "In June"
+        },
+        {
+          "value": "~2,300 km",
+          "label": "round trip, our own car"
+        },
+        {
+          "value": "11,649 ft",
+          "label": "highest point: Zojila"
+        },
+        {
+          "value": "4 hotels",
+          "label": "all rated honestly"
+        }
+      ],
+      "scorecard": {
+        "subtitle": "Greater Noida West → Kashmir (June)",
+        "items": [
+          {
+            "icon": "washroom",
+            "label": "Clean washrooms",
+            "value": 2,
+            "note": "Below average on highways; carry seat spray"
+          },
+          {
+            "icon": "ev",
+            "label": "EV charging",
+            "value": 2.5,
+            "note": "Listed to Srinagar; none confirmed beyond (online check)"
+          },
+          {
+            "icon": "fuel",
+            "label": "Fuel stops",
+            "value": 4,
+            "note": "Plenty on NH-44; fill up before Sonmarg"
+          },
+          {
+            "icon": "road",
+            "label": "Road condition",
+            "value": 4,
+            "note": "Good; average patches Jammu–Srinagar, rough Zojila climb"
+          },
+          {
+            "icon": "locals",
+            "label": "Locals",
+            "value": 2,
+            "note": "Money first in many places; a few kind exceptions"
+          }
+        ],
+        "verdict": "worth_it",
+        "verdict_note": "Go for the valley; fix every price before you say yes"
+      },
+      "goodbad": {
+        "title": "Kashmir by car: the honest take",
+        "good": [
+          "The valley really feels like heaven",
+          "Good roads for most of the trip",
+          "Snow in June at Gulmarg and Zojila",
+          "Kargil War Memorial: you will not forget it",
+          "Polite staff at Jammu and Sonmarg hotels"
+        ],
+        "bad": [
+          "Pushy tipping and rude staff in Srinagar",
+          "Haggling for almost every small service",
+          "Highway washrooms below average",
+          "Average patches between Jammu and Srinagar",
+          "Few pumps, no sure EV charging past Sonmarg"
+        ]
+      },
+      "cover": "assets/trips/kashmir/img/kashmir-01.jpg",
+      "gallery": [
+        {
+          "src": "assets/trips/kashmir/img/kashmir-01.jpg",
+          "w": 1600,
+          "h": 1200,
+          "caption": "Snow peaks above a green valley",
+          "chapter": "Intro"
+        },
+        {
+          "src": "assets/trips/kashmir/img/kashmir-02.jpg",
+          "w": 1600,
+          "h": 1067,
+          "caption": "Sunset over the water",
+          "chapter": "Intro"
+        },
+        {
+          "src": "assets/trips/kashmir/img/kashmir-03.jpg",
+          "w": 1600,
+          "h": 903,
+          "caption": "Three riders, one valley",
+          "chapter": "Intro"
+        },
+        {
+          "src": "assets/trips/kashmir/img/kashmir-04.jpg",
+          "w": 1600,
+          "h": 1067,
+          "caption": "Snow peaks above the pines",
+          "chapter": "Intro"
+        },
+        {
+          "src": "assets/trips/kashmir/img/kashmir-05.jpg",
+          "w": 1600,
+          "h": 1067,
+          "caption": "Zojila Pass, Zero Point: 11,649 ft",
+          "chapter": "Intro"
+        },
+        {
+          "src": "assets/trips/kashmir/img/kashmir-06.jpg",
+          "w": 1600,
+          "h": 1067,
+          "caption": "This is not a wallpaper",
+          "chapter": "Intro"
+        },
+        {
+          "src": "assets/trips/kashmir/img/kashmir-07.jpg",
+          "w": 1600,
+          "h": 1067,
+          "caption": "The coolest goat in Kashmir",
+          "chapter": "Intro"
+        },
+        {
+          "src": "assets/trips/kashmir/img/kashmir-08.jpg",
+          "w": 1600,
+          "h": 1067,
+          "caption": "Snowmelt, running through the forest",
+          "chapter": "Gulmarg, Meadow of Flowers"
+        },
+        {
+          "src": "assets/trips/kashmir/img/kashmir-09.jpg",
+          "w": 1600,
+          "h": 1067,
+          "caption": "Lal Chowk and its clock tower, being rebuilt",
+          "chapter": "Lal Chowk & the Honest Bit"
+        },
+        {
+          "src": "assets/trips/kashmir/img/kashmir-10.jpg",
+          "w": 1600,
+          "h": 1067,
+          "caption": "Captain Vikram Batra",
+          "chapter": "Kargil War Memorial, Drass"
+        },
+        {
+          "src": "assets/trips/kashmir/img/kashmir-11.jpg",
+          "w": 1600,
+          "h": 1067,
+          "caption": "Morning by the Lidder",
+          "chapter": "Pahalgam & Aru Valley"
+        },
+        {
+          "src": "assets/trips/kashmir/img/kashmir-12.jpg",
+          "w": 1600,
+          "h": 1067,
+          "caption": "Peaks lining up behind Aru",
+          "chapter": "Pahalgam & Aru Valley"
+        }
+      ],
+      "clips": [
+        {
+          "src": "assets/trips/kashmir/clips/kashmir-clip-02.mp4",
+          "poster": "assets/trips/kashmir/clips/kashmir-clip-02.jpg",
+          "caption": "Green slopes at every turn"
+        },
+        {
+          "src": "assets/trips/kashmir/clips/kashmir-clip-03.mp4",
+          "poster": "assets/trips/kashmir/clips/kashmir-clip-03.jpg",
+          "caption": "Sheep, meadow, mountain"
+        },
+        {
+          "src": "assets/trips/kashmir/clips/kashmir-clip-04.mp4",
+          "poster": "assets/trips/kashmir/clips/kashmir-clip-04.jpg",
+          "caption": "Forest, rock and rushing water"
+        }
+      ],
+      "reel": null,
+      "exported": "2026-12-25",
+      "thumbnail": "assets/trips/kashmir/thumbnail.jpg"
+    },
+    {
+      "slug": "chopta",
+      "videoId": "ApH90GlZQ7Y",
+      "scheduled": "2026-12-23T18:00:00+05:30",
+      "thumbnail": "assets/trips/chopta/thumbnail.jpg",
+      "destination": "Chopta, Tungnath & Chandrashila, Rudraprayag, Uttarakhand, India",
+      "lat": 30.4894,
+      "lon": 79.2153,
+      "recorded": "2023-04-15",
+      "accent": "#E4567A",
+      "kicker": "HONEST ROAD TRIP · APRIL",
+      "title": "Chopta, Tungnath & Chandrashila",
+      "subtitle": "Greater Noida West to 4,000 m in an MG Hector, via Rishikesh & Dhari Devi",
+      "hook": "The highest Shiva temple on Earth, by road",
+      "stats": [
+        {
+          "value": "~2,680 m",
+          "label": "Chopta"
+        },
+        {
+          "value": "~3,680 m",
+          "label": "Tungnath temple"
+        },
+        {
+          "value": "~4,000 m",
+          "label": "Chandrashila (sources vary)"
+        },
+        {
+          "value": "2 days",
+          "label": "drive from Delhi NCR"
+        }
+      ],
+      "scorecard": {
+        "subtitle": "Greater Noida West → Chopta (April)",
+        "items": [
+          {
+            "icon": "washroom",
+            "label": "Clean washrooms",
+            "value": 2.5,
+            "note": "Good on the plains; none clean on the trek"
+          },
+          {
+            "icon": "ev",
+            "label": "EV charging",
+            "value": 3,
+            "note": "Fast till Rishikesh; only slow backup beyond"
+          },
+          {
+            "icon": "fuel",
+            "label": "Fuel stops",
+            "value": 4,
+            "note": "Plenty till Rudraprayag; fill up there"
+          },
+          {
+            "icon": "road",
+            "label": "Road condition",
+            "value": 3.5,
+            "note": "Great highway; last 45 km narrow"
+          },
+          {
+            "icon": "locals",
+            "label": "Locals say",
+            "value": 0,
+            "note": "Not captured this trip"
+          }
+        ],
+        "verdict": "worth_it",
+        "verdict_note": "Darshan: May–Jun or Sep–Oct · Snow: Jan–Feb"
+      },
+      "goodbad": {
+        "title": "Chopta & Tungnath: the honest take",
+        "good": [
+          "Smooth highways up to Rudraprayag",
+          "Dhari Devi: a temple in the river",
+          "Rhododendrons in full bloom (April)",
+          "Highest Shiva temple + snow at the top",
+          "Good food at both stays"
+        ],
+        "bad": [
+          "Last 45 km to Chopta: narrow, tiring",
+          "Chandrashila is steep: hard on knees",
+          "Clouds roll in by early afternoon",
+          "Patchy network, no ATMs past Ukhimath",
+          "No clean washrooms on the trek trail"
+        ]
+      },
+      "cover": "assets/trips/chopta/img/chopta-01.jpg",
+      "gallery": [
+        {
+          "src": "assets/trips/chopta/img/chopta-01.jpg",
+          "w": 1600,
+          "h": 1200,
+          "caption": "Chopta, Tungnath & Chandrashila",
+          "chapter": "Intro"
+        },
+        {
+          "src": "assets/trips/chopta/img/chopta-02.jpg",
+          "w": 1600,
+          "h": 902,
+          "caption": "Chopta forest",
+          "chapter": "Intro"
+        },
+        {
+          "src": "assets/trips/chopta/img/chopta-03.jpg",
+          "w": 1600,
+          "h": 1200,
+          "caption": "Chopta sunset point",
+          "chapter": "Intro"
+        },
+        {
+          "src": "assets/trips/chopta/img/chopta-04.jpg",
+          "w": 1600,
+          "h": 902,
+          "caption": "Dhari Devi, near Srinagar (Garhwal)",
+          "chapter": "Intro"
+        },
+        {
+          "src": "assets/trips/chopta/img/chopta-05.jpg",
+          "w": 1600,
+          "h": 1200,
+          "caption": "Chandrashila, ~4,000 m",
+          "chapter": "Intro"
+        },
+        {
+          "src": "assets/trips/chopta/img/chopta-06.jpg",
+          "w": 1600,
+          "h": 902,
+          "caption": "Tungnath, ~3,680 m",
+          "chapter": "Intro"
+        },
+        {
+          "src": "assets/trips/chopta/img/chopta-07.jpg",
+          "w": 1600,
+          "h": 902,
+          "caption": "Moustache Riverside, Rishikesh",
+          "chapter": "Night 1: Rishikesh"
+        },
+        {
+          "src": "assets/trips/chopta/img/chopta-08.jpg",
+          "w": 1200,
+          "h": 1600,
+          "caption": "Dhari Devi, near Srinagar (Garhwal)",
+          "chapter": "Day 2: Dhari Devi"
+        },
+        {
+          "src": "assets/trips/chopta/img/chopta-09.jpg",
+          "w": 1200,
+          "h": 1600,
+          "caption": "Chopta Resort",
+          "chapter": "Chopta: Mini Switzerland"
+        },
+        {
+          "src": "assets/trips/chopta/img/chopta-10.jpg",
+          "w": 1600,
+          "h": 902,
+          "caption": "Chopta",
+          "chapter": "Day 3: Trek to Tungnath"
+        },
+        {
+          "src": "assets/trips/chopta/img/chopta-11.jpg",
+          "w": 1600,
+          "h": 902,
+          "caption": "Tungnath trek gate",
+          "chapter": "Day 3: Trek to Tungnath"
+        },
+        {
+          "src": "assets/trips/chopta/img/chopta-12.jpg",
+          "w": 1600,
+          "h": 1200,
+          "caption": "Tungnath, ~3,680 m",
+          "chapter": "Tungnath: Highest Shiva Temple"
+        }
+      ],
+      "clips": [
+        {
+          "src": "assets/trips/chopta/clips/chopta-clip-01.mp4",
+          "poster": "assets/trips/chopta/clips/chopta-clip-01.jpg",
+          "caption": "Near Rishikesh"
+        },
+        {
+          "src": "assets/trips/chopta/clips/chopta-clip-02.mp4",
+          "poster": "assets/trips/chopta/clips/chopta-clip-02.jpg",
+          "caption": "Moustache Riverside, Rishikesh"
+        },
+        {
+          "src": "assets/trips/chopta/clips/chopta-clip-03.mp4",
+          "poster": "assets/trips/chopta/clips/chopta-clip-03.jpg",
+          "caption": "Ukhimath – Chopta road"
+        },
+        {
+          "src": "assets/trips/chopta/clips/chopta-clip-04.mp4",
+          "poster": "assets/trips/chopta/clips/chopta-clip-04.jpg",
+          "caption": "Chopta"
+        }
+      ],
+      "reel": {
+        "src": "assets/trips/chopta/reel.mp4",
+        "poster": "assets/trips/chopta/reel.jpg",
+        "hook": "Would you trek to the world's highest Shiva temple? 🏔️🙏",
+        "tags": [
+          "#chopta",
+          "#tungnath",
+          "#chandrashila",
+          "#uttarakhand",
+          "#uttarakhandtourism",
+          "#panchkedar"
+        ]
+      },
+      "exported": "2026-12-21"
     }
   ]
 }
