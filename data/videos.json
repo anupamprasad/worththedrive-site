@@ -1,13 +1,13 @@
 {
-  "updated": "2026-12-26T06:05:19.294Z",
+  "updated": "2026-12-26T09:05:19.412Z",
   "channel": {
     "id": "UCiQWq1pO8wXEqw2kUC6kCiw",
     "title": "Worth The Drive?",
     "handle": "@worththedrivein",
     "url": "https://www.youtube.com/@WorthTheDriveIN",
     "subscribers": 147,
-    "views": 1257,
-    "channelReportedViews": 1204,
+    "views": 1262,
+    "channelReportedViews": 1253,
     "videos": 2,
     "likes": 179,
     "comments": 34
@@ -16,7 +16,7 @@
     {
       "id": "ApH90GlZQ7Y",
       "title": "Chopta Tungnath Chandrashila by Road: Worth The Drive?",
-      "summary": "Chopta Tungnath Chandrashila road trip: we drove from Greater Noida West in an MG Hector, stopped a night in Rishikesh, visited Dhari Devi temple in the Alaknanda, and trekked to the highest Shiva temple in the world and on to the snowy top of Chandrashila.",
+      "summary": "Chopta Tungnath trek and Chandrashila road trip: we drove from Greater Noida West in an MG Hector, stopped a night in Rishikesh, visited Dhari Devi temple in the Alaknanda, and trekked to the highest Shiva temple in the world and on to the snowy top of Chandrashila.",
       "chapters": [
         {
           "t": 0,
@@ -81,15 +81,15 @@
         "chopta",
         "chopta in april",
         "chopta road trip",
-        "chopta travel guide",
         "chopta tungnath",
-        "chopta tungnath chandrashila"
+        "chopta tungnath chandrashila",
+        "chopta tungnath in december"
       ],
       "publishedAt": "2026-12-23T12:15:36Z",
       "seconds": 1139,
       "duration": "18:59",
       "isShort": false,
-      "views": 349,
+      "views": 354,
       "likes": 52,
       "comments": 14,
       "thumbnail": "https://i.ytimg.com/vi/ApH90GlZQ7Y/maxresdefault.jpg"
@@ -97,7 +97,7 @@
     {
       "id": "gK-XB2vwiBE",
       "title": "Chitkul Road Trip in Snow: Worth The Drive? | India's Last Village",
-      "summary": "Chitkul road trip in December snow: we drove from Greater Noida West to India's last village in an MG Hector, with a night in Kufri. You'll ride along on the snow-covered Sangla–Chitkul road, hear the",
+      "summary": "Delhi to Chitkul road trip in December snow: we drove from Greater Noida West to India's last village in an MG Hector, with a night in Kufri. You'll ride along on the snow-covered Sangla–Chitkul road,",
       "chapters": [
         {
           "t": 0,
@@ -160,7 +160,7 @@
         "chitkul snowfall",
         "delhi to chitkul",
         "delhi to chitkul by road",
-        "himachal road trip"
+        "delhi to chitkul road trip"
       ],
       "publishedAt": "2026-12-18T12:21:43Z",
       "seconds": 658,
