@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-27T06:05:16.211Z",
+  "updated": "2026-12-27T09:05:14.465Z",
   "channel": {
     "id": "UCiQWq1pO8wXEqw2kUC6kCiw",
     "title": "Worth The Drive?",
     "handle": "@worththedrivein",
     "url": "https://www.youtube.com/@WorthTheDriveIN",
-    "subscribers": 154,
-    "views": 1493,
+    "subscribers": 153,
+    "views": 1684,
     "channelReportedViews": 1300,
     "videos": 3,
-    "likes": 213,
-    "comments": 40
+    "likes": 224,
+    "comments": 41
   },
   "videos": [
     {
@@ -23,8 +23,8 @@
       "seconds": 42,
       "duration": "0:42",
       "isShort": true,
-      "views": 0,
-      "likes": 0,
+      "views": 13,
+      "likes": 4,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/4vUfV1hdhUc/maxresdefault.jpg"
     },
@@ -38,8 +38,8 @@
       "seconds": 29,
       "duration": "0:29",
       "isShort": true,
-      "views": 152,
-      "likes": 4,
+      "views": 293,
+      "likes": 8,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/rSQpNw-5i8k/maxresdefault.jpg"
     },
@@ -123,9 +123,9 @@
       "seconds": 992,
       "duration": "16:32",
       "isShort": false,
-      "views": 33,
-      "likes": 16,
-      "comments": 3,
+      "views": 51,
+      "likes": 20,
+      "comments": 4,
       "thumbnail": "https://i.ytimg.com/vi/0nQXXnyaKzE/maxresdefault.jpg"
     },
     {
@@ -204,8 +204,8 @@
       "seconds": 1139,
       "duration": "18:59",
       "isShort": false,
-      "views": 387,
-      "likes": 60,
+      "views": 395,
+      "likes": 59,
       "comments": 15,
       "thumbnail": "https://i.ytimg.com/vi/ApH90GlZQ7Y/maxresdefault.jpg"
     },
@@ -281,7 +281,7 @@
       "seconds": 658,
       "duration": "10:58",
       "isShort": false,
-      "views": 921,
+      "views": 932,
       "likes": 133,
       "comments": 22,
       "thumbnail": "https://i.ytimg.com/vi/gK-XB2vwiBE/maxresdefault.jpg"
