@@ -4,7 +4,18 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.worththedrive.in/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-27</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/0nQXXnyaKzE/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Harshil Valley &amp; Gangotri in Snow: Honest February Road Trip</video:title>
+      <video:description>From Greater Noida West, via Kashi Vishwanath in Uttarkashi and a cottage at Sukki Top. Harshil Valley and Gangotri in winter snow: Delhi to Harshil by car, honestly reviewed, starting from Greater Noida West, with darshan at Kashi Vishwanath Temple in Uttarkashi, two nights in a wooden cottage at Sukki Top, and a silent, snow-covered Gangotri.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/0nQXXnyaKzE</video:player_loc>
+      <video:duration>992</video:duration>
+      <video:view_count>3</video:view_count>
+      <video:publication_date>2026-12-27T03:30:18Z</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://www.worththedrive.in/about.html">Worth The Drive?</video:uploader>
+    </video:video>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/ApH90GlZQ7Y/maxresdefault.jpg</video:thumbnail_loc>
       <video:title>Chopta Tungnath Chandrashila by Road: Worth The Drive?</video:title>
@@ -37,6 +48,16 @@
     <image:image><image:loc>https://www.worththedrive.in/assets/trips/chitkul/img/chitkul-08.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.worththedrive.in/assets/trips/chitkul/img/chitkul-09.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.worththedrive.in/assets/trips/chitkul/img/chitkul-10.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.worththedrive.in/assets/trips/harshil/img/harshil-01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.worththedrive.in/assets/trips/harshil/img/harshil-02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.worththedrive.in/assets/trips/harshil/img/harshil-03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.worththedrive.in/assets/trips/harshil/img/harshil-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.worththedrive.in/assets/trips/harshil/img/harshil-05.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.worththedrive.in/assets/trips/harshil/img/harshil-06.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.worththedrive.in/assets/trips/harshil/img/harshil-07.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.worththedrive.in/assets/trips/harshil/img/harshil-08.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.worththedrive.in/assets/trips/harshil/img/harshil-09.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.worththedrive.in/assets/trips/harshil/img/harshil-10.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.worththedrive.in/assets/trips/chopta/img/chopta-01.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.worththedrive.in/assets/trips/chopta/img/chopta-02.jpg</image:loc></image:image>
     <image:image><image:loc>https://www.worththedrive.in/assets/trips/chopta/img/chopta-03.jpg</image:loc></image:image>

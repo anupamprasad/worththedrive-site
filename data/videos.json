@@ -1,18 +1,103 @@
 {
-  "updated": "2026-12-27T03:05:20.801Z",
+  "updated": "2026-12-27T03:40:26.416Z",
   "channel": {
     "id": "UCiQWq1pO8wXEqw2kUC6kCiw",
     "title": "Worth The Drive?",
     "handle": "@worththedrivein",
     "url": "https://www.youtube.com/@WorthTheDriveIN",
     "subscribers": 150,
-    "views": 1301,
-    "channelReportedViews": 1275,
-    "videos": 2,
-    "likes": 187,
+    "views": 1304,
+    "channelReportedViews": 1300,
+    "videos": 3,
+    "likes": 188,
     "comments": 36
   },
   "videos": [
+    {
+      "id": "0nQXXnyaKzE",
+      "title": "Harshil Valley & Gangotri in Snow: Honest February Road Trip",
+      "summary": "Harshil Valley and Gangotri in winter snow: Delhi to Harshil by car, honestly reviewed, starting from Greater Noida West, with darshan at Kashi Vishwanath Temple in Uttarkashi, two nights in a wooden cottage at Sukki Top, and a silent, snow-covered Gangotri.",
+      "chapters": [
+        {
+          "t": 0,
+          "label": "A Hello from Us"
+        },
+        {
+          "t": 51,
+          "label": "Trip Preview"
+        },
+        {
+          "t": 75,
+          "label": "Day 1: The Long Drive"
+        },
+        {
+          "t": 162,
+          "label": "Kashi Vishwanath, Uttarkashi"
+        },
+        {
+          "t": 215,
+          "label": "Climb to Sukki Top"
+        },
+        {
+          "t": 260,
+          "label": "Awana Cottage, Sukki Top"
+        },
+        {
+          "t": 351,
+          "label": "Day 2: Snow Morning"
+        },
+        {
+          "t": 425,
+          "label": "The Drive to Harshil"
+        },
+        {
+          "t": 497,
+          "label": "Harshil Valley"
+        },
+        {
+          "t": 595,
+          "label": "The Road to Gangotri"
+        },
+        {
+          "t": 681,
+          "label": "Gangotri in Winter"
+        },
+        {
+          "t": 788,
+          "label": "Golden Evening at Sukki Top"
+        },
+        {
+          "t": 858,
+          "label": "Day 3: The Last Morning"
+        },
+        {
+          "t": 889,
+          "label": "If You Go Now (December)"
+        },
+        {
+          "t": 943,
+          "label": "The Verdict"
+        }
+      ],
+      "tags": [
+        "awana cottage",
+        "delhi to gangotri by road",
+        "delhi to harshil by car",
+        "dharali",
+        "gangotri",
+        "gangotri in winter",
+        "gangotri road condition",
+        "gangotri temple in winter"
+      ],
+      "publishedAt": "2026-12-27T03:30:18Z",
+      "seconds": 992,
+      "duration": "16:32",
+      "isShort": false,
+      "views": 3,
+      "likes": 1,
+      "comments": 0,
+      "thumbnail": "https://i.ytimg.com/vi/0nQXXnyaKzE/maxresdefault.jpg"
+    },
     {
       "id": "ApH90GlZQ7Y",
       "title": "Chopta Tungnath Chandrashila by Road: Worth The Drive?",
