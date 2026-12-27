@@ -1,18 +1,48 @@
 {
-  "updated": "2026-12-27T03:40:26.416Z",
+  "updated": "2026-12-27T05:55:55.173Z",
   "channel": {
     "id": "UCiQWq1pO8wXEqw2kUC6kCiw",
     "title": "Worth The Drive?",
     "handle": "@worththedrivein",
     "url": "https://www.youtube.com/@WorthTheDriveIN",
-    "subscribers": 150,
-    "views": 1304,
+    "subscribers": 153,
+    "views": 1482,
     "channelReportedViews": 1300,
     "videos": 3,
-    "likes": 188,
-    "comments": 36
+    "likes": 213,
+    "comments": 40
   },
   "videos": [
+    {
+      "id": "4vUfV1hdhUc",
+      "title": "दुनिया के सबसे ऊंचे शिव मंदिर का रहस्य",
+      "summary": "@WorthTheDriveIN",
+      "chapters": [],
+      "tags": [],
+      "publishedAt": "2026-12-27T04:47:37Z",
+      "seconds": 42,
+      "duration": "0:42",
+      "isShort": true,
+      "views": 1,
+      "likes": 2,
+      "comments": 0,
+      "thumbnail": "https://i.ytimg.com/vi/4vUfV1hdhUc/maxresdefault.jpg"
+    },
+    {
+      "id": "rSQpNw-5i8k",
+      "title": "Harshil Valley & Gangotri in Winter Snow: Worth It? ❄️ #Shorts",
+      "summary": "Harshil Valley and Gangotri in winter: would you drive there in February? Tell us YES or NO in the comments 👇",
+      "chapters": [],
+      "tags": [],
+      "publishedAt": "2026-12-27T03:42:17Z",
+      "seconds": 29,
+      "duration": "0:29",
+      "isShort": true,
+      "views": 145,
+      "likes": 4,
+      "comments": 0,
+      "thumbnail": "https://i.ytimg.com/vi/rSQpNw-5i8k/maxresdefault.jpg"
+    },
     {
       "id": "0nQXXnyaKzE",
       "title": "Harshil Valley & Gangotri in Snow: Honest February Road Trip",
@@ -93,9 +123,9 @@
       "seconds": 992,
       "duration": "16:32",
       "isShort": false,
-      "views": 3,
-      "likes": 1,
-      "comments": 0,
+      "views": 31,
+      "likes": 15,
+      "comments": 3,
       "thumbnail": "https://i.ytimg.com/vi/0nQXXnyaKzE/maxresdefault.jpg"
     },
     {
@@ -174,8 +204,8 @@
       "seconds": 1139,
       "duration": "18:59",
       "isShort": false,
-      "views": 384,
-      "likes": 55,
+      "views": 387,
+      "likes": 59,
       "comments": 15,
       "thumbnail": "https://i.ytimg.com/vi/ApH90GlZQ7Y/maxresdefault.jpg"
     },
@@ -251,9 +281,9 @@
       "seconds": 658,
       "duration": "10:58",
       "isShort": false,
-      "views": 917,
-      "likes": 132,
-      "comments": 21,
+      "views": 918,
+      "likes": 133,
+      "comments": 22,
       "thumbnail": "https://i.ytimg.com/vi/gK-XB2vwiBE/maxresdefault.jpg"
     }
   ],
