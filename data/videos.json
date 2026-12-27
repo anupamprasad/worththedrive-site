@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-26T21:05:18.284Z",
+  "updated": "2026-12-27T03:05:20.801Z",
   "channel": {
     "id": "UCiQWq1pO8wXEqw2kUC6kCiw",
     "title": "Worth The Drive?",
     "handle": "@worththedrivein",
     "url": "https://www.youtube.com/@WorthTheDriveIN",
-    "subscribers": 148,
-    "views": 1298,
+    "subscribers": 150,
+    "views": 1301,
     "channelReportedViews": 1275,
     "videos": 2,
-    "likes": 182,
-    "comments": 34
+    "likes": 187,
+    "comments": 36
   },
   "videos": [
     {
@@ -89,9 +89,9 @@
       "seconds": 1139,
       "duration": "18:59",
       "isShort": false,
-      "views": 381,
-      "likes": 53,
-      "comments": 14,
+      "views": 384,
+      "likes": 55,
+      "comments": 15,
       "thumbnail": "https://i.ytimg.com/vi/ApH90GlZQ7Y/maxresdefault.jpg"
     },
     {
@@ -167,8 +167,8 @@
       "duration": "10:58",
       "isShort": false,
       "views": 917,
-      "likes": 129,
-      "comments": 20,
+      "likes": 132,
+      "comments": 21,
       "thumbnail": "https://i.ytimg.com/vi/gK-XB2vwiBE/maxresdefault.jpg"
     }
   ],
