@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-28T06:05:14.876Z",
+  "updated": "2026-12-28T09:05:13.926Z",
   "channel": {
     "id": "UCiQWq1pO8wXEqw2kUC6kCiw",
     "title": "Worth The Drive?",
     "handle": "@worththedrivein",
     "url": "https://www.youtube.com/@WorthTheDriveIN",
     "subscribers": 157,
-    "views": 2355,
+    "views": 2505,
     "channelReportedViews": 2077,
     "videos": 3,
-    "likes": 261,
-    "comments": 46
+    "likes": 266,
+    "comments": 48
   },
   "videos": [
     {
@@ -31,8 +31,8 @@
       "seconds": 26,
       "duration": "0:26",
       "isShort": true,
-      "views": 112,
-      "likes": 11,
+      "views": 147,
+      "likes": 13,
       "comments": 1,
       "thumbnail": "https://i.ytimg.com/vi/tWqyIKX_uHM/maxresdefault.jpg"
     },
@@ -54,7 +54,7 @@
       "seconds": 31,
       "duration": "0:31",
       "isShort": true,
-      "views": 60,
+      "views": 95,
       "likes": 5,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/WjzFDv-r9Qk/maxresdefault.jpg"
@@ -77,9 +77,9 @@
       "seconds": 29,
       "duration": "0:29",
       "isShort": true,
-      "views": 67,
-      "likes": 4,
-      "comments": 0,
+      "views": 129,
+      "likes": 7,
+      "comments": 2,
       "thumbnail": "https://i.ytimg.com/vi/Uipx7HV1yAI/maxresdefault.jpg"
     },
     {
@@ -92,7 +92,7 @@
       "seconds": 42,
       "duration": "0:42",
       "isShort": true,
-      "views": 28,
+      "views": 31,
       "likes": 7,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/4vUfV1hdhUc/maxresdefault.jpg"
@@ -107,7 +107,7 @@
       "seconds": 29,
       "duration": "0:29",
       "isShort": true,
-      "views": 541,
+      "views": 555,
       "likes": 10,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/rSQpNw-5i8k/maxresdefault.jpg"
@@ -350,7 +350,7 @@
       "seconds": 658,
       "duration": "10:58",
       "isShort": false,
-      "views": 937,
+      "views": 938,
       "likes": 134,
       "comments": 22,
       "thumbnail": "https://i.ytimg.com/vi/gK-XB2vwiBE/maxresdefault.jpg"
