@@ -45,6 +45,8 @@
     if (/youtube\.com\/.*sub_confirmation/.test(href)) WTD.track("subscribe_click");
     else if (/^https:\/\/(www\.)?(youtube\.com|youtu\.be)\//.test(href)) WTD.track("youtube_click");
     else if (/^https:\/\/(www\.)?instagram\.com\//.test(href)) WTD.track("instagram_click");
+    else if (/^https:\/\/(www\.)?facebook\.com\//.test(href)) WTD.track("facebook_click");
+    else if (/^https:\/\/(www\.)?threads\.(com|net)\//.test(href)) WTD.track("threads_click");
     else if (href.startsWith("mailto:")) WTD.track("email_click");
   }, true);
 

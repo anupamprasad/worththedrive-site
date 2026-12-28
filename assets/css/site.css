@@ -358,6 +358,8 @@ section { position: relative; padding: clamp(3.5rem, 7vw, 6rem) 0; }
 .tags span { font: 600 .75rem/1.3 var(--mono); color: var(--amber-soft); background: rgba(242, 181, 68, .1); padding: .2rem .5rem; border-radius: 6px; }
 .ig-btn { --bg: linear-gradient(45deg, #f9ce34, #ee2a7b, #6228d7); background: var(--bg); color: #fff; }
 .ig-btn:hover { box-shadow: 0 12px 30px -10px #ee2a7b; }
+.fb-btn { --bg: #1669d8; --fg: #fff; }
+.th-btn { --bg: #000; --fg: #fff; border: 1px solid rgba(255, 255, 255, .3); }
 @media (max-width: 560px) { .reel { grid-template-columns: 1fr; justify-items: center; text-align: center; } .reel .tags, .reel .drive-actions { justify-content: center; } }
 
 /* ---------- worries FAQ ---------- */
@@ -618,16 +620,26 @@ dialog::backdrop { background: rgba(3, 12, 16, .88); backdrop-filter: blur(6px);
 }
 #drivesUpdated { margin-top: 1.2rem; }
 /* Instagram */
+.nav-social { display: flex; gap: .4rem; flex: none; }
 .nav .nav-ig { width: 44px; height: 44px; padding: 0; justify-content: center; flex: none; }
+.nav-links .menu-social { display: none; }
 .brand > span { white-space: nowrap; }
-@media (max-width: 1080px) { .nav { gap: .6rem; } .nav-ig { margin-left: auto; } .menu-toggle { margin-left: 0; } }
-@media (max-width: 420px) { .nav .brand { gap: .5rem; font-size: 3.8vw; } .nav .brand img { width: 40px; height: 40px; } }
-@media (max-width: 339px) { .nav .nav-ig { display: none; } }
+@media (min-width: 1081px) and (max-width: 1320px) { .nav { gap: .8rem; } .nav-links { gap: 0; } .nav-links a { padding-inline: .6rem; } }
+@media (max-width: 1080px) { .nav { gap: .6rem; } .nav-social { margin-left: auto; } .menu-toggle { margin-left: 0; } }
+/* phones: the name takes two lines so all three icons fit beside it */
+@media (max-width: 520px) { .nav .brand { gap: .5rem; font-size: .8rem; } .nav .brand img { width: 40px; height: 40px; } .nav .brand > span { line-height: 1.15; } .nav .brand b::before { content: "\A"; white-space: pre; } .nav { gap: .4rem; } .nav-social { gap: .25rem; } .nav-social .nav-ig { width: 40px; height: 40px; } }
+@media (max-width: 351px) { .nav .nav-social { display: none; } .menu-toggle { margin-left: auto; } .nav-links .menu-social { display: flex; gap: .6rem; padding: .8rem 1rem 0; } .nav-links .menu-social a { display: inline-flex; padding: 0; color: #fff; } .nav-links .menu-social .ig-btn { background: var(--bg); } .nav-links .menu-social .fb-btn, .nav-links .menu-social .th-btn { background: var(--bg); } }
 /* menu links land with the section label clear of the 76px fixed header */
 main > section[id] { scroll-margin-top: max(0px, calc(96px - clamp(3.5rem, 7vw, 6rem))); }
 .nav-ig svg { width: 20px; height: 20px; }
 .head-aside { display: grid; gap: 1rem; justify-items: start; }
 .cta-actions { display: flex; flex-wrap: wrap; gap: .8rem; }
+.cta-inner .cta-follow { margin-top: .8rem; }
+.cta-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 24rem; }
+.cta-pair .btn { justify-content: center; }
+.cta-pair [data-icon] { flex: none; display: inline-flex; }
+@media (max-width: 480px) { .cta-inner { padding: 2rem 1.5rem; } .cta-pair .btn { padding-inline: .6rem; font-size: .9rem; gap: .4rem; } }
+@media (max-width: 359px) { .cta-pair { grid-template-columns: 1fr; } }
 /* ---------- subscriber reviews: one large comment, with the other viewers to pick from ---------- */
 .reviews { background: linear-gradient(var(--night), var(--teal-900)); }
 .review-board { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 1.5rem; align-items: stretch; }
