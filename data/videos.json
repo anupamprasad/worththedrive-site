@@ -1,18 +1,87 @@
 {
-  "updated": "2026-12-28T03:05:12.789Z",
+  "updated": "2026-12-28T03:41:02.930Z",
   "channel": {
     "id": "UCiQWq1pO8wXEqw2kUC6kCiw",
     "title": "Worth The Drive?",
     "handle": "@worththedrivein",
     "url": "https://www.youtube.com/@WorthTheDriveIN",
     "subscribers": 156,
-    "views": 2080,
-    "channelReportedViews": 1328,
+    "views": 2129,
+    "channelReportedViews": 1347,
     "videos": 3,
-    "likes": 234,
+    "likes": 237,
     "comments": 44
   },
   "videos": [
+    {
+      "id": "tWqyIKX_uHM",
+      "title": "Dhari Devi Temple: Standing in the River 🙏 #Shorts",
+      "summary": "Dhari Devi temple stands on pillars in the Alaknanda river, between Srinagar and Rudraprayag in Uttarakhand.",
+      "chapters": [],
+      "tags": [
+        "CharDham",
+        "DhariDevi",
+        "Shorts",
+        "Temple",
+        "Uttarakhand",
+        "Worth The Drive",
+        "road trip India"
+      ],
+      "publishedAt": "2026-12-28T03:30:16Z",
+      "seconds": 26,
+      "duration": "0:26",
+      "isShort": true,
+      "views": 28,
+      "likes": 3,
+      "comments": 0,
+      "thumbnail": "https://i.ytimg.com/vi/tWqyIKX_uHM/maxresdefault.jpg"
+    },
+    {
+      "id": "WjzFDv-r9Qk",
+      "title": "Chitkul in December: India's Last Village ❄️ #Shorts",
+      "summary": "Chitkul in December: what does India's last village look like in fresh snow?",
+      "chapters": [],
+      "tags": [
+        "Chitkul",
+        "HimachalPradesh",
+        "Kinnaur",
+        "Shorts",
+        "SnowTravel",
+        "Worth The Drive",
+        "road trip India"
+      ],
+      "publishedAt": "2026-12-28T03:30:08Z",
+      "seconds": 31,
+      "duration": "0:31",
+      "isShort": true,
+      "views": 10,
+      "likes": 0,
+      "comments": 0,
+      "thumbnail": "https://i.ytimg.com/vi/WjzFDv-r9Qk/maxresdefault.jpg"
+    },
+    {
+      "id": "Uipx7HV1yAI",
+      "title": "Gangotri in Winter: Silent, Snowy, No Crowd ❄️ #Shorts",
+      "summary": "Gangotri in winter: would you go when the temple is closed and the whole market is asleep?",
+      "chapters": [],
+      "tags": [
+        "Gangotri",
+        "Harshil",
+        "Shorts",
+        "Uttarakhand",
+        "WinterTravel",
+        "Worth The Drive",
+        "road trip India"
+      ],
+      "publishedAt": "2026-12-28T03:30:00Z",
+      "seconds": 29,
+      "duration": "0:29",
+      "isShort": true,
+      "views": 7,
+      "likes": 0,
+      "comments": 0,
+      "thumbnail": "https://i.ytimg.com/vi/Uipx7HV1yAI/maxresdefault.jpg"
+    },
     {
       "id": "4vUfV1hdhUc",
       "title": "दुनिया के सबसे ऊंचे शिव मंदिर का रहस्य",
@@ -38,7 +107,7 @@
       "seconds": 29,
       "duration": "0:29",
       "isShort": true,
-      "views": 532,
+      "views": 533,
       "likes": 9,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/rSQpNw-5i8k/maxresdefault.jpg"
@@ -123,7 +192,7 @@
       "seconds": 992,
       "duration": "16:32",
       "isShort": false,
-      "views": 180,
+      "views": 183,
       "likes": 26,
       "comments": 4,
       "thumbnail": "https://i.ytimg.com/vi/0nQXXnyaKzE/maxresdefault.jpg"
