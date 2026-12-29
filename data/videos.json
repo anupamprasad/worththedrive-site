@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-29T06:05:12.950Z",
+  "updated": "2026-12-29T08:30:09.199Z",
   "channel": {
     "id": "UCiQWq1pO8wXEqw2kUC6kCiw",
     "title": "Worth The Drive?",
     "handle": "@worththedrivein",
     "url": "https://www.youtube.com/@WorthTheDriveIN",
     "subscribers": 157,
-    "views": 3210,
+    "views": 3261,
     "channelReportedViews": 3098,
     "videos": 3,
-    "likes": 279,
+    "likes": 280,
     "comments": 50
   },
   "videos": [
@@ -31,7 +31,7 @@
       "seconds": 31,
       "duration": "0:31",
       "isShort": true,
-      "views": 16,
+      "views": 21,
       "likes": 2,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/GM2-h81lxE0/maxresdefault.jpg"
@@ -54,7 +54,7 @@
       "seconds": 34,
       "duration": "0:34",
       "isShort": true,
-      "views": 32,
+      "views": 69,
       "likes": 2,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/dYNPa_05EYQ/maxresdefault.jpg"
@@ -77,7 +77,7 @@
       "seconds": 31,
       "duration": "0:31",
       "isShort": true,
-      "views": 28,
+      "views": 34,
       "likes": 2,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/klgJp0xJEXM/maxresdefault.jpg"
@@ -123,7 +123,7 @@
       "seconds": 31,
       "duration": "0:31",
       "isShort": true,
-      "views": 318,
+      "views": 317,
       "likes": 8,
       "comments": 1,
       "thumbnail": "https://i.ytimg.com/vi/WjzFDv-r9Qk/maxresdefault.jpg"
@@ -146,7 +146,7 @@
       "seconds": 29,
       "duration": "0:29",
       "isShort": true,
-      "views": 324,
+      "views": 325,
       "likes": 8,
       "comments": 3,
       "thumbnail": "https://i.ytimg.com/vi/Uipx7HV1yAI/maxresdefault.jpg"
@@ -161,7 +161,7 @@
       "seconds": 42,
       "duration": "0:42",
       "isShort": true,
-      "views": 34,
+      "views": 35,
       "likes": 7,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/4vUfV1hdhUc/maxresdefault.jpg"
@@ -176,8 +176,8 @@
       "seconds": 29,
       "duration": "0:29",
       "isShort": true,
-      "views": 585,
-      "likes": 10,
+      "views": 587,
+      "likes": 11,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/rSQpNw-5i8k/maxresdefault.jpg"
     },
