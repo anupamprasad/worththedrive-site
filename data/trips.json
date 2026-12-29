@@ -848,6 +848,204 @@
         ]
       },
       "exported": "2026-12-21"
+    },
+    {
+      "slug": "spiti",
+      "videoId": "QneyKi8go9w",
+      "scheduled": "2027-01-08T09:00:00+05:30",
+      "destination": "Spiti Valley, Himachal Pradesh, India",
+      "lat": 32.227,
+      "lon": 78.071,
+      "recorded": "2022-06-01",
+      "accent": "#FF8C28",
+      "kicker": "HONEST ROAD TRIP · JUNE",
+      "title": "Spiti Valley by Sedan",
+      "subtitle": "Chandratal, Kunzum, Chicham, Kaza, Langza, Gue, Kalpa and Narkanda, from Greater Noida West",
+      "hook": "Spiti, the wrong way round",
+      "stats": [
+        {
+          "value": "7 days",
+          "label": "in June"
+        },
+        {
+          "value": "~1,600 km",
+          "label": "full circuit by road"
+        },
+        {
+          "value": "4,551 m",
+          "label": "highest: Kunzum Pass"
+        },
+        {
+          "value": "6 stays",
+          "label": "all reviewed honestly"
+        }
+      ],
+      "scorecard": {
+        "subtitle": "Greater Noida West → Spiti circuit (June)",
+        "items": [
+          {
+            "icon": "washroom",
+            "label": "Clean washrooms",
+            "value": 2.5,
+            "note": "Fine at hotels; none from Atal Tunnel to Chandratal"
+          },
+          {
+            "icon": "ev",
+            "label": "EV charging",
+            "value": 1.5,
+            "note": "One known station at Kaza (online check)"
+          },
+          {
+            "icon": "fuel",
+            "label": "Fuel stops",
+            "value": 2.5,
+            "note": "Manali, Kaza, then ~200 km to Powari"
+          },
+          {
+            "icon": "road",
+            "label": "Road condition",
+            "value": 3,
+            "note": "Good, except Atal Tunnel to Losar"
+          },
+          {
+            "icon": "locals",
+            "label": "Locals",
+            "value": 4.5,
+            "note": "Helpful staff at all six stays"
+          }
+        ],
+        "verdict": "worth_it",
+        "verdict_note": "Yes, if you go in by Shimla and come out by Manali"
+      },
+      "goodbad": {
+        "title": "Spiti by sedan: the honest take",
+        "good": [
+          "Landscapes like another planet",
+          "Helpful, polite people at every stay",
+          "Good roads from Losar to Narkanda",
+          "Chandratal, Key, Langza and Gue in one trip",
+          "That thukpa in Kalpa!"
+        ],
+        "bad": [
+          "AMS is real: we lost two evenings to it",
+          "8–9 hours off-road to Chandratal",
+          "Water crossings are risky in a low car",
+          "No washroom from Atal Tunnel to Chandratal",
+          "Very few fuel pumps"
+        ]
+      },
+      "cover": "assets/trips/spiti/img/spiti-01.jpg",
+      "gallery": [
+        {
+          "src": "assets/trips/spiti/img/spiti-01.jpg",
+          "w": 1600,
+          "h": 835,
+          "caption": "Bare, layered mountains above the riverbed",
+          "chapter": "Intro"
+        },
+        {
+          "src": "assets/trips/spiti/img/spiti-02.jpg",
+          "w": 1600,
+          "h": 835,
+          "caption": "Ice walls taller than the car, in June",
+          "chapter": "Intro"
+        },
+        {
+          "src": "assets/trips/spiti/img/spiti-03.jpg",
+          "w": 1600,
+          "h": 835,
+          "caption": "Chandratal, 4,290 m",
+          "chapter": "Intro"
+        },
+        {
+          "src": "assets/trips/spiti/img/spiti-04.jpg",
+          "w": 1600,
+          "h": 1067,
+          "caption": "Prayer flags against the snow",
+          "chapter": "Intro"
+        },
+        {
+          "src": "assets/trips/spiti/img/spiti-05.jpg",
+          "w": 1600,
+          "h": 1067,
+          "caption": "Key Monastery, ~4,166 m",
+          "chapter": "Intro"
+        },
+        {
+          "src": "assets/trips/spiti/img/spiti-06.jpg",
+          "w": 1600,
+          "h": 1067,
+          "caption": "A snow peak in the clouds",
+          "chapter": "Intro"
+        },
+        {
+          "src": "assets/trips/spiti/img/spiti-07.jpg",
+          "w": 1600,
+          "h": 1110,
+          "caption": "Day 7: the last sunrise",
+          "chapter": "Intro"
+        },
+        {
+          "src": "assets/trips/spiti/img/spiti-08.jpg",
+          "w": 1600,
+          "h": 835,
+          "caption": "Day 1: the plains fade, the hills begin",
+          "chapter": "Greater Noida West to Solang"
+        },
+        {
+          "src": "assets/trips/spiti/img/spiti-09.jpg",
+          "w": 1600,
+          "h": 1067,
+          "caption": "Yaks on the roadside pasture",
+          "chapter": "Kunzum Pass to Losar"
+        },
+        {
+          "src": "assets/trips/spiti/img/spiti-10.jpg",
+          "w": 1600,
+          "h": 1067,
+          "caption": "About a thousand years of prayers",
+          "chapter": "Chicham Bridge & Key Monastery"
+        },
+        {
+          "src": "assets/trips/spiti/img/spiti-11.jpg",
+          "w": 1600,
+          "h": 1067,
+          "caption": "Back-seat philosopher",
+          "chapter": "Gue: The Monk Who Never Left"
+        },
+        {
+          "src": "assets/trips/spiti/img/spiti-12.jpg",
+          "w": 1600,
+          "h": 1067,
+          "caption": "Every ridge, every crack of snow",
+          "chapter": "Kalpa: Peaks & Apples"
+        }
+      ],
+      "clips": [
+        {
+          "src": "assets/trips/spiti/clips/spiti-clip-01.mp4",
+          "poster": "assets/trips/spiti/clips/spiti-clip-01.jpg",
+          "caption": "Day 2: Solang to Atal Tunnel"
+        },
+        {
+          "src": "assets/trips/spiti/clips/spiti-clip-02.mp4",
+          "poster": "assets/trips/spiti/clips/spiti-clip-02.jpg",
+          "caption": "Meltwater all over the road"
+        },
+        {
+          "src": "assets/trips/spiti/clips/spiti-clip-03.mp4",
+          "poster": "assets/trips/spiti/clips/spiti-clip-03.jpg",
+          "caption": "The big one: a crossing like the famous Pagla Naala"
+        },
+        {
+          "src": "assets/trips/spiti/clips/spiti-clip-04.mp4",
+          "poster": "assets/trips/spiti/clips/spiti-clip-04.jpg",
+          "caption": "Slow, steady, never stop midway"
+        }
+      ],
+      "reel": null,
+      "exported": "2026-12-29",
+      "thumbnail": "assets/trips/spiti/thumbnail.jpg"
     }
   ]
 }
