@@ -80,6 +80,8 @@ Read messages in Supabase → Table editor → `contact_messages` (the `sms_stat
 
 **SMS in India:** Twilio's trial only texts verified numbers; a paid account can send to Indian numbers but may need sender registration (DLT). Fast2SMS's Quick SMS route is the quickest domestic option. If SMS fails, the message is still saved.
 
+**SMS limits:** alerts only ever go to `OWNER_MOBILE`, at most 5 an hour and 15 a day in total (optional secrets `SMS_PER_HOUR`, `SMS_PER_DAY`), and the form saves at most 40 messages an hour (`FORM_PER_HOUR`). Over the SMS limit, messages are still saved, with `sms_status` = `skipped`. Requests must come from an address in `ALLOWED_ORIGINS`, so localhost can't send unless you add it.
+
 **What the form blocks:** wrong name/mobile/email formats, fake numbers, abusive words (English and Hinglish, including l33t spellings), HTML/script tags, SQL and template injection, more than two links, spam keywords, gibberish, bots (hidden honeypot field + under-3-second submits), more than 3 messages per 10 minutes from one IP (stored only as a salted hash), and duplicates. The server repeats every check; `node scripts/build-validator.mjs` copies the browser rules into the function after you edit `assets/js/validate.js`.
 
 ## 4. Settings to fill in
