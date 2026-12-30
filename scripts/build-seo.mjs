@@ -48,7 +48,7 @@ index = replaceBetween(index, "LATEST", videos[0]
   ? `          <button class="btn" type="button" data-play="${videos[0].id}" data-title="${esc(videos[0].title)}">${icon("play")} Watch the latest drive</button>`
   : `          <a class="btn" href="https://www.youtube.com/@WorthTheDriveIN" target="_blank" rel="noopener">${icon("play")} Watch on YouTube</a>`);
 index = replaceBetween(index, "ODO", [
-  ["views", channel.views, "Total views (vlogs + Shorts)"], ["subscribers", channel.subscribers, "Fellow travellers (subscribers)"],
+  ["views", channel.views, "Total views"], ["subscribers", channel.subscribers, "Fellow travellers (subscribers)"],
   ["likes", channel.likes, "Likes on our drives"], ["comments", channel.comments, "Comments &amp; questions"], ["trips", trips.length, "Road trips scored"],
 ].map(([k, v, label]) => `        <div class="odo"><div class="digits" data-odo="${k}">${num(v)}</div><p>${label}</p></div>`).join("\n"));
 index = replaceBetween(index, "DRIVES", videos.map((v, k) => driveCard(v, tripByVideo.get(v.id), k === 0)).join("\n") || "        <p>New drives are on their way.</p>");
