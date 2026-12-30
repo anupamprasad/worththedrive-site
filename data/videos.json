@@ -1,18 +1,87 @@
 {
-  "updated": "2026-12-30T03:05:20.699Z",
+  "updated": "2026-12-30T06:05:17.340Z",
   "channel": {
     "id": "UCiQWq1pO8wXEqw2kUC6kCiw",
     "title": "Worth The Drive?",
     "handle": "@worththedrivein",
     "url": "https://www.youtube.com/@WorthTheDriveIN",
     "subscribers": 157,
-    "views": 3415,
-    "channelReportedViews": 3318,
+    "views": 3559,
+    "channelReportedViews": 3414,
     "videos": 3,
-    "likes": 282,
+    "likes": 288,
     "comments": 50
   },
   "videos": [
+    {
+      "id": "h6eg9MoK-IU",
+      "title": "Harshil Valley Trip: A Cottage Buried in Snow 🏡 #Shorts",
+      "summary": "Harshil Valley trip in winter? This is where we stayed: Awana Cottage at Sukki Top, for two nights in February.",
+      "chapters": [],
+      "tags": [
+        "Harshil",
+        "MountainStay",
+        "Shorts",
+        "SnowStay",
+        "Uttarakhand",
+        "Worth The Drive",
+        "road trip India"
+      ],
+      "publishedAt": "2026-12-30T03:30:35Z",
+      "seconds": 33,
+      "duration": "0:33",
+      "isShort": true,
+      "views": 20,
+      "likes": 0,
+      "comments": 0,
+      "thumbnail": "https://i.ytimg.com/vi/h6eg9MoK-IU/maxresdefault.jpg"
+    },
+    {
+      "id": "Zj4IZwRjwrA",
+      "title": "Chopta in April: The Forest Turns Pink 🌸 #Shorts",
+      "summary": "Chopta in April: the rhododendron forest is in bloom, and there's a sunset point a short walk from the camps.",
+      "chapters": [],
+      "tags": [
+        "Chopta",
+        "Rhododendron",
+        "Shorts",
+        "Sunset",
+        "Uttarakhand",
+        "Worth The Drive",
+        "road trip India"
+      ],
+      "publishedAt": "2026-12-30T03:30:32Z",
+      "seconds": 24,
+      "duration": "0:24",
+      "isShort": true,
+      "views": 12,
+      "likes": 2,
+      "comments": 0,
+      "thumbnail": "https://i.ytimg.com/vi/Zj4IZwRjwrA/maxresdefault.jpg"
+    },
+    {
+      "id": "fLw9hYQo_O8",
+      "title": "Chitkul Snow: One Mistake to Avoid ⚠️ #Shorts",
+      "summary": "Chitkul snow is so fresh it turns to powder in your hand. But watch your step: deep snow hides rocks and ditches.",
+      "chapters": [],
+      "tags": [
+        "Chitkul",
+        "HimachalPradesh",
+        "Shorts",
+        "Snowfall",
+        "TravelTips",
+        "Worth The Drive",
+        "road trip India"
+      ],
+      "publishedAt": "2026-12-30T03:30:13Z",
+      "seconds": 28,
+      "duration": "0:28",
+      "isShort": true,
+      "views": 108,
+      "likes": 4,
+      "comments": 0,
+      "thumbnail": "https://i.ytimg.com/vi/fLw9hYQo_O8/maxresdefault.jpg"
+    },
     {
       "id": "GM2-h81lxE0",
       "title": "Chopta, Uttarakhand: Mini Switzerland? 🌿 #Shorts",
@@ -54,7 +123,7 @@
       "seconds": 34,
       "duration": "0:34",
       "isShort": true,
-      "views": 99,
+      "views": 102,
       "likes": 3,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/dYNPa_05EYQ/maxresdefault.jpg"
@@ -419,7 +488,7 @@
       "seconds": 658,
       "duration": "10:58",
       "isShort": false,
-      "views": 945,
+      "views": 946,
       "likes": 134,
       "comments": 22,
       "thumbnail": "https://i.ytimg.com/vi/gK-XB2vwiBE/maxresdefault.jpg"
