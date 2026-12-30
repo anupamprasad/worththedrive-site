@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-30T06:43:57.213Z",
+  "updated": "2026-12-30T06:55:29.276Z",
   "channel": {
     "id": "UCiQWq1pO8wXEqw2kUC6kCiw",
     "title": "Worth The Drive?",
     "handle": "@worththedrivein",
     "url": "https://www.youtube.com/@WorthTheDriveIN",
     "subscribers": 157,
-    "views": 3646,
+    "views": 3671,
     "channelReportedViews": 3414,
     "videos": 3,
-    "likes": 289,
+    "likes": 287,
     "comments": 50
   },
   "videos": [
@@ -32,7 +32,7 @@
       "seconds": 33,
       "duration": "0:33",
       "isShort": true,
-      "views": 31,
+      "views": 44,
       "likes": 1,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/h6eg9MoK-IU/maxresdefault.jpg"
@@ -56,8 +56,8 @@
       "seconds": 24,
       "duration": "0:24",
       "isShort": true,
-      "views": 47,
-      "likes": 2,
+      "views": 55,
+      "likes": 1,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/Zj4IZwRjwrA/maxresdefault.jpg"
     },
@@ -80,8 +80,8 @@
       "seconds": 28,
       "duration": "0:28",
       "isShort": true,
-      "views": 148,
-      "likes": 4,
+      "views": 151,
+      "likes": 3,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/fLw9hYQo_O8/maxresdefault.jpg"
     },
@@ -104,30 +104,31 @@
       "seconds": 31,
       "duration": "0:31",
       "isShort": true,
-      "views": 63,
+      "views": 62,
       "likes": 2,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/GM2-h81lxE0/maxresdefault.jpg"
     },
     {
       "id": "dYNPa_05EYQ",
-      "title": "Sangla to Chitkul Road in December: 4x4 Needed? #Shorts",
+      "title": "Sangla to Chitkul Road Trip in December: 4x4 Needed? #Chitkul",
       "summary": "Sangla to Chitkul road in December: good tarmac, but fully under snow when we drove it.",
       "chapters": [],
       "tags": [
-        "Chitkul",
-        "Kinnaur",
-        "RoadTripIndia",
-        "Sangla",
-        "Shorts",
-        "Worth The Drive",
-        "road trip India"
+        "chitkul",
+        "chitkul himachal pradesh",
+        "chitkul in december",
+        "chitkul road",
+        "delhi to chitkul road trip",
+        "kinnaur",
+        "sangla chitkul road",
+        "sangla to chitkul road trip"
       ],
       "publishedAt": "2026-12-29T03:30:23Z",
       "seconds": 34,
       "duration": "0:34",
       "isShort": true,
-      "views": 102,
+      "views": 103,
       "likes": 3,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/dYNPa_05EYQ/maxresdefault.jpg"
@@ -138,13 +139,14 @@
       "summary": "Gangotri road in February, from the driver's seat: Sukki Top, Harshil and about 25 km of deodar forest to Gangotri.",
       "chapters": [],
       "tags": [
-        "Gangotri",
-        "Harshil",
-        "MountainRoads",
-        "RoadTripIndia",
-        "Shorts",
-        "Worth The Drive",
-        "road trip India"
+        "delhi to harsil by road",
+        "gangotri in winter",
+        "gangotri road",
+        "gangotri road condition",
+        "gangotri road trip",
+        "gangotri road view",
+        "harshil",
+        "harshil valley"
       ],
       "publishedAt": "2026-12-29T03:30:11Z",
       "seconds": 31,
@@ -157,17 +159,18 @@
     },
     {
       "id": "tWqyIKX_uHM",
-      "title": "Dhari Devi Temple: Standing in the River 🙏 #Shorts",
+      "title": "Dhari Devi Temple: Guardian Goddess of Char Dham 🙏 #DhariDevi",
       "summary": "Dhari Devi temple stands on pillars in the Alaknanda river, between Srinagar and Rudraprayag in Uttarakhand.",
       "chapters": [],
       "tags": [
-        "CharDham",
-        "DhariDevi",
-        "Shorts",
-        "Temple",
-        "Uttarakhand",
-        "Worth The Drive",
-        "road trip India"
+        "alaknanda river",
+        "char dham",
+        "dhari devi",
+        "dhari devi ka mandir",
+        "dhari devi temple",
+        "dhari devi temple story",
+        "srinagar garhwal",
+        "worth the drive"
       ],
       "publishedAt": "2026-12-28T03:30:16Z",
       "seconds": 26,
@@ -197,7 +200,7 @@
       "seconds": 31,
       "duration": "0:31",
       "isShort": true,
-      "views": 332,
+      "views": 331,
       "likes": 8,
       "comments": 1,
       "thumbnail": "https://i.ytimg.com/vi/WjzFDv-r9Qk/maxresdefault.jpg"
@@ -442,7 +445,7 @@
     },
     {
       "id": "gK-XB2vwiBE",
-      "title": "Chitkul Road Trip in Snow: Worth The Drive? | India's Last Village",
+      "title": "Delhi to Chitkul Road Trip in December Snow | India's Last Village",
       "summary": "Delhi to Chitkul road trip in December snow: we drove from Greater Noida West to India's last village in an MG Hector, with a night in Kufri.",
       "chapters": [
         {
@@ -459,7 +462,7 @@
         },
         {
           "t": 131,
-          "label": "Snowfall at Batseri"
+          "label": "Fresh Snow at Rakcham"
         },
         {
           "t": 197,
@@ -499,20 +502,20 @@
         }
       ],
       "tags": [
-        "batseri",
         "chitkul",
         "chitkul in december",
         "chitkul road trip",
         "chitkul snowfall",
-        "delhi to chitkul",
+        "delhi to chitkul by car",
         "delhi to chitkul by road",
-        "delhi to chitkul road trip"
+        "delhi to chitkul road trip",
+        "himachal road trip"
       ],
       "publishedAt": "2026-12-18T12:21:43Z",
       "seconds": 658,
       "duration": "10:58",
       "isShort": false,
-      "views": 945,
+      "views": 947,
       "likes": 134,
       "comments": 22,
       "thumbnail": "https://i.ytimg.com/vi/gK-XB2vwiBE/maxresdefault.jpg"
