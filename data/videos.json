@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-30T09:05:21.335Z",
+  "updated": "2026-12-30T10:43:14.003Z",
   "channel": {
     "id": "UCiQWq1pO8wXEqw2kUC6kCiw",
     "title": "Worth The Drive?",
     "handle": "@worththedrivein",
     "url": "https://www.youtube.com/@WorthTheDriveIN",
-    "subscribers": 157,
-    "views": 4014,
+    "subscribers": 158,
+    "views": 4423,
     "channelReportedViews": 3414,
     "videos": 3,
-    "likes": 293,
+    "likes": 295,
     "comments": 50
   },
   "videos": [
@@ -32,7 +32,7 @@
       "seconds": 33,
       "duration": "0:33",
       "isShort": true,
-      "views": 157,
+      "views": 281,
       "likes": 3,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/h6eg9MoK-IU/maxresdefault.jpg"
@@ -56,8 +56,8 @@
       "seconds": 24,
       "duration": "0:24",
       "isShort": true,
-      "views": 142,
-      "likes": 3,
+      "views": 225,
+      "likes": 4,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/Zj4IZwRjwrA/maxresdefault.jpg"
     },
@@ -80,8 +80,8 @@
       "seconds": 28,
       "duration": "0:28",
       "isShort": true,
-      "views": 285,
-      "likes": 5,
+      "views": 460,
+      "likes": 6,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/fLw9hYQo_O8/maxresdefault.jpg"
     },
@@ -104,7 +104,7 @@
       "seconds": 31,
       "duration": "0:31",
       "isShort": true,
-      "views": 62,
+      "views": 66,
       "likes": 2,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/GM2-h81lxE0/maxresdefault.jpg"
@@ -128,7 +128,7 @@
       "seconds": 34,
       "duration": "0:34",
       "isShort": true,
-      "views": 108,
+      "views": 127,
       "likes": 3,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/dYNPa_05EYQ/maxresdefault.jpg"
@@ -152,7 +152,7 @@
       "seconds": 31,
       "duration": "0:31",
       "isShort": true,
-      "views": 47,
+      "views": 48,
       "likes": 3,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/klgJp0xJEXM/maxresdefault.jpg"
@@ -200,7 +200,7 @@
       "seconds": 31,
       "duration": "0:31",
       "isShort": true,
-      "views": 332,
+      "views": 335,
       "likes": 8,
       "comments": 1,
       "thumbnail": "https://i.ytimg.com/vi/WjzFDv-r9Qk/maxresdefault.jpg"
@@ -272,7 +272,7 @@
       "seconds": 29,
       "duration": "0:29",
       "isShort": true,
-      "views": 594,
+      "views": 595,
       "likes": 11,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/rSQpNw-5i8k/maxresdefault.jpg"
@@ -515,7 +515,7 @@
       "seconds": 658,
       "duration": "10:58",
       "isShort": false,
-      "views": 947,
+      "views": 946,
       "likes": 134,
       "comments": 22,
       "thumbnail": "https://i.ytimg.com/vi/gK-XB2vwiBE/maxresdefault.jpg"
