@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-30T12:05:21.124Z",
+  "updated": "2026-12-30T15:05:18.437Z",
   "channel": {
     "id": "UCiQWq1pO8wXEqw2kUC6kCiw",
     "title": "Worth The Drive?",
     "handle": "@worththedrivein",
     "url": "https://www.youtube.com/@WorthTheDriveIN",
     "subscribers": 158,
-    "views": 4599,
+    "views": 4916,
     "channelReportedViews": 3414,
     "videos": 3,
-    "likes": 298,
-    "comments": 50
+    "likes": 302,
+    "comments": 51
   },
   "videos": [
     {
@@ -32,8 +32,8 @@
       "seconds": 33,
       "duration": "0:33",
       "isShort": true,
-      "views": 341,
-      "likes": 5,
+      "views": 468,
+      "likes": 6,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/h6eg9MoK-IU/maxresdefault.jpg"
     },
@@ -56,7 +56,7 @@
       "seconds": 24,
       "duration": "0:24",
       "isShort": true,
-      "views": 225,
+      "views": 218,
       "likes": 4,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/Zj4IZwRjwrA/maxresdefault.jpg"
@@ -80,9 +80,9 @@
       "seconds": 28,
       "duration": "0:28",
       "isShort": true,
-      "views": 577,
-      "likes": 7,
-      "comments": 0,
+      "views": 718,
+      "likes": 10,
+      "comments": 1,
       "thumbnail": "https://i.ytimg.com/vi/fLw9hYQo_O8/maxresdefault.jpg"
     },
     {
@@ -104,7 +104,7 @@
       "seconds": 31,
       "duration": "0:31",
       "isShort": true,
-      "views": 66,
+      "views": 70,
       "likes": 2,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/GM2-h81lxE0/maxresdefault.jpg"
@@ -128,7 +128,7 @@
       "seconds": 34,
       "duration": "0:34",
       "isShort": true,
-      "views": 127,
+      "views": 160,
       "likes": 3,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/dYNPa_05EYQ/maxresdefault.jpg"
@@ -152,7 +152,7 @@
       "seconds": 31,
       "duration": "0:31",
       "isShort": true,
-      "views": 48,
+      "views": 53,
       "likes": 3,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/klgJp0xJEXM/maxresdefault.jpg"
@@ -200,7 +200,7 @@
       "seconds": 31,
       "duration": "0:31",
       "isShort": true,
-      "views": 332,
+      "views": 335,
       "likes": 8,
       "comments": 1,
       "thumbnail": "https://i.ytimg.com/vi/WjzFDv-r9Qk/maxresdefault.jpg"
@@ -248,7 +248,7 @@
       "seconds": 42,
       "duration": "0:42",
       "isShort": true,
-      "views": 35,
+      "views": 36,
       "likes": 7,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/4vUfV1hdhUc/maxresdefault.jpg"
@@ -272,7 +272,7 @@
       "seconds": 29,
       "duration": "0:29",
       "isShort": true,
-      "views": 595,
+      "views": 597,
       "likes": 11,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/rSQpNw-5i8k/maxresdefault.jpg"
@@ -357,7 +357,7 @@
       "seconds": 992,
       "duration": "16:32",
       "isShort": false,
-      "views": 244,
+      "views": 246,
       "likes": 29,
       "comments": 5,
       "thumbnail": "https://i.ytimg.com/vi/0nQXXnyaKzE/maxresdefault.jpg"
@@ -438,7 +438,7 @@
       "seconds": 1139,
       "duration": "18:59",
       "isShort": false,
-      "views": 438,
+      "views": 444,
       "likes": 61,
       "comments": 18,
       "thumbnail": "https://i.ytimg.com/vi/ApH90GlZQ7Y/maxresdefault.jpg"
