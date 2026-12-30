@@ -26,6 +26,7 @@ from datetime import date
 from pathlib import Path
 
 SITE = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(Path(__file__).resolve().parent))  # for optimize_media; needed when run with -I
 
 
 def ffmpeg() -> str:
@@ -216,6 +217,10 @@ def main():
                 "tags": re.findall(r"#\w+", caption)[:6]}
         print("reel", rel)
 
+    if not a.skip_media:
+        from optimize_media import optimize
+        optimize(out, force=True)  # light copies the website serves
+
     trip = {
         "slug": a.slug,
         "videoId": a.video_id,
@@ -231,11 +236,14 @@ def main():
         "goodbad": {k: by_type.get("goodbad", {}).get(k) for k in ("title", "good", "bad")},
         "cover": gallery[0]["src"] if gallery else None,
         "gallery": gallery, "clips": clips, "reel": reel,
+        "keywords": [a.slug.split("-")[0]],  # words that tie a YouTube Short to this trip; add more by hand
         "exported": date.today().isoformat(),
     }
     data_file = SITE / "data" / "trips.json"
     data = json.loads(data_file.read_text()) if data_file.exists() else {"trips": []}
     old = next((t for t in data["trips"] if t["slug"] == a.slug), {})
+    if old.get("keywords"):
+        trip["keywords"] = old["keywords"]
     for keep in ("instagram", "status", "videoId", "scheduled", "thumbnail"):  # fields set by hand or by the YouTube sync win
         if old.get(keep) and not trip.get(keep):
             trip[keep] = old[keep]

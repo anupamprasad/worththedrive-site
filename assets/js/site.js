@@ -35,7 +35,7 @@ WTD.esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<"
 WTD.compact = (n) => (n >= 1e6 ? (n / 1e6).toFixed(1).replace(/\.0$/, "") + "M" : n >= 1e4 ? Math.round(n / 1e3) + "K" : n >= 1e3 ? (n / 1e3).toFixed(1).replace(/\.0$/, "") + "K" : String(n));
 WTD.date = (iso) => new Date(iso).toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" });
 WTD.json = async (url) => {
-  const r = await fetch(url, { cache: "no-cache" });
+  const r = await fetch(url); // GitHub Pages lets browsers keep these for 10 minutes
   if (!r.ok) throw new Error(`${url}: ${r.status}`);
   return r.json();
 };
@@ -46,6 +46,10 @@ WTD.json = async (url) => {
   const onScroll = () => header?.classList.toggle("scrolled", scrollY > 30);
   addEventListener("scroll", onScroll, { passive: true });
   onScroll();
+  // a YouTube WebP cover that isn't there yet falls back to the JPEG
+  const fallback = (img) => { const f = img.dataset.fallback; if (!f) return; delete img.dataset.fallback; img.removeAttribute("srcset"); img.src = f; };
+  document.addEventListener("error", (e) => e.target.tagName === "IMG" && fallback(e.target), true);
+  document.querySelectorAll("img[data-fallback]").forEach((img) => img.complete && !img.naturalWidth && img.decode().catch(() => fallback(img))); // failed before this script ran
   const toggle = document.querySelector(".menu-toggle");
   toggle?.addEventListener("click", () => {
     const open = document.body.classList.toggle("menu-open");
@@ -82,10 +86,13 @@ WTD.player = (() => {
       <div class="player-frame"></div>
       <div class="player-bar">
         <h3></h3>
+        <button class="btn small" type="button" data-act="full" hidden>${WTD.icon("play")} Full vlog</button>
         <a class="btn small ghost" data-act="tab" target="_blank" rel="noopener">${WTD.icon("ext")} Open in new tab</a>
         <button class="btn small ghost" type="button" data-act="window">${WTD.icon("popout")} Pop-out window</button>
         <a class="btn small yt" href="https://www.youtube.com/@WorthTheDriveIN?sub_confirmation=1" target="_blank" rel="noopener">${WTD.icon("yt")} Subscribe</a>
-      </div>`;
+      </div>
+      <button class="lb-nav lb-prev" type="button" aria-label="Previous Short" hidden>‹</button>
+      <button class="lb-nav lb-next" type="button" aria-label="Next Short" hidden>›</button>`;
     document.body.append(dlg);
     const close = () => dlg.close();
     dlg.querySelector(".close-x").addEventListener("click", close);
@@ -99,20 +106,32 @@ WTD.player = (() => {
       close();
     });
     dlg.querySelector('[data-act="tab"]').addEventListener("click", () => setTimeout(close, 50));
+    dlg.querySelector('[data-act="full"]').addEventListener("click", () => show(list[at].full, list[at].fullTitle));
+    dlg.querySelector(".lb-prev").addEventListener("click", () => step(-1));
+    dlg.querySelector(".lb-next").addEventListener("click", () => step(1));
+    dlg.addEventListener("keydown", (e) => { const d = { ArrowLeft: -1, ArrowRight: 1 }[e.key]; if (d && dlg.classList.contains("vertical")) step(d); });
   }
-  return {
-    open(id, title = "", start = 0) {
+  let list = [], at = 0; // the Shorts being browsed
+  const step = (d) => { at = (at + d + list.length) % list.length; show(list[at].id, list[at].title, 0, list[at]); };
+  function show(id, title = "", start = 0, short = null) {
       if (!dlg) build();
+      dlg.classList.toggle("vertical", !!short);
+      dlg.querySelectorAll(".lb-nav").forEach((b) => (b.hidden = !short || list.length < 2));
+      dlg.querySelector('[data-act="full"]').hidden = !short?.full;
+      dlg.querySelector('[data-act="window"]').hidden = !!short;
       WTD.track?.("video_play", { video_id: id, video_title: title.slice(0, 100) });
       dlg.dataset.id = id;
       dlg.dataset.start = start;
       dlg.querySelector("h3").textContent = title;
-      dlg.querySelector('[data-act="tab"]').href = `https://www.youtube.com/watch?v=${id}${start ? `&t=${start}s` : ""}`;
+      dlg.querySelector('[data-act="tab"]').href = short ? `https://www.youtube.com/shorts/${id}` : `https://www.youtube.com/watch?v=${id}${start ? `&t=${start}s` : ""}`;
       dlg.querySelector(".player-frame").innerHTML =
         `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1&rel=0&modestbranding=1&playsinline=1${start ? `&start=${start}` : ""}" title="${WTD.esc(title)}" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>`;
       document.body.style.overflow = "hidden";
-      dlg.showModal();
-    },
+      if (!dlg.open) dlg.showModal();
+  }
+  return {
+    open: (id, title, start) => show(id, title, start),
+    short(items, k) { list = items; at = k; step(0); },
   };
 })();
 
@@ -122,3 +141,84 @@ document.addEventListener("click", (e) => {
   e.preventDefault();
   WTD.player.open(t.dataset.play, t.dataset.title || "", +t.dataset.start || 0);
 });
+
+// ---- a drive page linked with ?t=<seconds> (Google's "key moments") opens its vlog at that second
+(() => {
+  const main = document.querySelector("[data-main-video]"), t = parseInt(new URLSearchParams(location.search).get("t"), 10);
+  if (main && t >= 0) WTD.player.open(main.dataset.play, main.dataset.title, t);
+})();
+
+// ---- Shorts rows: arrows, place filter, and a vertical player that steps through the row
+document.querySelectorAll("[data-shorts]").forEach((wrap) => {
+  const row = wrap.querySelector(".shorts-row"), prev = wrap.querySelector(".prev"), next = wrap.querySelector(".next");
+  const cards = [...row.querySelectorAll(".short")];
+  const arrows = () => {
+    const room = row.scrollWidth - row.clientWidth;
+    prev.hidden = row.scrollLeft < 8;
+    next.hidden = row.scrollLeft > room - 8;
+  };
+  const page = (d) => row.scrollBy({ left: d * row.clientWidth * 0.85, behavior: "smooth" });
+  prev.addEventListener("click", () => page(-1));
+  next.addEventListener("click", () => page(1));
+  row.addEventListener("scroll", arrows, { passive: true });
+  addEventListener("resize", arrows);
+  arrows();
+  const filters = wrap.parentElement.querySelector("#shortsFilters");
+  filters?.addEventListener("click", (e) => {
+    const b = e.target.closest("button"); if (!b) return;
+    filters.querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+    cards.forEach((c) => (c.hidden = b.dataset.f !== "all" && c.dataset.trip !== b.dataset.f));
+    row.scrollLeft = 0;
+    arrows();
+  });
+  row.addEventListener("click", (e) => {
+    const a = e.target.closest("[data-short]");
+    if (!a || e.metaKey || e.ctrlKey || e.shiftKey) return; // a normal link still opens YouTube in a new tab
+    e.preventDefault();
+    e.stopPropagation();
+    const shown = cards.filter((c) => !c.hidden).map((c) => c.querySelector("[data-short]"));
+    WTD.player.short(shown.map(({ dataset: d }) => ({ id: d.short, title: d.title, full: d.full, fullTitle: d.fullTitle })), shown.indexOf(a));
+  });
+});
+
+// ---- photo viewer. items: [{ src, alt, caption, video, poster }]
+WTD.lightbox = (() => {
+  let lb, items = [], at = 0;
+  const show = (k) => {
+    at = (k + items.length) % items.length;
+    const x = items[at], { esc } = WTD;
+    lb.querySelector(".lb-media").innerHTML = x.video
+      ? `<video src="${esc(x.src)}" poster="${esc(x.poster)}" controls autoplay muted loop playsinline></video>`
+      : `<img src="${esc(x.src)}" alt="${esc(x.alt)}">`;
+    lb.querySelector("figcaption").textContent = x.caption;
+  };
+  const build = () => {
+    lb = document.createElement("dialog");
+    lb.className = "lightbox";
+    lb.setAttribute("aria-label", "Photo viewer");
+    lb.innerHTML = `
+      <button class="close-x" type="button" aria-label="Close">&times;</button>
+      <button class="lb-nav lb-prev" type="button" aria-label="Previous">‹</button>
+      <figure><div class="lb-media"></div><figcaption></figcaption></figure>
+      <button class="lb-nav lb-next" type="button" aria-label="Next">›</button>`;
+    document.body.append(lb);
+    lb.querySelector(".close-x").addEventListener("click", () => lb.close());
+    lb.querySelector(".lb-prev").addEventListener("click", () => show(at - 1));
+    lb.querySelector(".lb-next").addEventListener("click", () => show(at + 1));
+    lb.addEventListener("keydown", (e) => { if (e.key === "ArrowLeft") show(at - 1); if (e.key === "ArrowRight") show(at + 1); });
+    lb.addEventListener("click", (e) => { if (e.target === lb) lb.close(); });
+    lb.addEventListener("close", () => (lb.querySelector(".lb-media").innerHTML = ""));
+    let tx = 0;
+    lb.addEventListener("touchstart", (e) => (tx = e.touches[0].clientX), { passive: true });
+    lb.addEventListener("touchend", (e) => { const dx = e.changedTouches[0].clientX - tx; if (Math.abs(dx) > 50) show(at + (dx < 0 ? 1 : -1)); });
+  };
+  return (list, k = 0) => { if (!lb) build(); items = list; show(k); lb.showModal(); };
+})();
+
+document.querySelectorAll("[data-photos]").forEach((grid) => grid.addEventListener("click", (e) => {
+  const a = e.target.closest("a.shot");
+  if (!a || e.metaKey || e.ctrlKey || e.shiftKey) return;
+  e.preventDefault();
+  const all = [...grid.querySelectorAll("a.shot")];
+  WTD.lightbox(all.map((x) => ({ src: x.href, alt: x.dataset.caption, caption: x.dataset.caption })), all.indexOf(a));
+}));

@@ -220,7 +220,15 @@
           "#sangla"
         ]
       },
-      "exported": "2026-12-21"
+      "exported": "2026-12-21",
+      "keywords": [
+        "chitkul",
+        "sangla",
+        "kinnaur",
+        "batseri",
+        "चितकुल",
+        "छितकुल"
+      ]
     },
     {
       "slug": "harshil",
@@ -444,7 +452,15 @@
         ]
       },
       "exported": "2026-12-23",
-      "thumbnail": "assets/trips/harshil/thumbnail.jpg"
+      "thumbnail": "assets/trips/harshil/thumbnail.jpg",
+      "keywords": [
+        "harshil",
+        "gangotri",
+        "sukki top",
+        "uttarkashi",
+        "हर्षिल",
+        "गंगोत्री"
+      ]
     },
     {
       "slug": "kashmir",
@@ -637,7 +653,18 @@
       ],
       "reel": null,
       "exported": "2026-12-25",
-      "thumbnail": "assets/trips/kashmir/thumbnail.jpg"
+      "thumbnail": "assets/trips/kashmir/thumbnail.jpg",
+      "keywords": [
+        "kashmir",
+        "srinagar, kashmir",
+        "gulmarg",
+        "sonmarg",
+        "pahalgam",
+        "zojila",
+        "drass",
+        "dal lake",
+        "कश्मीर"
+      ]
     },
     {
       "slug": "chopta",
@@ -847,7 +874,17 @@
           "#panchkedar"
         ]
       },
-      "exported": "2026-12-21"
+      "exported": "2026-12-21",
+      "keywords": [
+        "chopta",
+        "tungnath",
+        "chandrashila",
+        "dhari devi",
+        "dharidevi",
+        "तुंगनाथ",
+        "चोपता",
+        "शिव मंदिर"
+      ]
     },
     {
       "slug": "spiti",
@@ -1045,7 +1082,17 @@
       ],
       "reel": null,
       "exported": "2026-12-29",
-      "thumbnail": "assets/trips/spiti/thumbnail.jpg"
+      "thumbnail": "assets/trips/spiti/thumbnail.jpg",
+      "keywords": [
+        "spiti",
+        "kaza",
+        "chandratal",
+        "kunzum",
+        "chicham",
+        "langza",
+        "key monastery",
+        "स्पीति"
+      ]
     }
   ]
 }

@@ -28,7 +28,7 @@ if t.get("reel") and not any(x.get("trip") == slug for x in r["reels"]):
     print("added reel to data/reels.json (add its Instagram link in 'permalink')")
 PY
 node scripts/build-seo.mjs
-git add assets/trips/"$TRIP" data index.html sitemap.xml
+git add assets/trips/"$TRIP" data index.html drives sitemap.xml
 git commit -m "feat(trip): add $TRIP"
 git push
 echo "Pushed. The site redeploys in ~1 minute."

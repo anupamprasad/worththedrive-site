@@ -40,8 +40,8 @@ function summary(desc) {
   // first paragraph, trimmed to ~300 chars at a sentence end
   const p = (desc || "").split(/\n\s*\n/)[0].trim();
   if (p.length <= 300) return p;
-  const cut = p.slice(0, 300);
-  return cut.slice(0, Math.max(cut.lastIndexOf(". ") + 1, 200)).trim() + (cut.lastIndexOf(". ") > 0 ? "" : "…");
+  const cut = p.slice(0, 300), end = cut.lastIndexOf(". ");
+  return end > 80 ? cut.slice(0, end + 1) : cut.slice(0, cut.lastIndexOf(" ")).replace(/[,;:\s]+$/, "") + "…";
 }
 
 function chapters(desc) {
@@ -54,6 +54,14 @@ function chapters(desc) {
     }
   }
   return out;
+}
+
+// Shorts can run up to 3 minutes. Anything up to a minute counts; for longer ones ask YouTube for the
+// vertical cover, which exists only for vertical videos.
+async function isShort(id, secs) {
+  if (secs <= 0 || secs > 180) return false;
+  if (secs <= 60) return true;
+  try { return (await fetch(`https://i.ytimg.com/vi/${id}/oardefault.jpg`, { method: "HEAD" })).ok; } catch { return false; }
 }
 
 async function writeIfChanged(file, data, stableKeys) {
@@ -104,7 +112,7 @@ async function syncYouTube() {
         publishedAt: v.snippet.publishedAt,
         seconds: secs,
         duration: fmt(secs),
-        isShort: secs > 0 && secs <= 60,
+        isShort: await isShort(v.id, secs),
         views: +v.statistics.viewCount || 0,
         likes: +v.statistics.likeCount || 0,
         comments: +v.statistics.commentCount || 0,

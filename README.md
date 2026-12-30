@@ -6,7 +6,8 @@ with a Supabase-backed contact form that sends an SMS alert, and a pipeline that
 
 | Page | What's on it |
 |---|---|
-| `index.html` | Hero with trip clips and a highway-sign **Contact Us** CTA, live odometer of channel stats, manifesto, the five pillars as road signs, published vlogs with views/likes/comments/chapters (play in a dialog, new tab, or pop-out window), interactive scorecards (good vs bad), scroll-driven journey road, photo + clip gallery with lightbox, Instagram reels in phone frames, "40+ worries" FAQ, footer |
+| `index.html` | Hero with trip clips and a highway-sign **Contact Us** CTA, live odometer of channel stats, manifesto, the five pillars as road signs, published vlogs with views/likes/comments/chapters (play in a dialog, new tab, or pop-out window), YouTube Shorts row with a vertical player, interactive scorecards (good vs bad), scroll-driven journey road, photo + clip gallery with lightbox, Instagram reels in phone frames, "40+ worries" FAQ, footer |
+| `drives/<slug>.html` | One trip report per public vlog: video, chapters, scorecard, quick answers, photos, Shorts. **Generated** by `scripts/build-seo.mjs`; do not edit by hand. A page appears when its vlog goes public and is removed if the vlog stops being public |
 | `about.html` | Founders as road-trip "licences", how a drive gets scored, rules of the road, the kit, live numbers |
 | `contact.html` | Name, mobile, email, comments, Submit + Clear, validation (format, abuse words in English/Hinglish, HTML/script/SQL injection, link spam, honeypot, timing), saves to Supabase, SMS to you |
 
@@ -14,6 +15,9 @@ Everything dynamic comes from three JSON files:
 
 - `data/videos.json`: channel stats + every **public** video (written by `scripts/sync-youtube.mjs`)
 - `data/trips.json`: per trip: photos, clips, reel, stats, scorecard, good/bad (written by `pipeline/export_trip.py`)
+  - `keywords` (per trip): words that tie a YouTube Short to its trip, for the place filter and the trip page
+  - the site serves light copies (`-480/-800/-1600.webp`, `-web.mp4`) made by `pipeline/optimize_media.py`; the exporter runs it for every new trip
+- `scripts/build-seo.mjs` writes the parts of `index.html` between `<!-- SEO:… -->` markers (drives, Shorts, scorecards, counters, JSON-LD), the drive pages and `sitemap.xml`. Run it after editing data
 - `data/reels.json`: Instagram reels (hand-edited, or synced if `IG_ACCESS_TOKEN` is set)
 
 Preview locally: `python3 -m http.server 5173` then open http://localhost:5173 (the contact form fakes a successful submit on localhost until Supabase is set up).
