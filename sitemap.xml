@@ -4,14 +4,14 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.worththedrive.in/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/Naz0w6lAvaA/maxresdefault.jpg</video:thumbnail_loc>
       <video:title>Chitkul Village: Wooden Temple &amp; Old Water Mill</video:title>
       <video:description>Chitkul village has more than snow: a carved wooden temple, kath-kuni walls of stone and timber, and a flour mill that runs on water (gharat).</video:description>
       <video:player_loc>https://www.youtube.com/embed/Naz0w6lAvaA</video:player_loc>
       <video:duration>30</video:duration>
-      <video:view_count>95</video:view_count>
+      <video:view_count>101</video:view_count>
       <video:publication_date>2026-12-31T14:00:27Z</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
       <video:uploader info="https://www.worththedrive.in/about.html">Worth The Drive?</video:uploader>
@@ -22,7 +22,7 @@
       <video:description>Harshil Valley trip in winter? This is where we stayed: Awana Cottage at Sukki Top, for two nights in February.</video:description>
       <video:player_loc>https://www.youtube.com/embed/h6eg9MoK-IU</video:player_loc>
       <video:duration>33</video:duration>
-      <video:view_count>663</video:view_count>
+      <video:view_count>667</video:view_count>
       <video:publication_date>2026-12-30T03:30:35Z</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
       <video:uploader info="https://www.worththedrive.in/about.html">Worth The Drive?</video:uploader>
@@ -33,7 +33,7 @@
       <video:description>Chopta in April: the rhododendron forest is in bloom, and there&#39;s a sunset point a short walk from the camps.</video:description>
       <video:player_loc>https://www.youtube.com/embed/Zj4IZwRjwrA</video:player_loc>
       <video:duration>24</video:duration>
-      <video:view_count>350</video:view_count>
+      <video:view_count>351</video:view_count>
       <video:publication_date>2026-12-30T03:30:32Z</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
       <video:uploader info="https://www.worththedrive.in/about.html">Worth The Drive?</video:uploader>
@@ -137,6 +137,33 @@
       <video:family_friendly>yes</video:family_friendly>
       <video:uploader info="https://www.worththedrive.in/about.html">Worth The Drive?</video:uploader>
     </video:video>
+  </url>
+  <url>
+    <loc>https://www.worththedrive.in/drives/kashmir.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/Q6i_uWEn2uo/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Delhi to Kashmir Road Trip by Car: Gulmarg, Zojila &amp; Pahalgam Guide</video:title>
+      <video:description>Srinagar, Gulmarg, Sonmarg, Zojila, Drass and Pahalgam, from Greater Noida West. Kashmir road trip by car, the honest version. Delhi to Kashmir by road, from Greater Noida West to Jammu, Srinagar, Gulmarg, Sonmarg, Zojila Pass, the Kargil War Memorial at Drass, and Pahalgam with Aru and Betaab valleys. The valley felt like heaven.</video:description>
+      <video:player_loc>https://www.youtube.com/embed/Q6i_uWEn2uo</video:player_loc>
+      <video:duration>1492</video:duration>
+      <video:view_count>2</video:view_count>
+      <video:publication_date>2027-01-01T03:30:11Z</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://www.worththedrive.in/about.html">Worth The Drive?</video:uploader>
+    </video:video>
+    <image:image><image:loc>https://www.worththedrive.in/assets/trips/kashmir/img/kashmir-01.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.worththedrive.in/assets/trips/kashmir/img/kashmir-02.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.worththedrive.in/assets/trips/kashmir/img/kashmir-03.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.worththedrive.in/assets/trips/kashmir/img/kashmir-04.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.worththedrive.in/assets/trips/kashmir/img/kashmir-05.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.worththedrive.in/assets/trips/kashmir/img/kashmir-06.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.worththedrive.in/assets/trips/kashmir/img/kashmir-07.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.worththedrive.in/assets/trips/kashmir/img/kashmir-08.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.worththedrive.in/assets/trips/kashmir/img/kashmir-09.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.worththedrive.in/assets/trips/kashmir/img/kashmir-10.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.worththedrive.in/assets/trips/kashmir/img/kashmir-11.jpg</image:loc></image:image>
+    <image:image><image:loc>https://www.worththedrive.in/assets/trips/kashmir/img/kashmir-12.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.worththedrive.in/drives/harshil.html</loc>
