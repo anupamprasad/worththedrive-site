@@ -1,18 +1,42 @@
 {
-  "updated": "2027-01-01T07:08:33.654Z",
+  "updated": "2027-01-01T09:01:26.305Z",
   "channel": {
     "id": "UCiQWq1pO8wXEqw2kUC6kCiw",
     "title": "Worth The Drive?",
     "handle": "@worththedrivein",
     "url": "https://www.youtube.com/@WorthTheDriveIN",
     "subscribers": 159,
-    "views": 5687,
+    "views": 5761,
     "channelReportedViews": 5665,
     "videos": 4,
-    "likes": 323,
+    "likes": 325,
     "comments": 52
   },
   "videos": [
+    {
+      "id": "tly6vibbD98",
+      "title": "Zojila Pass Road in June: Would You Drive This? 🏔️",
+      "summary": "Zojila Pass road in June: dust on one side, a deep drop on the other. Would you drive it, or take a taxi?",
+      "chapters": [],
+      "tags": [
+        "kashmir road trip by car",
+        "sonmarg to zojila",
+        "srinagar to kargil by road",
+        "worth the drive",
+        "zojila pass",
+        "zojila pass dangerous road",
+        "zojila pass kashmir",
+        "zojila pass road"
+      ],
+      "publishedAt": "2027-01-01T08:52:17Z",
+      "seconds": 30,
+      "duration": "0:30",
+      "isShort": true,
+      "views": 63,
+      "likes": 2,
+      "comments": 0,
+      "thumbnail": "https://i.ytimg.com/vi/tly6vibbD98/maxresdefault.jpg"
+    },
     {
       "id": "Q6i_uWEn2uo",
       "title": "Delhi to Kashmir Road Trip by Car: Gulmarg, Zojila & Pahalgam Guide",
@@ -125,7 +149,7 @@
       "seconds": 30,
       "duration": "0:30",
       "isShort": true,
-      "views": 95,
+      "views": 102,
       "likes": 4,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/Naz0w6lAvaA/maxresdefault.jpg"
@@ -173,7 +197,7 @@
       "seconds": 24,
       "duration": "0:24",
       "isShort": true,
-      "views": 351,
+      "views": 352,
       "likes": 7,
       "comments": 1,
       "thumbnail": "https://i.ytimg.com/vi/Zj4IZwRjwrA/maxresdefault.jpg"
@@ -632,7 +656,7 @@
       "seconds": 658,
       "duration": "10:58",
       "isShort": false,
-      "views": 967,
+      "views": 970,
       "likes": 134,
       "comments": 22,
       "thumbnail": "https://i.ytimg.com/vi/gK-XB2vwiBE/maxresdefault.jpg"
