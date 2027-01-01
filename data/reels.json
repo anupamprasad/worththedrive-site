@@ -4,6 +4,22 @@
   "note": "Reels post to Instagram automatically once their YouTube video is Public and published on/after autopostSince (scripts/instagram-autopost.mjs). Set \"autopost\": false on a reel to skip it.",
   "reels": [
     {
+      "trip": "kashmir",
+      "permalink": "https://www.instagram.com/worththedrivein/reel/DhpbZkYOKPR/",
+      "video": "assets/trips/kashmir/reel.mp4",
+      "poster": "assets/trips/kashmir/reel.jpg",
+      "hook": "Kashmir road trip in your own car: would you drive from Delhi? 🏔️",
+      "tags": [
+        "#kashmir",
+        "#kashmirroadtrip",
+        "#gulmarg",
+        "#pahalgam",
+        "#zojila"
+      ],
+      "blurb": "Srinagar, Gulmarg, Sonmarg, Zojila, Drass and Pahalgam, from Greater Noida West",
+      "youtube": "Q6i_uWEn2uo"
+    },
+    {
       "trip": "chitkul",
       "permalink": "https://www.instagram.com/worththedrivein/reel/DhPHNzLOFvv/",
       "video": "assets/trips/chitkul/reel.mp4",

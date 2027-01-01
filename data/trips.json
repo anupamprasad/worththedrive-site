@@ -651,7 +651,18 @@
           "caption": "Forest, rock and rushing water"
         }
       ],
-      "reel": null,
+      "reel": {
+        "src": "assets/trips/kashmir/reel.mp4",
+        "poster": "assets/trips/kashmir/reel.jpg",
+        "hook": "Kashmir road trip in your own car: would you drive from Delhi? 🏔️",
+        "tags": [
+          "#kashmir",
+          "#kashmirroadtrip",
+          "#gulmarg",
+          "#pahalgam",
+          "#zojila"
+        ]
+      },
       "exported": "2026-12-25",
       "thumbnail": "assets/trips/kashmir/thumbnail.jpg",
       "keywords": [
