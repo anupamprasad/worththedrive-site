@@ -1,18 +1,42 @@
 {
-  "updated": "2027-01-02T03:05:17.427Z",
+  "updated": "2027-01-02T06:05:39.293Z",
   "channel": {
     "id": "UCiQWq1pO8wXEqw2kUC6kCiw",
     "title": "Worth The Drive?",
     "handle": "@worththedrivein",
     "url": "https://www.youtube.com/@WorthTheDriveIN",
     "subscribers": 159,
-    "views": 6268,
+    "views": 6299,
     "channelReportedViews": 5722,
     "videos": 4,
-    "likes": 335,
+    "likes": 338,
     "comments": 52
   },
   "videos": [
+    {
+      "id": "iIQkCpWdNYY",
+      "title": "Gulmarg in June: Is There Still Snow? ❄️",
+      "summary": "Gulmarg in June: is there still snow? For us, yes, enough for a sledge ride and a snow fight!",
+      "chapters": [],
+      "tags": [
+        "gulmarg in june",
+        "gulmarg in june july",
+        "gulmarg in may june",
+        "gulmarg kashmir",
+        "gulmarg pony ride",
+        "gulmarg sledge ride",
+        "gulmarg snow in june",
+        "gulmarg tourist places in june"
+      ],
+      "publishedAt": "2027-01-02T04:30:00Z",
+      "seconds": 28,
+      "duration": "0:28",
+      "isShort": true,
+      "views": 16,
+      "likes": 3,
+      "comments": 0,
+      "thumbnail": "https://i.ytimg.com/vi/iIQkCpWdNYY/maxresdefault.jpg"
+    },
     {
       "id": "WI9lXQc7QzY",
       "title": "Betaab Valley & Aru Valley: Meet the Coolest Goat 🐐",
@@ -32,7 +56,7 @@
       "seconds": 28,
       "duration": "0:28",
       "isShort": true,
-      "views": 66,
+      "views": 70,
       "likes": 3,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/WI9lXQc7QzY/maxresdefault.jpg"
@@ -56,7 +80,7 @@
       "seconds": 30,
       "duration": "0:30",
       "isShort": true,
-      "views": 394,
+      "views": 397,
       "likes": 6,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/tly6vibbD98/maxresdefault.jpg"
@@ -173,7 +197,7 @@
       "seconds": 30,
       "duration": "0:30",
       "isShort": true,
-      "views": 109,
+      "views": 110,
       "likes": 4,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/Naz0w6lAvaA/maxresdefault.jpg"
@@ -197,7 +221,7 @@
       "seconds": 33,
       "duration": "0:33",
       "isShort": true,
-      "views": 677,
+      "views": 679,
       "likes": 7,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/h6eg9MoK-IU/maxresdefault.jpg"
@@ -365,7 +389,7 @@
       "seconds": 31,
       "duration": "0:31",
       "isShort": true,
-      "views": 345,
+      "views": 346,
       "likes": 9,
       "comments": 1,
       "thumbnail": "https://i.ytimg.com/vi/WjzFDv-r9Qk/maxresdefault.jpg"
@@ -603,7 +627,7 @@
       "seconds": 1139,
       "duration": "18:59",
       "isShort": false,
-      "views": 459,
+      "views": 461,
       "likes": 62,
       "comments": 18,
       "thumbnail": "https://i.ytimg.com/vi/ApH90GlZQ7Y/maxresdefault.jpg"
@@ -680,7 +704,7 @@
       "seconds": 658,
       "duration": "10:58",
       "isShort": false,
-      "views": 976,
+      "views": 978,
       "likes": 134,
       "comments": 22,
       "thumbnail": "https://i.ytimg.com/vi/gK-XB2vwiBE/maxresdefault.jpg"

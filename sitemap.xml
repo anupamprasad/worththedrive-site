@@ -4,14 +4,25 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.worththedrive.in/</loc>
-    <lastmod>2027-01-01</lastmod>
+    <lastmod>2027-01-02</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://i.ytimg.com/vi/iIQkCpWdNYY/maxresdefault.jpg</video:thumbnail_loc>
+      <video:title>Gulmarg in June: Is There Still Snow?</video:title>
+      <video:description>Gulmarg in June: is there still snow? For us, yes, enough for a sledge ride and a snow fight!</video:description>
+      <video:player_loc>https://www.youtube.com/embed/iIQkCpWdNYY</video:player_loc>
+      <video:duration>28</video:duration>
+      <video:view_count>16</video:view_count>
+      <video:publication_date>2027-01-02T04:30:00Z</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+      <video:uploader info="https://www.worththedrive.in/about.html">Worth The Drive?</video:uploader>
+    </video:video>
     <video:video>
       <video:thumbnail_loc>https://i.ytimg.com/vi/WI9lXQc7QzY/maxresdefault.jpg</video:thumbnail_loc>
       <video:title>Betaab Valley &amp; Aru Valley: Meet the Coolest Goat</video:title>
       <video:description>Betaab Valley or Aru Valley: which one would you choose near Pahalgam? One of them has a goat in sunglasses!</video:description>
       <video:player_loc>https://www.youtube.com/embed/WI9lXQc7QzY</video:player_loc>
       <video:duration>28</video:duration>
-      <video:view_count>66</video:view_count>
+      <video:view_count>70</video:view_count>
       <video:publication_date>2027-01-01T14:00:28Z</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
       <video:uploader info="https://www.worththedrive.in/about.html">Worth The Drive?</video:uploader>
@@ -22,7 +33,7 @@
       <video:description>Zojila Pass road in June: dust on one side, a deep drop on the other. Would you drive it, or take a taxi?</video:description>
       <video:player_loc>https://www.youtube.com/embed/tly6vibbD98</video:player_loc>
       <video:duration>30</video:duration>
-      <video:view_count>394</video:view_count>
+      <video:view_count>397</video:view_count>
       <video:publication_date>2027-01-01T08:52:17Z</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
       <video:uploader info="https://www.worththedrive.in/about.html">Worth The Drive?</video:uploader>
@@ -33,7 +44,7 @@
       <video:description>Chitkul village has more than snow: a carved wooden temple, kath-kuni walls of stone and timber, and a flour mill that runs on water (gharat).</video:description>
       <video:player_loc>https://www.youtube.com/embed/Naz0w6lAvaA</video:player_loc>
       <video:duration>30</video:duration>
-      <video:view_count>109</video:view_count>
+      <video:view_count>110</video:view_count>
       <video:publication_date>2026-12-31T14:00:27Z</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
       <video:uploader info="https://www.worththedrive.in/about.html">Worth The Drive?</video:uploader>
@@ -44,7 +55,7 @@
       <video:description>Harshil Valley trip in winter? This is where we stayed: Awana Cottage at Sukki Top, for two nights in February.</video:description>
       <video:player_loc>https://www.youtube.com/embed/h6eg9MoK-IU</video:player_loc>
       <video:duration>33</video:duration>
-      <video:view_count>677</video:view_count>
+      <video:view_count>679</video:view_count>
       <video:publication_date>2026-12-30T03:30:35Z</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
       <video:uploader info="https://www.worththedrive.in/about.html">Worth The Drive?</video:uploader>
@@ -121,7 +132,7 @@
       <video:description>Chitkul in December: what does India&#39;s last village look like in fresh snow?</video:description>
       <video:player_loc>https://www.youtube.com/embed/WjzFDv-r9Qk</video:player_loc>
       <video:duration>31</video:duration>
-      <video:view_count>345</video:view_count>
+      <video:view_count>346</video:view_count>
       <video:publication_date>2026-12-28T03:30:08Z</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
       <video:uploader info="https://www.worththedrive.in/about.html">Worth The Drive?</video:uploader>
@@ -225,7 +236,7 @@
       <video:description>Greater Noida West to 4,000 m in an MG Hector, via Rishikesh &amp; Dhari Devi. Chopta Tungnath trek and Chandrashila road trip: we drove from Greater Noida West in an MG Hector, stopped a night in Rishikesh, visited Dhari Devi temple in the Alaknanda, and trekked to the highest Shiva temple in the world and on to the snowy top of Chandrashila.</video:description>
       <video:player_loc>https://www.youtube.com/embed/ApH90GlZQ7Y</video:player_loc>
       <video:duration>1139</video:duration>
-      <video:view_count>459</video:view_count>
+      <video:view_count>461</video:view_count>
       <video:publication_date>2026-12-23T12:15:36Z</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
       <video:uploader info="https://www.worththedrive.in/about.html">Worth The Drive?</video:uploader>
@@ -252,7 +263,7 @@
       <video:description>Greater Noida West to India&#39;s last village in an MG Hector. Delhi to Chitkul road trip in December snow: we drove from Greater Noida West to India&#39;s last village in an MG Hector, with a night in Kufri.</video:description>
       <video:player_loc>https://www.youtube.com/embed/gK-XB2vwiBE</video:player_loc>
       <video:duration>658</video:duration>
-      <video:view_count>976</video:view_count>
+      <video:view_count>978</video:view_count>
       <video:publication_date>2026-12-18T12:21:43Z</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
       <video:uploader info="https://www.worththedrive.in/about.html">Worth The Drive?</video:uploader>
