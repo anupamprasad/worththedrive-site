@@ -17,6 +17,8 @@ export const icon = (name) => `<svg class="" viewBox="0 0 24 24" aria-hidden="tr
 // "Chitkul by Road" -> "Chitkul"
 export const placeName = (t) => t.title.replace(/ by (Road|Car|Sedan)$/i, "").trim();
 export const shortPlace = (t) => placeName(t).split(/[,&]/)[0].trim();
+// what people search for: "Delhi to Kashmir". trips.json can set "searchName"; otherwise the trip's own name
+export const searchName = (t) => t.searchName || placeName(t);
 export const drivePath = (t) => `drives/${t.slug}.html`;
 
 // video titles carry hashtags and emojis for YouTube; the site shows the words only

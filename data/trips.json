@@ -228,7 +228,8 @@
         "batseri",
         "चितकुल",
         "छितकुल"
-      ]
+      ],
+      "searchName": "Chitkul"
     },
     {
       "slug": "harshil",
@@ -460,7 +461,8 @@
         "uttarkashi",
         "हर्षिल",
         "गंगोत्री"
-      ]
+      ],
+      "searchName": "Harshil & Gangotri"
     },
     {
       "slug": "kashmir",
@@ -675,7 +677,8 @@
         "drass",
         "dal lake",
         "कश्मीर"
-      ]
+      ],
+      "searchName": "Kashmir"
     },
     {
       "slug": "chopta",
@@ -895,7 +898,8 @@
         "तुंगनाथ",
         "चोपता",
         "शिव मंदिर"
-      ]
+      ],
+      "searchName": "Chopta & Tungnath"
     },
     {
       "slug": "spiti",
@@ -1103,7 +1107,8 @@
         "langza",
         "key monastery",
         "स्पीति"
-      ]
+      ],
+      "searchName": "Spiti Valley"
     }
   ]
 }

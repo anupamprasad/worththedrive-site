@@ -7,7 +7,7 @@
 import { mkdir, readFile, readdir, rm, writeFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
-import { SITE, cleanTitle, clock, compact, date, drivePath, driveCard, esc, icon, photo, placeName, scorecard, shortCard, shortPlace, shortsRow, tripForShort, verdictLabel, videoObject, vlogThumb } from "./lib/render.mjs";
+import { SITE, cleanTitle, clock, compact, date, drivePath, driveCard, esc, icon, photo, placeName, scorecard, searchName, shortCard, shortPlace, shortsRow, tripForShort, verdictLabel, videoObject, vlogThumb } from "./lib/render.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const HOME_SHORTS = 15; // newest first; the rest are one tap away on YouTube
@@ -40,10 +40,10 @@ const mostWatched = [...shorts].sort((a, b) => b.views - a.views)[0];
 
 // ---------------------------------------------------------------- index.html
 let index = await readFile(path.join(ROOT, "index.html"), "utf8");
-const places = byNewest.slice(0, 4).map(shortPlace);
+const places = byNewest.slice(0, 4).map((t) => searchName(t).split(" & ")[0]);
 const placeList = places.length > 1 ? `${places.slice(0, -1).join(", ")} and ${places.at(-1)}` : places[0] || "";
 index = replaceBetween(index, "META", `  <title>Honest Road Trip Reviews in India | Worth The Drive?</title>
-  <meta name="description" content="Road trips in India, driven first and scored honestly: clean washrooms, EV charging, fuel stops and real road conditions.${placeList ? ` ${esc(placeList)} by car.` : ""}">`);
+  <meta name="description" content="Indian road trips by car, scored honestly for clean washrooms, EV charging, fuel and road conditions.${placeList ? ` See ${esc(placeList)}.` : ""}">`);
 index = replaceBetween(index, "LATEST", videos[0]
   ? `          <button class="btn" type="button" data-play="${videos[0].id}" data-title="${esc(videos[0].title)}">${icon("play")} Watch the latest drive</button>`
   : `          <a class="btn" href="https://www.youtube.com/@WorthTheDriveIN" target="_blank" rel="noopener">${icon("play")} Watch on YouTube</a>`);
@@ -96,14 +96,17 @@ const inSentence = (s) => s.replace(/[.\s]+$/, "") + ".";
 const clip = (s, n) => (s.length <= n ? s : s.slice(0, s.lastIndexOf(" ", n - 1)).replace(/[,;:.\s]+$/, "") + "…");
 
 function questions(t) {
-  const name = shortPlace(t), items = Object.fromEntries(t.scorecard.items.map((i) => [i.icon, i]));
+  const name = searchName(t).split(" & ")[0], items = Object.fromEntries(t.scorecard.items.map((i) => [i.icon, i]));
   const rated = (i, what) => `We rated ${what} ${i.value} out of 5. ${inSentence(i.note)}`;
+  const drive = t.stats.find((s) => /drive from Delhi/i.test(s.label)), days = t.stats.find((s) => /days?$/i.test(s.value)), km = t.stats.find((s) => /km$/.test(s.value) && /round trip|circuit/i.test(s.label));
+  const long = drive ? `Plan ${drive.value} for the drive from Delhi NCR.` : days ? `Our own trip took ${days.value}${km ? `, covering ${km.value.replace("~", "about ")}` : ""}.` : "";
   return [
     t.scorecard.verdict && [`Is ${name} worth the drive?`, `Our verdict: ${verdictLabel[t.scorecard.verdict].toLowerCase()}. ${inSentence(t.scorecard.verdict_note || "")}`],
+    long && [`How many days do I need for Delhi to ${name} by car?`, long],
     items.washroom?.value && [`Are there clean washrooms on the way to ${name}?`, rated(items.washroom, "clean washrooms")],
-    items.ev?.value && [`Can I drive an EV to ${name}?`, rated(items.ev, "EV charging")],
+    items.ev?.value && [`Can I drive an EV from Delhi to ${name}?`, rated(items.ev, "EV charging")],
     items.fuel?.value && [`Where should I fill fuel for ${name}?`, rated(items.fuel, "fuel stops")],
-    items.road?.value && [`How is the road to ${name}?`, rated(items.road, "road condition")],
+    items.road?.value && [`How is the road from Delhi to ${name}?`, rated(items.road, "road condition")],
   ].filter(Boolean);
 }
 
@@ -111,15 +114,15 @@ function drivePage(t) {
   const v = videoById.get(t.videoId), url = `${SITE}/${drivePath(t)}`, name = placeName(t), title = esc(v.title);
   const score = (i) => t.scorecard.items.find((x) => x.icon === i)?.value;
   const scores = [["washroom", "washrooms"], ["ev", "EV charging"], ["fuel", "fuel"], ["road", "roads"]].filter(([i]) => score(i)).map(([i, l]) => `${l} ${score(i)}/5`).join(", ");
-  const desc = clip(`${name} by car, driven and scored: ${scores}. ${t.subtitle}.`, 160);
-  const pageTitle = `${name} Road Trip: Honest Review | Worth The Drive?`;
+  const desc = clip(`Delhi to ${searchName(t)} by car, scored honestly: ${scores}. Our verdict, photos, chapters and tips from the drive.`, 165);
+  const pageTitle = `Delhi to ${searchName(t)} by Car: Honest Road Trip Review`;
   const mine = shorts.filter((s) => tripForShort(s, trips) === t).slice(0, 10);
   const others = byNewest.filter((x) => x !== t).slice(0, 3);
   const qa = questions(t);
   const chapters = v.chapters.map((c) => `<button type="button" data-play="${v.id}" data-start="${c.t}" data-title="${title}"><em>${clock(c.t)}</em>${esc(c.label)}</button>`).join("");
   const graph = [
     { "@type": "BreadcrumbList", itemListElement: [["Home", `${SITE}/`], ["Drives", `${SITE}/#drives`], [name, url]].map(([n, item], k) => ({ "@type": "ListItem", position: k + 1, name: n, item })) },
-    { "@type": "Article", "@id": `${url}#article`, headline: `${name} road trip: is it worth the drive?`, description: desc, image: [v.thumbnail, ...t.gallery.slice(0, 2).map((g) => `${SITE}/${g.src}`)],
+    { "@type": "Article", "@id": `${url}#article`, headline: `Delhi to ${searchName(t)} by car: is it worth the drive?`, description: desc, image: [v.thumbnail, ...t.gallery.slice(0, 2).map((g) => `${SITE}/${g.src}`)],
       datePublished: v.publishedAt, inLanguage: "en-IN", mainEntityOfPage: url, author: org.founder.map((p) => ({ ...p, url: `${SITE}/about.html` })), publisher: org, video: { "@id": `${url}#video-${v.id}` },
       about: { "@type": "Place", name: t.destination } },
     videoObject(v, t, url),
@@ -167,7 +170,7 @@ ${header}
   <section class="page-hero drive-hero" aria-labelledby="drive-title">
     <div class="wrap">
       <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/#drives">Drives</a></li><li aria-current="page">${esc(shortPlace(t))}</li></ol></nav>
-      <h1 id="drive-title">${esc(name)} <span class="amber">road trip</span></h1>
+      <h1 id="drive-title">Delhi to ${esc(searchName(t))} <span class="amber">by car</span></h1>
       <p class="lede">${esc(inSentence(t.subtitle))}${t.hook ? ` ${esc(inSentence(t.hook))}` : ""}</p>
       <div class="drive-watch">
         <button class="drive-thumb" type="button" data-play="${v.id}" data-main-video data-title="${title}" aria-label="Play ${title}">

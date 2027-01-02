@@ -244,7 +244,7 @@ def main():
     old = next((t for t in data["trips"] if t["slug"] == a.slug), {})
     if old.get("keywords"):
         trip["keywords"] = old["keywords"]
-    for keep in ("instagram", "status", "videoId", "scheduled", "thumbnail"):  # fields set by hand or by the YouTube sync win
+    for keep in ("instagram", "status", "videoId", "scheduled", "thumbnail", "searchName"):  # fields set by hand or by the YouTube sync win
         if old.get(keep) and not trip.get(keep):
             trip[keep] = old[keep]
     if old.get("instagram"):

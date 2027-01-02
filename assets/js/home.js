@@ -247,9 +247,10 @@
   // ---------------------------------------------------------------- gallery
   const masonry = document.getElementById("masonry");
   const filters = document.getElementById("galleryFilters");
+  const shortName = (t) => t.title.split(/[,&]/)[0].replace(/ by (Road|Car|Sedan)$/i, "").trim();
   const items = [];
   trips.forEach((t) => {
-    const name = t.title.split(/[,&]/)[0].replace(/ by Road$/, "").trim();
+    const name = shortName(t);
     t.gallery.forEach((g, k) => {
       items.push({ type: "img", trip: t.slug, name, ...g });
       const c = t.clips[Math.floor(k / 4)];
@@ -270,7 +271,7 @@
       <figcaption>${esc(x.caption || "")}<br><small style="color:var(--amber)">${esc(x.name)}</small></figcaption>
     </button>`).join("");
   filters.innerHTML = [`<button type="button" aria-pressed="true" data-f="all">All drives</button>`]
-    .concat(trips.map((t) => `<button type="button" aria-pressed="false" data-f="${t.slug}">${esc(t.title.split(/[,&]/)[0].replace(/ by Road$/, "").trim())}</button>`)).join("");
+    .concat(trips.map((t) => `<button type="button" aria-pressed="false" data-f="${t.slug}">${esc(shortName(t))}</button>`)).join("");
   filters.addEventListener("click", (e) => {
     const b = e.target.closest("button"); if (!b) return;
     filters.querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
