@@ -1,16 +1,16 @@
 {
-  "updated": "2027-01-02T09:05:11.845Z",
+  "updated": "2027-01-02T12:05:27.906Z",
   "channel": {
     "id": "UCiQWq1pO8wXEqw2kUC6kCiw",
     "title": "Worth The Drive?",
     "handle": "@worththedrivein",
     "url": "https://www.youtube.com/@WorthTheDriveIN",
     "subscribers": 159,
-    "views": 6345,
+    "views": 6362,
     "channelReportedViews": 6261,
     "videos": 4,
     "likes": 339,
-    "comments": 52
+    "comments": 72
   },
   "videos": [
     {
@@ -32,7 +32,7 @@
       "seconds": 28,
       "duration": "0:28",
       "isShort": true,
-      "views": 51,
+      "views": 52,
       "likes": 4,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/iIQkCpWdNYY/maxresdefault.jpg"
@@ -80,7 +80,7 @@
       "seconds": 30,
       "duration": "0:30",
       "isShort": true,
-      "views": 399,
+      "views": 401,
       "likes": 6,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/tly6vibbD98/maxresdefault.jpg"
@@ -173,9 +173,9 @@
       "seconds": 1492,
       "duration": "24:52",
       "isShort": false,
-      "views": 47,
+      "views": 53,
       "likes": 3,
-      "comments": 0,
+      "comments": 1,
       "thumbnail": "https://i.ytimg.com/vi/Q6i_uWEn2uo/maxresdefault.jpg"
     },
     {
@@ -221,7 +221,7 @@
       "seconds": 33,
       "duration": "0:33",
       "isShort": true,
-      "views": 679,
+      "views": 680,
       "likes": 7,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/h6eg9MoK-IU/maxresdefault.jpg"
@@ -317,7 +317,7 @@
       "seconds": 34,
       "duration": "0:34",
       "isShort": true,
-      "views": 182,
+      "views": 183,
       "likes": 4,
       "comments": 0,
       "thumbnail": "https://i.ytimg.com/vi/dYNPa_05EYQ/maxresdefault.jpg"
@@ -389,9 +389,9 @@
       "seconds": 31,
       "duration": "0:31",
       "isShort": true,
-      "views": 346,
+      "views": 347,
       "likes": 9,
-      "comments": 1,
+      "comments": 2,
       "thumbnail": "https://i.ytimg.com/vi/WjzFDv-r9Qk/maxresdefault.jpg"
     },
     {
@@ -548,7 +548,7 @@
       "isShort": false,
       "views": 270,
       "likes": 29,
-      "comments": 5,
+      "comments": 8,
       "thumbnail": "https://i.ytimg.com/vi/0nQXXnyaKzE/maxresdefault.jpg"
     },
     {
@@ -629,7 +629,7 @@
       "isShort": false,
       "views": 462,
       "likes": 62,
-      "comments": 18,
+      "comments": 26,
       "thumbnail": "https://i.ytimg.com/vi/ApH90GlZQ7Y/maxresdefault.jpg"
     },
     {
@@ -704,9 +704,9 @@
       "seconds": 658,
       "duration": "10:58",
       "isShort": false,
-      "views": 976,
+      "views": 981,
       "likes": 134,
-      "comments": 22,
+      "comments": 29,
       "thumbnail": "https://i.ytimg.com/vi/gK-XB2vwiBE/maxresdefault.jpg"
     }
   ],
